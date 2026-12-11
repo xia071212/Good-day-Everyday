@@ -1,24 +1,70 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>每日简报 2026-11-11</title><style>:root{--bg:#fbf8f2;--ink:#2b2a27;--ink2:#6b675f;--line:#e4ddcf;--acc:#b5532f}
-@media (prefers-color-scheme:dark){:root{--bg:#1d1c1a;--ink:#ece7dd;--ink2:#a9a296;--line:#3a3833;--acc:#e48a63}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
-main{max-width:760px;margin:0 auto;padding:24px 16px 64px}nav{font-size:14px;color:var(--ink2);display:flex;gap:16px;flex-wrap:wrap;margin-bottom:8px}
-a{color:var(--acc);word-break:break-word}h1{font-size:28px;line-height:1.3;margin:8px 0 4px}h2{font-size:21px;margin:36px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
-h3{font-size:18px;margin:24px 0 6px}h4{font-size:16px;margin:16px 0 4px}.sub{color:var(--ink2);font-size:14px;margin:0 0 16px}
-blockquote{margin:12px 0;padding:8px 14px;border-left:3px solid var(--acc);color:var(--ink2)}code{font-size:.9em;background:var(--line);padding:1px 4px;border-radius:4px}
-.tw{overflow-x:auto}table{border-collapse:collapse;font-size:15px;margin:12px 0;min-width:100%}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
-ul.arch{list-style:none;padding:0}ul.arch li{padding:10px 0;border-bottom:1px solid var(--line)}ul.arch small{color:var(--ink2);margin-left:8px}</style></head><body><main><nav><a href="../">← 日日是好日</a><a href="./">全部简报</a></nav><h1>每日简报 2026-11-11</h1><p class='sub'>周三 · 由 Claude 整理（Anthropic 的 AI）</p><p><strong>今日一句话</strong>：同一天里，Anthropic 发布了新旗舰模型，美国通胀却超预期，12 月加息几乎成了定局。AI 技术在加速，资金成本也在上升。</p>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>每日简报 2026-11-11</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%23c0503f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Serif+SC:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<style>:root{--paper:#fbf8f2;--sheet:#fffdf9;--ink:#33302b;--ink2:#857e73;--ink3:#bcb4a7;--hair:#e9e2d6;--accent:#c0503f;--wash:#f4ecdc;
+--ai:#7f9c6e;--handson:#6f97b3;--macro:#5f6c9c;--product:#c48a5c;--quiz:#c0503f;--words:#a8789a;
+--display:"Marcellus","Optima","Candara",serif;--serif:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+--sans:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#1e1d1b;--sheet:#262420;--ink:#ece6dc;--ink2:#a69f94;--ink3:#6c675f;--hair:#39352f;--accent:#e07e6c;--wash:#2e2a24;
+--ai:#a2bc92;--handson:#93b6cf;--macro:#9ea8d4;--product:#dcaa82;--quiz:#e07e6c;--words:#cfa3c2;color-scheme:dark}}
+*{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{font-family:var(--sans);font-size:15.5px;line-height:1.85;letter-spacing:.02em;-webkit-font-smoothing:antialiased}
+.wrap{max-width:820px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px))}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px 0 16px;flex-wrap:wrap}
+.logo{color:var(--ink);text-decoration:none;border:0;display:flex;align-items:baseline;gap:10px}
+.logo b{font-family:var(--serif);font-weight:500;font-size:17px;letter-spacing:.22em}.logo i{font-family:var(--display);font-style:normal;font-size:12.5px;color:var(--ink2);letter-spacing:.12em}
+.navp{display:flex;gap:2px;background:var(--sheet);border:1px solid var(--hair);border-radius:99px;padding:4px}
+.navp a{color:var(--ink2);text-decoration:none;border:0;font-size:13px;letter-spacing:.14em;padding:4px 14px;border-radius:99px}.navp a:hover{color:var(--ink);background:var(--wash)}
+.cover{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:1897/560;background:#dfe3ea}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;display:block}
+.cover .t{position:absolute;left:0;right:0;top:18%;text-align:center;font-family:var(--display);font-size:clamp(30px,7vw,64px);line-height:1;letter-spacing:.08em;color:#fffaf0;text-shadow:0 1px 18px rgba(30,30,60,.25)}
+.cover .s{position:absolute;left:50%;transform:translateX(-50%);top:calc(18% + clamp(40px,8.4vw,78px));white-space:nowrap;font-family:var(--display);font-size:12px;letter-spacing:.32em;color:#fffaf0;opacity:.95}
+.head{position:relative;margin:-44px 20px 34px;background:var(--sheet);border-radius:22px;padding:24px 28px 20px;box-shadow:0 18px 40px -28px rgba(60,45,20,.45)}
+.head h1{margin:6px 0 4px;font-family:var(--serif);font-weight:500;font-size:clamp(24px,5vw,30px);letter-spacing:.08em;line-height:1.4}
+.head .meta{color:var(--ink2);font-size:13px;letter-spacing:.08em}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pill{display:inline-block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;border:1px solid currentColor;border-radius:99px;padding:0 10px;line-height:1.9;white-space:nowrap;text-decoration:none}
+.toc a.pill{color:var(--c);font-size:12px;letter-spacing:.08em;text-transform:none;padding:1px 12px}.toc a.pill:hover{background:var(--wash)}
+.sec{--c:var(--ink2);background:var(--sheet);border:1px solid var(--hair);border-radius:22px;padding:24px 28px 18px;margin:0 0 22px;scroll-margin-top:16px}
+.sec>.kick{color:var(--c)}
+.sec h2{margin:8px 0 14px;padding-bottom:12px;border-bottom:1px solid var(--hair);font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.5;letter-spacing:.08em;color:var(--ink)}
+.sec h2::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:10px;vertical-align:3px}
+.sec h3{margin:26px 0 8px;font-family:var(--serif);font-weight:500;font-size:18px;line-height:1.55;letter-spacing:.04em;color:var(--c)}
+.sec h4{margin:18px 0 6px;font-size:15.5px;color:var(--ink)}
+.sec p{margin:0 0 12px}.sec strong{color:var(--ink);font-weight:600;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--c) 22%,transparent) 0)}
+.sec ul,.sec ol{margin:0 0 14px;padding-left:1.4em}.sec li{margin:4px 0}.sec li::marker{color:var(--c)}
+a{color:var(--c,var(--accent));text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--c,var(--accent)) 40%,transparent);word-break:break-word}a:hover{border-bottom-color:currentColor}
+blockquote{margin:14px 0;padding:10px 16px;background:var(--wash);border-radius:14px;color:var(--ink)}
+code{font-size:.88em;background:var(--wash);padding:1px 6px;border-radius:6px}
+.tw{overflow-x:auto;margin:12px 0 16px;border:1px solid var(--hair);border-radius:14px}
+table{border-collapse:collapse;font-size:14px;width:100%}th{background:var(--wash);font-weight:600;color:var(--ink)}
+th,td{padding:8px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--hair)}tr:last-child td{border-bottom:0}
+.src{font-size:13px;color:var(--ink2)}
+.foot{border-top:1px solid var(--hair);margin-top:36px;padding:20px 0 44px;font-size:12px;color:var(--ink2);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot a{color:var(--ink2);border-color:var(--ink3)}
+.arch{list-style:none;margin:0;padding:0}.arch li{display:flex;align-items:baseline;gap:14px;padding:14px 0;border-bottom:1px dashed var(--hair)}
+.arch .d{font-family:var(--display);font-size:20px;min-width:62px;color:var(--ink)}.arch .d small{display:block;font-family:var(--sans);font-size:11px;color:var(--ink2);letter-spacing:.14em}
+.arch a{color:var(--ink);border:0;font-family:var(--serif);font-size:16px}.arch a:hover{color:var(--accent)}.arch .h{color:var(--ink2);font-size:13px;display:block;line-height:1.6}
+@media (max-width:600px){body{font-size:15px}.cover{aspect-ratio:16/8}.head{margin:-30px 10px 24px;padding:18px 18px 16px}.sec{padding:18px 16px 12px;border-radius:18px}.sec h2{font-size:19px}}</style></head><body><div class="wrap">
+<header class="bar"><a class="logo" href="../"><b>日日是好日</b><i>EVERY DAY A GOOD DAY</i></a><nav class="navp"><a href="../">首页</a><a href="./">全部简报</a></nav></header>
+<div class="cover"><img src="../img/study.jpg" alt=""><div class="t">November</div><div class="s">11 · WEDNESDAY · BRIEFING</div></div>
+<div class="head"><span class="pill" style="color:var(--accent)">Daily Briefing</span><h1>每日简报 · 11 月 11 日</h1><div class="meta">2026-11-11 · 周三</div><nav class="toc"><a class="pill" href="#s1" style="--c:var(--ink2)">📌 跟进上期 Follow-up</a><a class="pill" href="#s2" style="--c:var(--ai)">一、AI 前沿 AI Frontier</a><a class="pill" href="#s3" style="--c:var(--handson)">二、AI 实战 AI Hands-on</a><a class="pill" href="#s4" style="--c:var(--macro)">三、宏观与政策 Macro &amp;amp; Policy</a><a class="pill" href="#s5" style="--c:var(--product)">四、产品感 Product Sense</a><a class="pill" href="#s6" style="--c:var(--quiz)">✅ 自测题 Self-check</a><a class="pill" href="#s7" style="--c:var(--words)">📖 新术语 Glossary</a></nav></div>
+<section class="sec"><p><strong>今日一句话</strong>：同一天里，Anthropic 发布了新旗舰模型，美国通胀却超预期，12 月加息几乎成了定局。AI 技术在加速，资金成本也在上升。</p>
 <p>---</p>
-<h2>📌 跟进上期 Follow-up</h2>
+</section>
+<section class="sec" id="s1" style="--c:var(--ink2)"><span class="pill kick">What's Next</span><h2>📌 跟进上期 Follow-up</h2>
 <ul><li><strong>美国 10 月 CPI</strong>（上期宏观第 1 条）：<strong>超预期</strong>。环比 +0.4%（预期 +0.3%），核心 CPI 环比 +0.3%（预期 +0.2%）。数据公布后，10 年期美债收益率升至约 4.93%，2 年期升约 14 个基点至 4.69%，Nasdaq 100 期货跌约 1.15%。注意：由于 2025 年政府停摆，去年 10 月没有发布 CPI，所以这次没有同比数据。（<a href="https://www.coindesk.com/markets/2026/11/10/u-s-cpi-rose-stronger-than-expected-0-4-in-october-core-rate-rose-0-3" rel="noopener">CoinDesk</a>、<a href="https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html" rel="noopener">CNBC</a>）</li><li><strong>Anthropic IPO</strong>：据 Reuters 报道，Anthropic 曾流出约 693 亿美元的 IPO 募资细节，随后撤回，称定价信息不准确，会提交更新文件。（<a href="https://www.reuters.com/business/anthropic-aims-raise-up-693-billion-blockbuster-ipo-2026-11-10/" rel="noopener">Reuters</a>）</li><li><strong>Nvidia</strong>：11/17 财报前又多了一条中国相关新闻，见宏观第 2 条。</li></ul>
 <p>---</p>
-<h2>一、AI 前沿 AI Frontier（约 12 分钟）</h2>
+</section>
+<section class="sec" id="s2" style="--c:var(--ai)"><span class="pill kick">AI Frontier</span><h2>一、AI 前沿 AI Frontier（约 12 分钟）</h2>
 <h3>1. Anthropic 发布 Claude Fable 5.2 和 Mythos 5.2</h3>
 <ul><li><strong>发生了什么</strong>：11/9 发布。两者是<strong>同一个底层模型的两个版本</strong>：</li><li><strong>Fable 5.2</strong>：面向所有人，内置分类器 (Classifier)，会拦截高风险的网络攻击和生物研究请求</li><li><strong>Mythos 5.2</strong>：防护更少，只开放给通过"网络安全"或"生命科学"验证项目的机构</li><li><strong>关键数字</strong>：</li><li>价格：每百万输入 token 8 美元、输出 40 美元；快速模式 (Fast Mode) 价格翻倍，生成速度最高快 2.5 倍</li><li>比上一代 Fable 5.1 输出快约 30%，被误拦截的情况减少约 55%</li><li>在官方公布的多数基准上领先 Opus 5.5，例如 SWE v2 69.9% 对 62.3%。官方称在 FrontierCode 上达到 Opus 5.5 的最高分时，<strong>每个任务的成本约为一半</strong></li><li><strong>最震撼的演示</strong>：</li><li>一名工程师让它从空文件夹开始，协调 <strong>1,000 多个子 Agent</strong> 连续工作 8 天，做出了一个能在笔记本上启动的原型操作系统（有驱动、文件存储、登录界面和安装程序）</li><li>1,000 个 Agent 在约 30 小时内用 Lean 完成了费马大定理证明的形式化，而 Anthropic 第一次做花了 11 天</li><li>把一个生产服务从 Python 迁移到 Rust，启动速度快了约 26 倍</li><li><strong>PM 视角</strong>：</li><li><strong>"一个模型，两种包装"</strong>：和上周 OpenAI 的 GPT-6 Cyber 思路一致，用<strong>分级访问 (Tiered Access)</strong> 解决两用风险。被拦截的请求会被路由到更老的模型回答，而不是直接拒绝，这也是一种体验设计。</li><li><strong>竞争焦点从"单个模型多强"转向"能指挥多少个 Agent 干多久"</strong>：1,000 个 Agent、8 天，这正是第 2 期讲的长时间运行成本问题的现实版。</li><li>以上都是厂商自己公布的数据，独立评测还要等等。回想第 2 期：基准 ≠ 真实体验。</li><li>来源：<a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" rel="noopener">Anthropic</a>、<a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-tuesday-november-10-2026/" rel="noopener">The Neuron</a></li></ul>
 <h3>2. 其他值得知道的</h3>
 <ul><li><strong>Meta Muse Ember</strong>：Meta 最小、最省钱的 Muse 模型，专门做 Agent 里的重复性小任务（调用工具、编程子任务、处理文档）。价格是每百万输入 token 0.10 美元、输出 0.50 美元，<strong>约为 Fable 5.2 的 1/80</strong>。（<a href="https://research.meta.ai/blog/muse-ember" rel="noopener">Meta</a>）</li><li><strong>Apple Intelligence 用量包</strong>：月度额度用完后，可以花 49.99 美元一次性购买额外用量，12 个月内有效，首个支持的是 Logic Pro。<strong>AI 的边际成本开始直接反映在消费者定价上</strong>，苹果这次没有选择"无限用"。（<a href="https://9to5mac.com/2026/11/09/apple-launches-50-intelligence-usage-packs-for-select-ai-features/" rel="noopener">9to5Mac</a>）</li><li><strong>Fireworks AI 遭网络攻击</strong>：这家 AI 推理平台的客户数据和部分未完成模型泄露，已有客户迁走大量业务。对 AI 基础设施供应商来说，<strong>安全就是留存</strong>。（<a href="https://www.forbes.com/sites/annatong/2026/11/09/fireworks-cyberattack-exposes-customer-data-and-ai-models-as-fallout-widens/" rel="noopener">Forbes</a>）</li><li><strong>Skyfall AI 的 Steve-001</strong>：一组 AI Agent 在经营三家被收购的小企业，重大决策由人类批准。其中一家月收入增长 127.7%，另一家比收购时低 3%。（<a href="https://thenextweb.com/news/skyfall-ai-steve-001-autonomous-business" rel="noopener">TNW</a>）</li></ul>
 <p>---</p>
-<h2>二、AI 实战 AI Hands-on（约 8 分钟）</h2>
+</section>
+<section class="sec" id="s3" style="--c:var(--handson)"><span class="pill kick">Hands-on</span><h2>二、AI 实战 AI Hands-on（约 8 分钟）</h2>
 <h3>今日新方法：模型路由 (Model Routing)，大模型当"经理"，小模型当"员工"</h3>
 <p><strong>是什么</strong>：不用一个模型干所有事，而是按任务难度分配：</p>
 <ul><li><strong>规划、判断、复杂推理</strong> → 用旗舰模型（如 Fable 5.2，每百万输出 token 40 美元）</li><li><strong>重复、简单的子任务</strong>（提取字段、格式转换、调用工具）→ 用小模型（如 Muse Ember，每百万输出 token 0.5 美元）</li><li><strong>被安全规则拦截的请求</strong> → 路由到另一个模型兜底（Fable 5.2 就是这样做的）</li></ul>
@@ -29,7 +75,8 @@ ul.arch{list-style:none;padding:0}ul.arch li{padding:10px 0;border-bottom:1px so
 <div class="tw"><table><tr><th>项目</th><th>一句话</th><th>PM 看点</th></tr><tr><td><a href="https://github.com/yetone/magpie" rel="noopener">yetone/magpie</a></td><td>Mac 菜单栏小工具，一键切换编程 Agent 背后的模型（比如让 Codex 用 DeepSeek）</td><td>模型路由的"手动版"：用户想要<strong>模型自由</strong>，模型正在变成可替换的商品 (Commoditization)</td></tr><tr><td><a href="https://github.com/Edge0-AI/Edge0" rel="noopener">Edge0-AI/Edge0</a></td><td>从 SSD 流式加载权重，用约 2.5 GB 内存就能跑 350 亿参数的 MoE 模型，支持手机和电脑</td><td>端侧 AI (On-device AI) 的门槛在快速下降，隐私类产品有了新可能</td></tr><tr><td><a href="https://github.com/kuafuai/andee" rel="noopener">kuafuai/andee</a></td><td>像人一样操作手机和 Mac 应用的 Agent，不需要接口或 root 权限</td><td>和第 1 期的 pinky 同一个赛道："通过界面操作 (GUI Agent)"绕开 API</td></tr><tr><td><a href="https://github.com/addyosmani/agent-skills" rel="noopener">addyosmani/agent-skills</a></td><td>Google 工程师 Addy Osmani 整理的生产级工程技能</td><td>技能包 (Skills) 热潮仍在持续（见第 1 期），<a href="https://github.com/anthropics/skills" rel="noopener">anthropics/skills</a> 也在榜上</td></tr></table></div>
 <p>来源：<a href="https://trendshift.io/" rel="noopener">Trendshift</a></p>
 <p>---</p>
-<h2>三、宏观与政策 Macro &amp; Policy（约 12 分钟）</h2>
+</section>
+<section class="sec" id="s4" style="--c:var(--macro)"><span class="pill kick">Macro & Policy</span><h2>三、宏观与政策 Macro &amp; Policy（约 12 分钟）</h2>
 <h3>1. 🇺🇸 通胀超预期，12 月加息几成定局</h3>
 <ul><li><strong>发生了什么</strong>：见上方"跟进"。美联储理事 Waller 此前表示，即使 CPI 偏软，12 月也应该加息；如果 CPI 偏强，<strong>加息 50 个基点</strong>也可能合适。数据公布后，市场开始给"加 50 个基点"分配小概率。</li><li><strong>怎么理解"加息"对 AI 的影响</strong>：</li><li><strong>估值</strong>：利率越高，远期利润折现越少，AI 这类长久期资产首当其冲</li><li><strong>融资</strong>：AI 公司建数据中心大量依赖借贷，利率上升会直接抬高成本（见下一条）</li><li><strong>IPO 窗口</strong>：Anthropic、OpenAI 的上市计划都对市场情绪很敏感</li><li><strong>接下来看什么</strong>：PPI 数据；美联储官员讲话；12 月议息会议（加 25 还是 50 个基点）。</li></ul>
 <h3>2. 💸 AI 的"债务"问题浮出水面</h3>
@@ -38,17 +85,22 @@ ul.arch{list-style:none;padding:0}ul.arch li{padding:10px 0;border-bottom:1px so
 <ul><li><strong>联邦统一派</strong>：特朗普在《60 分钟》访谈中表示，愿意接受 AI 安全护栏，但反对过度限制（还声称其政府曾威胁要让一位未具名的 AI 高管坐牢）。司法部工作组则要挑战部分州法（见第 2 期）。</li><li><strong>加强监管派</strong>：接替佩洛西席位的 Scott Wiener（加州 AI 安全法案的推动者）希望在联邦层面推动更严格的 AI 规则。与 Anthropic 有关联的团体据报准备了 3,000 万美元，支持倾向 AI 护栏的候选人。</li><li><strong>PM 视角</strong>：监管走向会影响产品能做什么。例如 Meta 本周扩大用 AI 判断 Instagram 用户是否未成年，就是在为未来的儿童保护法规提前布局。</li><li>来源：<a href="https://www.theverge.com/ai-artificial-intelligence/1029802/trump-60-minutes-ai" rel="noopener">The Verge</a>、<a href="https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai" rel="noopener">MIT Technology Review</a>、<a href="https://www.semafor.com/article/11/09/2026/ai-safety-groups-outline-their-plans-for-a-new-washington/" rel="noopener">Semafor</a>、<a href="https://www.engadget.com/2310848/meta-is-expanding-ai-age-detection-for-instagram-teen-accounts/" rel="noopener">Engadget</a></li></ul>
 <blockquote>关于你关注的公众号：今天仍未找到公开转载。明天的宏观专题会结合"中信建投海外团队"常写的大类资产框架来讲。</blockquote>
 <p>---</p>
-<h2>四、产品感 Product Sense（约 3 分钟）</h2>
+</section>
+<section class="sec" id="s5" style="--c:var(--product)"><span class="pill kick">Product Sense</span><h2>四、产品感 Product Sense（约 3 分钟）</h2>
 <p><strong>今日概念：AI 产品的定价模型 (Pricing Models)</strong></p>
 <p>把这一周看到的定价放在一起：</p>
 <div class="tw"><table><tr><th>模式</th><th>例子</th><th>优点</th><th>风险</th></tr><tr><td>按 token 计费 Usage-based</td><td>Fable 5.2 API、Muse Ember</td><td>成本和收入对齐</td><td>用户难以预估账单</td></tr><tr><td>订阅 + 额度上限 Subscription with caps</td><td>Claude Pro 的周额度</td><td>用户体验简单</td><td>重度用户可能亏钱</td></tr><tr><td>订阅 + 加购包 Add-on packs</td><td>Apple 49.99 美元用量包</td><td>不惊扰轻度用户，重度用户另付费</td><td>用户觉得"被二次收费"</td></tr><tr><td>分级访问 Tiered access</td><td>Fable 和 Mythos</td><td>风险和价格分层</td><td>需要审核流程</td></tr></table></div>
 <p><strong>思考</strong>：如果你做一个"AI 研报助手"，会选哪种定价？为什么？（提示：想想用户用量的分布，以及模型路由能省下多少成本）</p>
 <p>---</p>
-<h2>✅ 自测题 Self-check</h2>
+</section>
+<section class="sec" id="s6" style="--c:var(--quiz)"><span class="pill kick">Interview & Quiz</span><h2>✅ 自测题 Self-check</h2>
 <ol><li>Fable 5.2 和 Mythos 5.2 是同一个模型，为什么要分成两个产品？</li><li>为什么 GPU 贬值快会让 AI 数据中心的贷款被折价抛售？</li><li>什么是模型路由？它对 AI 产品的毛利率有什么影响？</li></ol>
 <p>&lt;details&gt;&lt;summary&gt;参考答案&lt;/summary&gt;</p>
 <ol><li>为了处理两用风险：普通用户拿到的版本拦截高风险的网络和生物请求；经过验证的专业机构才能使用能力更完整的版本。这是"分级访问"，同时也能按风险定价。</li><li>这些贷款通常以 GPU 作为抵押。新一代芯片推出后，旧 GPU 的市场价值快速下降，抵押品不够值钱，违约后的回收率就低，投资者因此要求更高回报，也就是折价卖出。</li><li>根据任务难度，把请求分配给不同成本的模型：难的用旗舰模型，简单的用小模型。小模型价格可以低几十倍，所以合理路由可以显著提升毛利率。但如果小模型出错导致重试，反而会更贵，因此需要评估集来决定路由规则。</li></ol>
 <p>&lt;/details&gt;</p>
 <p>---</p>
-<h2>📖 新术语 Glossary</h2>
-<p>Tiered Access（分级访问）· Classifier（分类器）· Fast Mode（快速模式）· Subagent（子 Agent）· Model Routing（模型路由）· Gross Margin（毛利率）· Commoditization（商品化）· On-device AI（端侧 AI）· GUI Agent（界面操作型 Agent）· Neocloud（新云）· Usage-based Pricing（按量计费）· Add-on Pack（加购包）</p></main></body></html>
+</section>
+<section class="sec" id="s7" style="--c:var(--words)"><span class="pill kick">Glossary</span><h2>📖 新术语 Glossary</h2>
+<p>Tiered Access（分级访问）· Classifier（分类器）· Fast Mode（快速模式）· Subagent（子 Agent）· Model Routing（模型路由）· Gross Margin（毛利率）· Commoditization（商品化）· On-device AI（端侧 AI）· GUI Agent（界面操作型 Agent）· Neocloud（新云）· Usage-based Pricing（按量计费）· Add-on Pack（加购包）</p></section>
+<footer class="foot"><span>日日是好日 · EVERY DAY A GOOD DAY</span><span>由 Claude 整理（Anthropic 的 AI）</span></footer>
+</div></body></html>

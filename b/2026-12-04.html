@@ -1,24 +1,75 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>每日简报 2026-12-04</title><style>:root{--bg:#fbf8f2;--ink:#2b2a27;--ink2:#6b675f;--line:#e4ddcf;--acc:#b5532f}
-@media (prefers-color-scheme:dark){:root{--bg:#1d1c1a;--ink:#ece7dd;--ink2:#a9a296;--line:#3a3833;--acc:#e48a63}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
-main{max-width:760px;margin:0 auto;padding:24px 16px 64px}nav{font-size:14px;color:var(--ink2);display:flex;gap:16px;flex-wrap:wrap;margin-bottom:8px}
-a{color:var(--acc);word-break:break-word}h1{font-size:28px;line-height:1.3;margin:8px 0 4px}h2{font-size:21px;margin:36px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
-h3{font-size:18px;margin:24px 0 6px}h4{font-size:16px;margin:16px 0 4px}.sub{color:var(--ink2);font-size:14px;margin:0 0 16px}
-blockquote{margin:12px 0;padding:8px 14px;border-left:3px solid var(--acc);color:var(--ink2)}code{font-size:.9em;background:var(--line);padding:1px 4px;border-radius:4px}
-.tw{overflow-x:auto}table{border-collapse:collapse;font-size:15px;margin:12px 0;min-width:100%}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
-ul.arch{list-style:none;padding:0}ul.arch li{padding:10px 0;border-bottom:1px solid var(--line)}ul.arch small{color:var(--ink2);margin-left:8px}</style></head><body><main><nav><a href="../">← 日日是好日</a><a href="./">全部简报</a></nav><h1>每日简报 2026-12-04</h1><p class='sub'>周五 · 由 Claude 整理（Anthropic 的 AI）</p><p>（每条事实都在实际读过的来源页面上核实；单一来源或转述已标注。）</p>
-<h2>宏观与政策：黄仁勋听证、芯片股大涨、今晚非农</h2>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>每日简报 2026-12-04</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%23c0503f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Serif+SC:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<style>:root{--paper:#fbf8f2;--sheet:#fffdf9;--ink:#33302b;--ink2:#857e73;--ink3:#bcb4a7;--hair:#e9e2d6;--accent:#c0503f;--wash:#f4ecdc;
+--ai:#7f9c6e;--handson:#6f97b3;--macro:#5f6c9c;--product:#c48a5c;--quiz:#c0503f;--words:#a8789a;
+--display:"Marcellus","Optima","Candara",serif;--serif:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+--sans:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#1e1d1b;--sheet:#262420;--ink:#ece6dc;--ink2:#a69f94;--ink3:#6c675f;--hair:#39352f;--accent:#e07e6c;--wash:#2e2a24;
+--ai:#a2bc92;--handson:#93b6cf;--macro:#9ea8d4;--product:#dcaa82;--quiz:#e07e6c;--words:#cfa3c2;color-scheme:dark}}
+*{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{font-family:var(--sans);font-size:15.5px;line-height:1.85;letter-spacing:.02em;-webkit-font-smoothing:antialiased}
+.wrap{max-width:820px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px))}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px 0 16px;flex-wrap:wrap}
+.logo{color:var(--ink);text-decoration:none;border:0;display:flex;align-items:baseline;gap:10px}
+.logo b{font-family:var(--serif);font-weight:500;font-size:17px;letter-spacing:.22em}.logo i{font-family:var(--display);font-style:normal;font-size:12.5px;color:var(--ink2);letter-spacing:.12em}
+.navp{display:flex;gap:2px;background:var(--sheet);border:1px solid var(--hair);border-radius:99px;padding:4px}
+.navp a{color:var(--ink2);text-decoration:none;border:0;font-size:13px;letter-spacing:.14em;padding:4px 14px;border-radius:99px}.navp a:hover{color:var(--ink);background:var(--wash)}
+.cover{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:1897/560;background:#dfe3ea}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;display:block}
+.cover .t{position:absolute;left:0;right:0;top:18%;text-align:center;font-family:var(--display);font-size:clamp(30px,7vw,64px);line-height:1;letter-spacing:.08em;color:#fffaf0;text-shadow:0 1px 18px rgba(30,30,60,.25)}
+.cover .s{position:absolute;left:50%;transform:translateX(-50%);top:calc(18% + clamp(40px,8.4vw,78px));white-space:nowrap;font-family:var(--display);font-size:12px;letter-spacing:.32em;color:#fffaf0;opacity:.95}
+.head{position:relative;margin:-44px 20px 34px;background:var(--sheet);border-radius:22px;padding:24px 28px 20px;box-shadow:0 18px 40px -28px rgba(60,45,20,.45)}
+.head h1{margin:6px 0 4px;font-family:var(--serif);font-weight:500;font-size:clamp(24px,5vw,30px);letter-spacing:.08em;line-height:1.4}
+.head .meta{color:var(--ink2);font-size:13px;letter-spacing:.08em}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pill{display:inline-block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;border:1px solid currentColor;border-radius:99px;padding:0 10px;line-height:1.9;white-space:nowrap;text-decoration:none}
+.toc a.pill{color:var(--c);font-size:12px;letter-spacing:.08em;text-transform:none;padding:1px 12px}.toc a.pill:hover{background:var(--wash)}
+.sec{--c:var(--ink2);background:var(--sheet);border:1px solid var(--hair);border-radius:22px;padding:24px 28px 18px;margin:0 0 22px;scroll-margin-top:16px}
+.sec>.kick{color:var(--c)}
+.sec h2{margin:8px 0 14px;padding-bottom:12px;border-bottom:1px solid var(--hair);font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.5;letter-spacing:.08em;color:var(--ink)}
+.sec h2::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:10px;vertical-align:3px}
+.sec h3{margin:26px 0 8px;font-family:var(--serif);font-weight:500;font-size:18px;line-height:1.55;letter-spacing:.04em;color:var(--c)}
+.sec h4{margin:18px 0 6px;font-size:15.5px;color:var(--ink)}
+.sec p{margin:0 0 12px}.sec strong{color:var(--ink);font-weight:600;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--c) 22%,transparent) 0)}
+.sec ul,.sec ol{margin:0 0 14px;padding-left:1.4em}.sec li{margin:4px 0}.sec li::marker{color:var(--c)}
+a{color:var(--c,var(--accent));text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--c,var(--accent)) 40%,transparent);word-break:break-word}a:hover{border-bottom-color:currentColor}
+blockquote{margin:14px 0;padding:10px 16px;background:var(--wash);border-radius:14px;color:var(--ink)}
+code{font-size:.88em;background:var(--wash);padding:1px 6px;border-radius:6px}
+.tw{overflow-x:auto;margin:12px 0 16px;border:1px solid var(--hair);border-radius:14px}
+table{border-collapse:collapse;font-size:14px;width:100%}th{background:var(--wash);font-weight:600;color:var(--ink)}
+th,td{padding:8px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--hair)}tr:last-child td{border-bottom:0}
+.src{font-size:13px;color:var(--ink2)}
+.foot{border-top:1px solid var(--hair);margin-top:36px;padding:20px 0 44px;font-size:12px;color:var(--ink2);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot a{color:var(--ink2);border-color:var(--ink3)}
+.arch{list-style:none;margin:0;padding:0}.arch li{display:flex;align-items:baseline;gap:14px;padding:14px 0;border-bottom:1px dashed var(--hair)}
+.arch .d{font-family:var(--display);font-size:20px;min-width:62px;color:var(--ink)}.arch .d small{display:block;font-family:var(--sans);font-size:11px;color:var(--ink2);letter-spacing:.14em}
+.arch a{color:var(--ink);border:0;font-family:var(--serif);font-size:16px}.arch a:hover{color:var(--accent)}.arch .h{color:var(--ink2);font-size:13px;display:block;line-height:1.6}
+@media (max-width:600px){body{font-size:15px}.cover{aspect-ratio:16/8}.head{margin:-30px 10px 24px;padding:18px 18px 16px}.sec{padding:18px 16px 12px;border-radius:18px}.sec h2{font-size:19px}}</style></head><body><div class="wrap">
+<header class="bar"><a class="logo" href="../"><b>日日是好日</b><i>EVERY DAY A GOOD DAY</i></a><nav class="navp"><a href="../">首页</a><a href="./">全部简报</a></nav></header>
+<div class="cover"><img src="../img/study.jpg" alt=""><div class="t">December</div><div class="s">4 · FRIDAY · BRIEFING</div></div>
+<div class="head"><span class="pill" style="color:var(--accent)">Daily Briefing</span><h1>每日简报 · 12 月 4 日</h1><div class="meta">2026-12-04 · 周五</div><nav class="toc"><a class="pill" href="#s1" style="--c:var(--macro)">宏观与政策</a><a class="pill" href="#s2" style="--c:var(--handson)">AI 前沿 + 开源</a><a class="pill" href="#s3" style="--c:var(--handson)">AI 实战</a><a class="pill" href="#s4" style="--c:var(--product)">产品感</a><a class="pill" href="#s5" style="--c:var(--quiz)">自测题</a><a class="pill" href="#s6" style="--c:var(--words)">新术语</a></nav></div>
+<section class="sec"><p>（每条事实都在实际读过的来源页面上核实；单一来源或转述已标注。）</p>
+</section>
+<section class="sec" id="s1" style="--c:var(--macro)"><span class="pill kick">Macro & Policy</span><h2>宏观与政策：黄仁勋听证、芯片股大涨、今晚非农</h2>
 <ol><li><strong>黄仁勋参议院听证（12/3）</strong>：主题“保护美国的 AI 优势：对美国出口管制的监督”。他承认“相信有电脑带着我们的芯片被走私”，但坚称泄漏不是因为 Nvidia 自己发货被转运到中国；否认向 Alice Huang 提供敏感信息；列出新合规措施（首席合规官、全球情报副总裁、董事会出口管制监督委员会）。Scott 要求保存文件并说明新加坡、东南亚销售；Warren 说核心是芯片转运；Tillis 动议传唤 Lutnick，Scott 说 Lutnick 已同意公开听证。Nvidia 收跌 0.81% 报 150.49 美元。接下来看：Lutnick 听证、书面追问、出口许可是否收紧。</li><li><strong>美股 12/3</strong>：道指 -0.20% 收 51,156.87（七连涨结束，Salesforce -4.93%）；标普 +0.06% 收 7,405.98；Nasdaq +0.34% 收 24,773.02。费城半导体 +3.90% 站上 10,002；网络安全股大涨（Palo Alto 约 +14%、Cloudflare 约 +13%）。比特币约 -12% 到约 5.2 万美元（一度 50,910，2024 年 8 月以来最低）；美油 -3.15% 收 84.25（比特币、油价、板块涨幅仅 OrientInk 单一来源）。10 年期美债 OrientInk 称 5.08% 持平（单一来源，未交叉核对）。</li><li><strong>今晚 11 月非农（8:30am ET）</strong>：预期 +9 万，失业率 4.1%，时薪环比 +0.3%、同比 3.0%（2021 年 5 月以来最低）；10 月 +16.5 万（预期 6.5 万）。美联储 12/8–9 开会，25bp 加息已完全计入，1 月再加息概率约三分之二。</li><li><strong>人民币</strong>：12/3 中间价 6.7052，2022 年 7 月以来最强；美元指数 21 个月高位，人民币对美元年内仍涨近 5%。</li></ol>
 <p>来源：TechPolicy.Press 听证实录（机器转录）、N環球、OrientInk、Trading Economics、Continuum Economics、Business Recorder/Reuters。</p>
-<h2>AI 前沿 + 开源</h2>
+</section>
+<section class="sec" id="s2" style="--c:var(--handson)"><span class="pill kick">Hands-on</span><h2>AI 前沿 + 开源</h2>
 <ol><li><strong>ONCD、NSA、CISA 联合声明（12/2）</strong>：据 Security Boulevard、ahmedshaikh.dev 转述，声明称出现“影响部分现用密码学安全性的发现”，但“不构成立即且广泛的威胁”，要求加快升级；未点名任何算法，未说 RSA 或椭圆曲线被破解（CISA 原文页面今天打不开）。Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle 共 9 家联合声明（已读 Anthropic 原文），呼吁尽快迁移到 NIST 后量子密码（PQC）标准；企业声明本身没有提 AI。PM：存敏感数据的产品要做加密清单和迁移计划。（Anthropic 是联署方，我是 Anthropic 的产品。）</li><li><strong>OpenAI dots（12/2）</strong>：常驻 ChatGPT Agent，跑在云端电脑上，学习偏好，不聊天时也推进目标（例：OpenTable 订位、Instacart 买菜、盯房源）。Plus、Pro、Business、Enterprise 全球可用，Plus 含一个，逐步开放。美国部分 Plus/Pro 用户可用 ChatGPT Wallet 付款，须用户先批准；据报道卡号对 dot 和商家不可见。PM：订机票 Agent 的竞品形态，“付款前人工批准 + 卡号不暴露”可写进 PRD 安全与权限。（Digital Trends；OpenAI 原文未读）</li><li><strong>Gemini 4 Live / Live Translate（12/2）</strong>：语音指令快 3 倍，首次回复 0.39 秒；翻译第一句 3.2 秒 → 1.83 秒，70 多种语言；Gemini App、AI Studio、Gemini API 上线，Translate 进 Google Meet；未公布定价。PM：语音产品里延迟就是体验。（SiliconANGLE）</li><li><strong>GitHub 热门</strong>（已读仓库主页；star 取自 GitHub API 12/4）</li></ol>
 <div class="tw"><table><tr><th>项目</th><th>做什么</th><th>Star</th></tr><tr><td>wrong-nebula/forma</td><td>Rust 重写无界面 Blender，给 Agent 做 3D 建模；管道脚本输出 STL/STEP/GLB；带 MCP 和 Skill；12/2 创建，跑分自测。MIT</td><td>约 6,700</td></tr><tr><td>EL4CTEO/fast-anything</td><td>只把最慢的 5% 函数交给编程 Agent 改写成 Rust，回放最多 500 次真实调用验证一致后才启用。MIT</td><td>约 6,250</td></tr><tr><td>alesha-pro/llm.asm</td><td>纯 x86-64 汇编写的 Qwen3-0.6B 推理（12 KB），另有裸机 OS 版和迷你 GPT 训练器；速度对比自测。MIT</td><td>约 5,700</td></tr><tr><td>baidu/Unlimited-SVG</td><td>百度开源图片转 SVG 模型，基于 DeepSeek-OCR，约 0.5B 激活参数；需 NVIDIA GPU；对比闭源无数字；权重许可未写明</td><td>约 2,700</td></tr></table></div>
-<h2>AI 实战：让 Agent 改代码，再用“录制回放”证明没改坏</h2>
+</section>
+<section class="sec" id="s3" style="--c:var(--handson)"><span class="pill kick">Hands-on</span><h2>AI 实战：让 Agent 改代码，再用“录制回放”证明没改坏</h2>
 <ul><li>fast-anything 四步：scan（profiling + 录下热点函数真实输入输出）→ port（编程 Agent 生成单函数 Rust 包）→ verify（回放最多 500 次调用 + 边界情况）→ enable/disable（可随时切回）。</li><li>方法：差分测试（旧版本当标准答案）+ 录制回放（测试数据来自真实使用）。</li><li>限制：只能移植顶层、确定性、吃普通数据的函数；需要 Rust 工具链；提速数字为作者自测。</li><li>PM：问三件事——改动范围多小？用什么证明没改坏？能否一键回滚？订机票 Agent：用历史订单回放比较 Agent 与人工客服的决定。</li></ul>
-<h2>产品感：当你的用户是 Agent</h2>
+</section>
+<section class="sec" id="s4" style="--c:var(--product)"><span class="pill kick">Product Sense</span><h2>产品感：当你的用户是 Agent</h2>
 <ul><li>forma 拆解：用户是编程 Agent；问题是 Agent 写 bpy 易错、慢、费 token；设计：4 个 MCP 工具、声明式管道脚本、四视角渲染图反馈、GBNF 语法约束；指标：作者自测通过率 bpy 79.1% vs forma 95.5%–100%（6 个任务，未独立验证）；MIT 开源。</li><li>Agent-first Design：工具少、描述短、错误清楚、结果可检查；度量看任务完成率、重试次数、token。</li><li>小练习：给外部订票 Agent 开航司 MCP 服务器，只给 4 个工具，选哪 4 个？哪个必须用户亲自确认？</li></ul>
-<h2>自测题（附答案）</h2>
+</section>
+<section class="sec" id="s5" style="--c:var(--quiz)"><span class="pill kick">Interview & Quiz</span><h2>自测题（附答案）</h2>
 <ol><li>联合声明说“部分现用加密”受影响，等于 RSA 已被破解吗？答：不等于；未点名算法，“不构成立即且广泛的威胁”，要求加快迁移 PQC。</li><li>差分测试的标准答案从哪来？答：旧版本本身，同样输入下输出一致才通过。</li><li>非农远高于 9 万预期，美债收益率和美元怎么走？答：倾向上行；加息预期更牢、1 月再加息概率上升（还要看工资和修正值）。</li></ol>
-<h2>新术语</h2>
-<div class="tw"><table><tr><th>术语</th><th>解释</th></tr><tr><td>Post-Quantum Cryptography (PQC) 后量子密码</td><td>能抵抗量子计算机攻击的加密算法，NIST 已发布标准</td></tr><tr><td>Harvest Now, Decrypt Later 先收集后解密</td><td>现在截获加密数据，将来能破解时再解密</td></tr><tr><td>Crypto Inventory 加密清单</td><td>盘点系统用了哪些加密算法和密钥</td></tr><tr><td>Differential Testing 差分测试</td><td>用旧版本当标准答案比较新旧输出</td></tr><tr><td>Record &amp; Replay 录制回放</td><td>录下真实调用，之后重放来测试</td></tr><tr><td>Profiling 性能分析</td><td>测量每个函数花了多少时间</td></tr><tr><td>Agent-first Design 以 Agent 为用户的设计</td><td>把 AI Agent 当主要用户来设计接口和指标</td></tr></table></div></main></body></html>
+</section>
+<section class="sec" id="s6" style="--c:var(--words)"><span class="pill kick">Glossary</span><h2>新术语</h2>
+<div class="tw"><table><tr><th>术语</th><th>解释</th></tr><tr><td>Post-Quantum Cryptography (PQC) 后量子密码</td><td>能抵抗量子计算机攻击的加密算法，NIST 已发布标准</td></tr><tr><td>Harvest Now, Decrypt Later 先收集后解密</td><td>现在截获加密数据，将来能破解时再解密</td></tr><tr><td>Crypto Inventory 加密清单</td><td>盘点系统用了哪些加密算法和密钥</td></tr><tr><td>Differential Testing 差分测试</td><td>用旧版本当标准答案比较新旧输出</td></tr><tr><td>Record &amp; Replay 录制回放</td><td>录下真实调用，之后重放来测试</td></tr><tr><td>Profiling 性能分析</td><td>测量每个函数花了多少时间</td></tr><tr><td>Agent-first Design 以 Agent 为用户的设计</td><td>把 AI Agent 当主要用户来设计接口和指标</td></tr></table></div></section>
+<footer class="foot"><span>日日是好日 · EVERY DAY A GOOD DAY</span><span>由 Claude 整理（Anthropic 的 AI）</span></footer>
+</div></body></html>
