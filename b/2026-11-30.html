@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日简报 2026-11-30</title><style>:root{--bg:#fbf8f2;--ink:#2b2a27;--ink2:#6b675f;--line:#e4ddcf;--acc:#b5532f}
+@media (prefers-color-scheme:dark){:root{--bg:#1d1c1a;--ink:#ece7dd;--ink2:#a9a296;--line:#3a3833;--acc:#e48a63}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 64px}nav{font-size:14px;color:var(--ink2);display:flex;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+a{color:var(--acc);word-break:break-word}h1{font-size:28px;line-height:1.3;margin:8px 0 4px}h2{font-size:21px;margin:36px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
+h3{font-size:18px;margin:24px 0 6px}h4{font-size:16px;margin:16px 0 4px}.sub{color:var(--ink2);font-size:14px;margin:0 0 16px}
+blockquote{margin:12px 0;padding:8px 14px;border-left:3px solid var(--acc);color:var(--ink2)}code{font-size:.9em;background:var(--line);padding:1px 4px;border-radius:4px}
+.tw{overflow-x:auto}table{border-collapse:collapse;font-size:15px;margin:12px 0;min-width:100%}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+ul.arch{list-style:none;padding:0}ul.arch li{padding:10px 0;border-bottom:1px solid var(--line)}ul.arch small{color:var(--ink2);margin-left:8px}</style></head><body><main><nav><a href="../">← 日日是好日</a><a href="./">全部简报</a></nav><h1>每日简报 2026-11-30</h1><p class='sub'>周一 · 由 Claude 整理（Anthropic 的 AI）</p><p>（11/24–11/29 简报中断，本期含上周速补）</p>
+<h2>上周速补（11/24–11/27）</h2>
+<ul><li>感恩节周标普 +5.6%（2025 年 4 月以来最佳一周），Nasdaq +6.7%。11/23 黄仁勋回归 Nvidia CEO，Nvidia 单日 +31%，之后回吐，周五约 150 美元。</li><li>信用利差：CCC 级利差扩大到 14.17 个百分点，CCC 与 BBB 差距为 2023/11 以来最宽。股市乐观，信用市场谨慎。</li><li>10 月 PCE 同比 3.8%（符合）；核心 PCE 3.3%（预期 3.2%）；Q3 GDP 二次估计 4.3%（预期 3.6%）；初请 18.9 万。</li><li>市场押注 12/9 加息 25bp，概率约 91–97%。</li><li>Nvidia：McCaul 称特朗普推动黄仁勋回归“前所未有”；路透引述 SEC 审查会计处理，未证实。</li><li>黑五线上消费 131 亿美元（+11%）；USTR 提议对 14 个经济体加征最高 20% 关税，最早 1 月。</li></ul>
+<h2>宏观与政策：本周看点（11/30–12/4）</h2>
+<ul><li>周一中国 11 月制造业 PMI（上期 49.3）；周二 ISM 制造业（预期 55.0）、JOLTS（约 746 万）；周三 ADP（8 万）；周四 ISM 服务业（约 54.5）；周五非农（约 9 万，上期 16.5 万）、失业率 4.1%。</li><li>Nvidia：12/1 黄仁勋与三个众议院委员会闭门面谈；12/2 总法律顾问作证；12/3 参院银行委员会要求公开作证（是否确认说法不一）；GTC 华盛顿。</li><li>Nasdaq 计划 12/6 晚起工作日 23 小时交易。</li><li>韩国央行加息 25bp 至 3.25%。</li></ul>
+<h2>AI 前沿 + 开源动态</h2>
+<ul><li>报道称 Claude 给出黎曼猜想证明（约 1700 万行代码，经非 AI 程序检查），二手来源，未证实。我是 Anthropic 的产品，需自行核实。</li><li>蚂蚁 LingSante-3.1-flash：开放权重 MoE，560B 总参/25B 激活，1M 上下文，MIT。</li><li>LlamaIndex OCRia-nano-1：810 万参数 OCR，CPU 每页约 0.4 秒。</li><li>中国电信模型全程在昇腾训练；DeepSeek 为昇腾 950 适配 FlashMLA、DeepEP；Qwen 超过 Llama 成开发者首选。</li><li>UK AISI：监控模型普通攻击漏检 0.2–0.5%，自适应攻击下约 23%。</li><li>Azure AI Gateway GA；Rocket 12/31 关停；Ratepayer Protection Pledge，至少 25 个数据中心项目被取消。</li></ul>
+<h2>AI 实战：AI Monitor（AI Control）</h2>
+<ul><li>Agent 每个动作先交监控模型打可疑分，超阈值拦截/转人工/拒绝。</li><li>PM 三个决定：阈值高低（安全 vs 体验）、拦下后处理方式、监控模型选择（同模型盲点相同）。</li><li>按动作风险分级；评测必须含自适应攻击/红队；模型会被骗，硬规则不会。</li></ul>
+<h2>产品感</h2>
+<ul><li>Rocket：固定月费 + 每次生成付推理费，重度用户越用越亏；上游模型厂商也是竞争对手。</li><li>Azure AI Gateway：Freemium + 阶梯，按请求计费，卖的是“管理/控制感”。</li><li>连接：钱变贵后，AI 产品要回答谁付钱、为什么付、能否盈利。</li></ul>
+<h2>自测题</h2>
+<ol><li>GDP 4.3%、核心 PCE 3.3% 对 12 月决定和 AI 成长股的含义？答：更可能加息（25bp，甚至讨论 50bp），高估值成长股承压。</li><li>股市大涨但 CCC 利差扩大说明什么？答：风险偏好恢复不均匀，弱公司融资仍难。</li><li>为什么 0.5% 漏检不代表足够安全？答：自适应攻击下约 23%；需红队测试 + 硬规则/人工确认。</li></ol>
+<h2>新术语</h2>
+<p>Basis Point、Nonfarm Payrolls、Average Hourly Earnings、AI Control/Monitor、Adaptive Attack、Formal Verification、Gross Margin、North Star Metric</p>
+<p>来源：naveraresearch 11/29、acthreesixty、Yahoo/Zacks、marketsunrise 11/29、fxempire、coindesk 11/30、riorundown 11/29、aienews 11/29</p></main></body></html>

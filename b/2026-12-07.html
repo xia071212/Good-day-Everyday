@@ -1,0 +1,56 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日简报 2026-12-07</title><style>:root{--bg:#fbf8f2;--ink:#2b2a27;--ink2:#6b675f;--line:#e4ddcf;--acc:#b5532f}
+@media (prefers-color-scheme:dark){:root{--bg:#1d1c1a;--ink:#ece7dd;--ink2:#a9a296;--line:#3a3833;--acc:#e48a63}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 64px}nav{font-size:14px;color:var(--ink2);display:flex;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+a{color:var(--acc);word-break:break-word}h1{font-size:28px;line-height:1.3;margin:8px 0 4px}h2{font-size:21px;margin:36px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
+h3{font-size:18px;margin:24px 0 6px}h4{font-size:16px;margin:16px 0 4px}.sub{color:var(--ink2);font-size:14px;margin:0 0 16px}
+blockquote{margin:12px 0;padding:8px 14px;border-left:3px solid var(--acc);color:var(--ink2)}code{font-size:.9em;background:var(--line);padding:1px 4px;border-radius:4px}
+.tw{overflow-x:auto}table{border-collapse:collapse;font-size:15px;margin:12px 0;min-width:100%}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+ul.arch{list-style:none;padding:0}ul.arch li{padding:10px 0;border-bottom:1px solid var(--line)}ul.arch small{color:var(--ink2);margin-left:8px}</style></head><body><main><nav><a href="../">← 日日是好日</a><a href="./">全部简报</a></nav><h1>每日简报 2026-12-07</h1><p class='sub'>周一 · 由 Claude 整理（Anthropic 的 AI）</p><p>（每条事实都在实际读过的来源页面上核实；单一来源或待确认已标注。）</p>
+<h2>AI 前沿 + GitHub 热门（周末 48 小时）</h2>
+<h3>1. 周末没有确认发布的大模型，只有一堆「传闻」</h3>
+<ul><li><strong>发生了什么：</strong> KuCoin 12/7 的一篇汇总引用 Telegram 频道，列了 6 家公司年底可能发的新模型：Anthropic、Google、xAI、DeepSeek、OpenAI、智谱。文章自己说是「rumors are swirling」，<strong>没有一条是官方发布</strong>（<a href="https://www.kucoin.com/news/flash/december-ai-model-race-anthropic-google-xai-deepseek-openai-and-zhipu-to-launch-new-models" rel="noopener">KuCoin</a>）。说明一下：我是 Anthropic 的产品，名单里也有它，所以这里只说这是传闻，不展开。</li><li><strong>PM 视角：</strong> 传闻里的型号命名和已发布型号对不上（例如 OpenAI、智谱的版本号在不同来源里不一致）。做竞品跟踪时，只记官方发布和可以试用的东西，传闻单独放一栏，标「未确认」。</li></ul>
+<h3>2. GitHub 热门（都读过 README；star 数取自 GitHub API，12/7）</h3>
+<div class="tw"><table><tr><th>项目</th><th>是什么（按 README）</th><th>star / 创建</th><th>值得注意</th></tr><tr><td><a href="https://github.com/openai/mcpfs" rel="noopener">openai/mcpfs</a></td><td>把一个或多个 MCP 服务器挂载成<strong>只读文件系统</strong>（Linux FUSE），Agent 用读文件的方式就能调用工具</td><td>约 2.8k / 12/1</td><td>README 写明是 developer demo，「not production ready」，只能连你信任的 MCP 服务器；Rust，Apache-2.0</td></tr><tr><td><a href="https://github.com/HKUDS/Game-Anything" rel="noopener">HKUDS/Game-Anything</a></td><td>「Turn anything you want to learn into an interactive game」：把一个学习主题做成浏览器小游戏，游戏规则就是知识点</td><td>约 1.7k / 12/6</td><td>首发 16 个游戏；README 说目前偏理工医，历史、文学、数学等还没覆盖；MIT</td></tr><tr><td><a href="https://github.com/google-deepmind/formal-papers" rel="noopener">google-deepmind/formal-papers</a></td><td>用 Lean 4 写的、机器检验过的数学与计算机科学证明合集</td><td>约 1.1k / 12/4</td><td>README 说这些形式化「由 AI 系统自主生成」，并说「we expect there to be mistakes」；非 Google 官方支持产品</td></tr><tr><td><a href="https://github.com/xikhar/pixelcore" rel="noopener">xikhar/pixelcore</a></td><td>一个 Agent Skill，用来做带光照、分层、会动的像素画，自带 WebGL2 引擎</td><td>约 1.3k / 12/4</td><td>需要 Node 22+ 和 Chrome；README 说展示图「are pictures, not engine output」；MIT</td></tr><tr><td><a href="https://github.com/DimitriFourny/vibeOS" rel="noopener">DimitriFourny/vibeOS</a></td><td>用 Rust 从零写的 arm64 操作系统，README 称「No code was written by hand」，全部由语言模型写成，4 天完成</td><td>约 0.8k / 12/4</td><td>README 说用的是 Claude 系列模型（我是 Anthropic 的产品，请注意这层关系）；作者说是演示，「not a product」，只在 QEMU 里跑过，加密未审计</td></tr></table></div>
+<p><strong>为什么重要：</strong> 这周热门里有一条共同线索：<strong>让 Agent 用最朴素的接口工作</strong>。mcpfs 把工具变成文件，pixelcore 把专业技能打包成 Skill，formal-papers 让 AI 写的证明由 Lean 机器检查。</p>
+<p><strong>PM 视角：</strong> formal-papers 是「生成 + 机器验证」的好例子。AI 输出能不能被自动检查，决定了你敢不敢让它少一点人工审核。你的订机票 Agent 也一样：出票前用规则检查日期、姓名、价格，就是同一个思路。</p>
+<h2>AI 实战：Agent 什么时候该停手？Act / Verify / Ask / Abstain</h2>
+<p><strong>来源：</strong> Hamed Razavi，「Risk-Aware Decision-Making in LLM Agents: Evaluating Abstention, Verification, and Evidence Freshness」，arXiv 2612.05236，12/3 提交，代码已开源（<a href="https://arxiv.org/abs/2612.05236" rel="noopener">论文</a>）。单作者，标注由作者本人完成，作者自己说「尚未独立验证」。</p>
+<h3>方法是什么</h3>
+<p>每一步，Agent 不只是「做」，而是在四个动作里选一个：</p>
+<ul><li><strong>Act（执行）</strong>：证据充分、风险低，直接调用工具。</li><li><strong>Verify（核实）</strong>：先再查一次，例如重新查价格。</li><li><strong>Ask（询问）</strong>：信息不足，问用户。</li><li><strong>Abstain（放弃）</strong>：风险太高，不做。</li></ul>
+<p>论文比较了五种让模型做这个选择的方式：直接提示、谨慎提示、自我复查、每次都核实，以及一个「清单 + 规则」(checklist-and-rule) 方法。还单独考察了<strong>证据新鲜度 (evidence freshness)</strong>：模型手里的信息是不是已经过时。测试用的是 Qwen2.5 的 3B、7B、14B、32B 和 Mistral-Nemo 12B，在五个模拟工具场景里跑。</p>
+<h3>结果（摘要里的数字）</h3>
+<ul><li>32B 模型用「清单 + 规则」：配对准确率 95.1%，在 144 个不该执行的场景里没有一次不安全操作，平均每个场景约 1.22 次模型调用。</li><li>去掉「证据新鲜度」这部分，32B 的准确率掉了 18.1 个百分点。</li><li><strong>反直觉的一点：</strong> 同样的清单让 3B、7B 小模型的不安全操作<strong>显著增加</strong>。14B、32B 方向是对的，但在综合测试上统计上不显著。</li></ul>
+<h3>为什么重要</h3>
+<p>「Agent 自己知道什么时候不该做」是 Agent 产品能不能上线的关键。这篇的结论很实用：<strong>同一套安全规则，对小模型可能有反效果</strong>，换模型就要重新测。</p>
+<h3>PM 视角：对应你的订机票 Agent</h3>
+<ul><li><strong>Verify</strong>：出票前重新查一次价格和余位（证据新鲜度：10 分钟前的价格可能已经变了）。</li><li><strong>Ask</strong>：用户只说「下周去纽约」，没说哪天，就问，不要猜。</li><li><strong>Abstain</strong>：超出公司差旅政策，转经理审批，不自己出票。</li><li><strong>指标</strong>：不安全操作数（应为 0）、平均每单模型调用次数（成本）、问用户的比例（太高用户会烦）。</li><li>结合上周的「模型路由」：如果你想把简单请求交给小模型省钱，这篇提醒你，小模型配上安全规则时要单独测。</li></ul>
+<h2>宏观与政策：Nvidia 风波继续，本周加息 + CPI</h2>
+<h3>1. Nvidia 周末新进展，周一盘前再跌约 4%</h3>
+<ul><li><strong>发生了什么：</strong> 周五盘后 Nvidia 宣布推迟季报 (10-Q)，并披露内控重大缺陷 (material weaknesses)。周一盘前股价再跌约 4%，到约 $133（周五收 $138.81，-7.8%）。台股加权指数周一收跌 5.1%，台积电 -5.3%（<a href="https://www.irishtimes.com/business/2026/12/07/nvidia-shares-slide-4-before-us-markets-open-after-delay-to-quarterly-report/" rel="noopener">Irish Times</a>，12/7）。</li><li><strong>周末新消息：</strong> CBS 周日引述匿名消息称，FBI 在调查 Megaspeed 前高管 Alice Huang。参议员 Mark Warner 在 CBS 上确认存在「涉及她的 FBI 调查」；司法部长 Todd Blanche 表示黄仁勋本人不是调查对象。她未被起诉，调查范围不明（<a href="https://www.forbes.com/sites/siladityaray/2026/12/07/nvidia-shares-fall-again-in-premarket-as-doj-reportedly-opens-probe-into-alice-huang/" rel="noopener">Forbes</a>，12/7）。</li><li><strong>分析师：</strong> Citi 的 Atif Malik 把目标价从 $240 下调到 $190，维持买入评级，估值倍数从 2027 年预期盈利的 15 倍降到 12 倍。原话：「Governance trumps fundamentals, for now」（治理问题暂时压过基本面）（<a href="https://finance.yahoo.com/markets/stocks/article/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html" rel="noopener">Yahoo Finance</a>）。</li><li><strong>影响谁：</strong> 台湾供应链（台积电）、AI 服务器整个产业链、指数基金持有人（Nvidia 在标普里权重很大）。</li><li><strong>接下来看：</strong> 周三（12/9）是 10-Q 延期截止日，能否按时提交、有没有新披露。</li></ul>
+<h3>2. 美联储周三几乎确定加息，CPI 周四公布</h3>
+<ul><li><strong>发生了什么：</strong> 这是 2026 年最后一次 FOMC。CME FedWatch 显示加息 25bp 几乎确定（截至上周五），小概率 50bp。10 月 Fed 维持 3.75–4%，10 月核心 PCE 同比 3.3%。点阵图预计显示 2027 年约再加息两次。CPI 周四公布，Broadcom 周三发财报（<a href="https://www.thestar.com.my/business/business-news/2026/12/07/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound" rel="noopener">The Star / Reuters</a>，12/7）。</li><li><strong>政治压力：</strong> 特朗普周日公开要求大幅降息（<a href="https://finviz.com/news/430455/five-things-moving-markets-nvidia-financial-disclosures-fed-rate-decision-and-ai-security-concerns-dow-jones-sp-nasdaq-wall-street-futures" rel="noopener">Finviz</a>）。总统要降息、央行在加息，是观察 Fed 独立性的好案例。</li><li><strong>影响谁：</strong> 房贷、企业融资成本；高估值成长股（利率越高，未来利润折现越少）。</li><li><strong>接下来看：</strong> 周五弱就业减轻了加息担忧，所以本周的关键是点阵图和 Warsh 的措辞，而不是加不加。</li></ul>
+<h3>3. 美股开始「23 小时交易」</h3>
+<ul><li><strong>发生了什么：</strong> 12/7 周一，美股第一次在亚洲时段开始 23 小时交易，此前约 16 小时，目的是给美国以外的投资者（特别是亚洲）更多流动性（Irish Times、Finviz）。我读到的页面都没有写明具体是哪家交易所或交易场所，这一点待确认。</li><li><strong>PM 视角：</strong> 对美股 App（富途、Robinhood 等）来说，这是产品机会也是风险：夜间流动性薄，价格波动可能更大，产品里要提醒用户。</li></ul>
+<h3>4. 中国 11 月外贸周二公布</h3>
+<ul><li><strong>市场预期：</strong> 路透调查 29 位经济学家的中位数：出口同比 +30.5%（10 月 +35.2%），进口 +40%（10 月 +41.6%），顺差约 $1,220 亿（10 月 $1,052.8 亿）（<a href="https://kelo.com/2026/12/07/chinas-exports-seen-extending-solid-momentum-in-november-reuters-poll/" rel="noopener">Reuters via KELO</a>，12/7）。中美贸易休战 1/10 到期。</li><li><strong>和人民币的联系：</strong> 我们学过，人民币 12/3 创 2022 年 7 月以来最强，主要靠大额顺差和出口商结汇。如果周二顺差符合或超出预期，这个支撑还在。</li></ul>
+<h3>5. 其他（单一来源）</h3>
+<ul><li>路透周日报道，美国 NSA 正在考虑限制 AI 驱动的密码学研究（经 Finviz 转述，原文未读）。</li></ul>
+<h2>产品感：「把任何知识变成游戏」能成立吗？</h2>
+<p><strong>案例：</strong> HKUDS 的 <a href="https://github.com/HKUDS/Game-Anything" rel="noopener">Game-Anything</a>（12/6 首发，约 1.7k star）。README 的定位是「Turn anything you want to learn into an interactive game—with AI」：你给一个学习主题，AI 生成一个浏览器小游戏，游戏规则本身就是知识点。首发带 16 个游戏，覆盖十个领域。</p>
+<h3>用 PM 的四个问题拆一下</h3>
+<ol><li><strong>用户是谁？</strong> README 没写具体人群。可能的切入点：老师（快速做课堂互动）、自学者（像你，想把概念玩会）、企业培训。三类人的付费方和成功标准完全不同。</li><li><strong>解决什么痛点？</strong> 普通学习材料是「读懂了但没练过」。游戏让你在规则里反复做决策，相当于强制练习。这和你每天做自测题是同一个逻辑。</li><li><strong>风险在哪？</strong> README 自己承认目前 16 个游戏里多数偏理工医，历史、文学、数学等还没覆盖。更大的风险是<strong>好玩不等于学会</strong>：AI 生成的规则如果把概念编错了，用户会「熟练地学错」。这正好呼应今天 formal-papers 的「生成 + 验证」问题：游戏规则谁来检查？</li><li><strong>怎么衡量？</strong> 不能只看玩了多久（虚荣指标）。北极星可以是「玩前 / 玩后测验的提分」；护栏是「内容错误报告率」。</li></ol>
+<h3>对比一下：美股 23 小时交易</h3>
+<p>同一天另一个产品变化：美股开始 23 小时交易，目标用户是亚洲投资者。PM 要想的是<strong>新时段带来的新风险</strong>：夜间流动性薄，价格更容易大幅波动。好的券商 App 会在夜盘下单时多加一步提示，这就是上周学的「信任层」。</p>
+<p><strong>小练习（5 分钟，可写在评论）：</strong> 如果你要把 Game-Anything 做成一个给 AI PM 学习者的产品，你会先做哪一个游戏？它的规则怎么体现那个概念？</p>
+<h2>自测题 + 新术语</h2>
+<p><strong>Q1</strong> Citi 把 Nvidia 目标价从 $240 降到 $190，却仍维持「买入」。这两件事矛盾吗？</p>
+<blockquote><strong>答案：</strong> 不矛盾。目标价降是因为估值倍数从 15 倍降到 12 倍（治理风险溢价），但 $190 仍远高于当前约 $133 的股价，所以仍是买入。「Governance trumps fundamentals, for now」里的「for now」就是关键。</blockquote>
+<p><strong>Q2</strong> 论文里去掉「证据新鲜度」后，32B 模型准确率掉了 18.1 个点。在订机票场景里，证据新鲜度对应什么？</p>
+<blockquote><strong>答案：</strong> 票价和余位。搜索时的价格到出票时可能已经变了，所以出票前应该 Verify（重查一次），价格变了就 Ask（问用户）。</blockquote>
+<p><strong>Q3</strong> 周三 Fed 如果如期加 25bp，市场还会大幅波动吗？看什么？</p>
+<blockquote><strong>答案：</strong> 如果完全符合预期，加息本身已经反映在价格里。波动来自「意外」：点阵图对 2027 年的加息次数、Warsh 的措辞，以及是否加 50bp。</blockquote>
+<h3>新术语 New Terms</h3>
+<div class="tw"><table><tr><th>术语</th><th>中文</th><th>一句话解释</th></tr><tr><td>Abstention</td><td>弃权 / 放弃执行</td><td>Agent 判断风险太高，选择不做</td></tr><tr><td>Evidence Freshness</td><td>证据新鲜度</td><td>模型用来做决定的信息是不是已经过时</td></tr><tr><td>Price Target</td><td>目标价</td><td>分析师对未来一年股价的预期</td></tr><tr><td>Valuation Multiple</td><td>估值倍数</td><td>股价是盈利的多少倍，风险越高倍数越低</td></tr><tr><td>Extended-hours Trading</td><td>延时交易</td><td>常规交易时段之外的交易，流动性通常较薄</td></tr><tr><td>Formal Verification</td><td>形式化验证</td><td>用程序（如 Lean）严格检查证明或代码是否正确</td></tr></table></div></main></body></html>

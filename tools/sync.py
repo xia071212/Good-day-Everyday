@@ -5,7 +5,8 @@ Usage:
   python3 tools/sync.py briefing path/to/YYYY-MM-DD.json   # a briefings/{date} doc
   python3 tools/sync.py picks    path/to/YYYY-MM-DD.json   # a picks/{monday} doc (filename = Monday)
 
-Only public fields are kept: briefings drop `doc` (private Claude Doc link),
+Only public fields are kept: briefings drop the private Claude Doc link and tasks
+(`doc` points to the public b/DATE.html page when it exists),
 picks drop `wants`. Updates data/meta.json with today's date.
 """
 import json, os, sys, datetime
@@ -22,7 +23,11 @@ doc = json.load(open(path, encoding="utf8"))
 key = doc.get("date") or doc.get("week") or os.path.basename(path)[:-5]
 if kind == "briefing":
     rows = {x["date"]: x for x in load("briefings.json", [])}
-    rows[key] = {"date": key, **{k: doc[k] for k in ("tag", "headlines", "tracks") if k in doc}}
+    row = {"date": key, **{k: doc[k] for k in ("tag", "headlines", "tracks") if k in doc}}
+    row.get("tracks", {}).pop("task", None)  # tasks stay private
+    if os.path.exists(os.path.join(ROOT, "b", key + ".html")):
+        row["doc"] = "b/" + key + ".html"  # public full-text page, never the private Claude Doc
+    rows[key] = row
     save("briefings.json", [rows[k] for k in sorted(rows)])
 elif kind == "picks":
     p = load("picks.json", {})

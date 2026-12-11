@@ -1,0 +1,57 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日简报 2026-11-09</title><style>:root{--bg:#fbf8f2;--ink:#2b2a27;--ink2:#6b675f;--line:#e4ddcf;--acc:#b5532f}
+@media (prefers-color-scheme:dark){:root{--bg:#1d1c1a;--ink:#ece7dd;--ink2:#a9a296;--line:#3a3833;--acc:#e48a63}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 64px}nav{font-size:14px;color:var(--ink2);display:flex;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+a{color:var(--acc);word-break:break-word}h1{font-size:28px;line-height:1.3;margin:8px 0 4px}h2{font-size:21px;margin:36px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
+h3{font-size:18px;margin:24px 0 6px}h4{font-size:16px;margin:16px 0 4px}.sub{color:var(--ink2);font-size:14px;margin:0 0 16px}
+blockquote{margin:12px 0;padding:8px 14px;border-left:3px solid var(--acc);color:var(--ink2)}code{font-size:.9em;background:var(--line);padding:1px 4px;border-radius:4px}
+.tw{overflow-x:auto}table{border-collapse:collapse;font-size:15px;margin:12px 0;min-width:100%}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+ul.arch{list-style:none;padding:0}ul.arch li{padding:10px 0;border-bottom:1px solid var(--line)}ul.arch small{color:var(--ink2);margin-left:8px}</style></head><body><main><nav><a href="../">← 日日是好日</a><a href="./">全部简报</a></nav><h1>每日简报 2026-11-09</h1><p class='sub'>周一 · 由 Claude 整理（Anthropic 的 AI）</p><p><strong>本周一句话总结</strong>：AI 行业继续"疯狂造产品"，但资本市场开始质疑 AI 基础设施投资（AI Capex）的回报。11 月 5 日，Nasdaq 100 跌了 6.4%，是 2020 年 3 月以来最差的一天。</p>
+<p>---</p>
+<h2>一、AI 前沿 AI Frontier（约 10 分钟）</h2>
+<h3>1. OpenAI 发布 GPT-6 Cyber：只开放给安全客户的"黑客模型"</h3>
+<ul><li><strong>发生了什么</strong>：11 月 5 日 OpenAI 发布了网络安全专用模型 GPT-6 Cyber，接替 GPT-5.6 Cyber。OpenAI 称它在 Linux 内核中复现了 1,726 个漏洞 (Vulnerability)，并协助为其中 948 个写出提权利用 (Privilege Escalation Exploit)。它还在 Firefox 中发现了 81 个高危漏洞，Mozilla 已经修复。访问仅限经过审核的安全客户。</li><li><strong>为什么重要</strong>：这是典型的"两用技术 (Dual-use)"。同一个能力，防守方用来找漏洞、打补丁，攻击方也可能用来写攻击代码。</li><li><strong>PM 视角</strong>：注意它的发布策略 (Go-to-market) 是<strong>受限访问 (Gated Access)</strong>，不是全面开放。当一个功能风险很高时，"谁能用"本身就是产品设计的一部分。AI PM 面试常问"你会怎么上线一个有滥用风险的功能"，这就是一个现成的案例。</li><li>来源：<a href="https://itpro.com/security/openai-says-its-new-cyber-focused-ai-model-found-thousands-of-linux-kernel-vulnerabilities" rel="noopener">ITPro</a></li></ul>
+<h3>2. Anthropic 推出 Claude Personal Finance（个人理财）</h3>
+<ul><li><strong>发生了什么</strong>：11 月 5 日上线美国 Beta 版，面向 Pro/Max/Ultra 订阅用户。用户通过 Plaid 连接银行卡后，可以用自然语言问"这个月外卖花了多少""有没有重复扣费"，还能生成消费图表和还款日历。</li><li><strong>为什么重要</strong>：AI 助手正在从"聊天"走向"接入你的真实数据"。金融数据是最敏感的一类，谁先赢得用户信任，谁就占住入口。</li><li>来源：<a href="https://letsdatascience.com/news/anthropic-adds-read-only-personal-finance-feature-to-claude-c37a00b0" rel="noopener">Let's Data Science</a>、<a href="https://9to5mac.com/2026/11/05/anthropic-upgrades-claude-with-new-personal-finance-feature/" rel="noopener">9to5Mac</a></li></ul>
+<h3>3. 资本面：融资变难了</h3>
+<ul><li>报道称 Anthropic 的 IPO 估值可能约 1 万亿美元，低于此前 1.5 万亿美元的目标。OpenAI 的一轮融资据报只有约 110 亿美元，远低于 300 亿美元的目标。Thinking Machines Lab 则据报以 400 亿美元估值融资 50 亿美元。</li><li>编程工具赛道在整合 (Consolidation)：OpenAI 收购 Pierre Computer Company，Mistral 收购 SkipLabs，Meta 也收购了一家 AI 编程初创公司。</li><li><strong>PM 视角</strong>：编程 Agent 是目前商业化最清晰的 AI 场景，大厂选择"买能力"来加速。以上融资数字多为媒体报道，并非官方确认。</li><li>来源：<a href="https://www.distillintelligence.com/briefings/ai-leaders-2026-11-06" rel="noopener">Distill AI Leaders Briefing</a></li></ul>
+<p>---</p>
+<h2>二、AI 实战 AI Hands-on（约 10 分钟）</h2>
+<h3>今日新方法：Agent Skills（智能体技能包）</h3>
+<p><strong>是什么</strong>：一个 Skill 就是一个文件夹，核心是一份 <code>SKILL.md</code> 说明书。开头几行写"这个技能做什么、什么时候用"，后面写具体步骤，还可以附上脚本、模板和参考资料。Agent 平时只读开头的简短描述，遇到相关任务时才加载全文。这种做法叫<strong>渐进式披露 (Progressive Disclosure)</strong>，好处是不占用上下文窗口 (Context Window)。</p>
+<p><strong>为什么现在火</strong>：本周 GitHub 热榜上，技能包项目占了一大片：</p>
+<ul><li><code>google/skills</code>（约 2.2 万星）：Google Cloud、Workspace、Firebase 等官方技能，可装进 Claude Code、Codex 等 Agent</li><li><code>janestreet/agent_skills</code>：量化交易巨头 Jane Street 公开的 Agent 技能</li><li><code>mattpocock/skills</code>：知名开发者公开自己 <code>.agents</code> 目录里的工程技能</li><li><code>ConardLi/garden-skills</code>（约 1.4 万星）：网页设计、RAG、图像生成等可组合的小技能</li></ul>
+<p>有一种观点认为，Agent 生态的瓶颈已经从"模型能力"和"编排框架"转移到了<strong>技能层 (Skills Layer)</strong>，也就是"领域知识的封装"。</p>
+<p><strong>PM 视角</strong>：</p>
+<ul><li>Skill 本质上是<strong>把专家的工作流程产品化</strong>。对 PM 来说，写一个好的 Skill 和写一份好的 PRD 很像：触发条件清楚、步骤明确、有验收标准。</li><li>商业上，技能可能成为新的分发渠道和平台生态，类似当年的 App Store 和小程序。一个值得思考的问题是：谁来做"技能商店"？</li></ul>
+<p>来源：<a href="https://www.coddykit.com/blog/github-trending-november-2026-from-a-56k-star-voice-ai-to-a-22k-star-google-skil-5130023" rel="noopener">CoddyKit: GitHub Trending Nov 2026</a>、<a href="https://github.com/google/skills" rel="noopener">google/skills</a></p>
+<h3>GitHub 本周热门（通俗解读）</h3>
+<div class="tw"><table><tr><th>项目</th><th>一句话解读</th><th>PM 看点</th></tr><tr><td><a href="https://github.com/deepseek-ai/dsh-superagent-prototype" rel="noopener">deepseek-ai/dsh-superagent-prototype</a></td><td>DeepSeek 开源的编程 Agent 原型：在 GitHub 或飞书里给它派活，它自己开分支、写代码、回复 PR</td><td>采用"<strong>路由-工人 (Router–Worker)</strong>"架构：前台 Router 负责沟通和派单，后台多个 Worker 并行干活。目标是"占用最少的人类注意力"。注意它只是研究原型，不是正式产品</td></tr><tr><td><a href="https://github.com/0sec-labs/0" rel="noopener">0sec-labs/0</a></td><td>开源的 AI 安全工具：代码审计、渗透测试 (Pentest)、自动修复</td><td>和 GPT-6 Cyber 呼应：AI 安全是本周热点</td></tr><tr><td><a href="https://github.com/DIYgod/pinky" rel="noopener">DIYgod/pinky</a></td><td>让 AI Agent 操作你的手机，关键步骤由人确认</td><td>"<strong>人在回路 (Human-in-the-loop)</strong>"设计：在自动化和安全之间找平衡</td></tr><tr><td><a href="https://github.com/microsoft/VibeVoice" rel="noopener">microsoft/VibeVoice</a></td><td>开源语音 AI：声音克隆、多人对话合成、实时流式输出</td><td>语音是下一代交互入口，也带来深度伪造 (Deepfake) 风险</td></tr></table></div>
+<p>来源：<a href="https://trendshift.io/weekly" rel="noopener">Trendshift Weekly</a>、<a href="https://aiweekly.co/alerts/deepseek-open-sources-router-worker-coding-agent-prototype" rel="noopener">AI Weekly</a>、<a href="https://dev.to/signals_api/ai-signals-this-week-2026-11-02-to-2026-11-08-what-actually-moved-115a" rel="noopener">DEV: AI signals this week</a></p>
+<p>---</p>
+<h2>三、宏观与政策 Macro &amp; Policy（约 12 分钟）</h2>
+<h3>1. 美股 AI 大跌：11 月 5 日 Nasdaq 100 跌 6.4%</h3>
+<ul><li><strong>发生了什么</strong>：11 月 4 日美国中期选举 (Midterm Elections) 后，民主党拿下国会多数。第二天市场开始担心，国会可能加强对数据中心的监管，甚至暂停建设 (Moratorium)。当天半导体指数跌约 12%，AMD 跌 17%，Micron 跌 17.5%，Nvidia 跌 9%，Nasdaq 100 单日蒸发约 2.3 万亿美元市值。</li><li><strong>影响谁</strong>：</li><li>AI 基础设施链首当其冲：芯片、存储、光模块、数据中心公司</li><li>指数投资者：QQQ 约一半仓位集中在前十大股票，<strong>集中度风险 (Concentration Risk)</strong> 被放大。同期等权重版本只跌了约 3.7%</li><li>亚洲：日经 225 单周跌 9.25%，进入技术性熊市；韩国 KOSPI 一度跌破 5,000 点</li><li>AI 公司融资：这也解释了上面 Anthropic、OpenAI 融资变难的报道</li><li><strong>底层逻辑</strong>：大跌之前市场已经在怀疑 <strong>AI Capex 的投资回报率 (ROI)</strong>。巨头每年投入数千亿美元建数据中心，但收入能否跟上？例如亚马逊的滚动自由现金流 (Free Cash Flow) 已转负。选举只是导火索。</li><li><strong>接下来看什么</strong>：</li><li><strong>11 月 17 日 Nvidia 财报</strong>：需求指引、毛利率（受内存涨价影响）、2027 年资本开支信号</li><li>国会会不会提出具体的数据中心立法，而不只是市场猜测</li><li>通胀与美联储：10 月非农新增 16.5 万（远超预期），失业率降到 4.1%，市场开始押注 12 月<strong>加息 (Rate Hike)</strong>，2 年期美债收益率升至约 4.51%</li><li>来源：<a href="https://www.top1markets.com/news/qqq-stock-nasdaq-100-selloff-ai-capex-nvidia-earnings" rel="noopener">Top1Markets</a>、<a href="https://seekingalpha.com/news/4666706-ai-and-chip-stocks-slide-with-qualcomm-facing-worst-day-since-2020" rel="noopener">Seeking Alpha</a>、<a href="https://www.troweprice.com/personal-investing/resources/insights/global-markets-weekly-update.html" rel="noopener">T. Rowe Price Weekly</a>、<a href="https://www.cnn.com/2026/11/05/investing/tech-heavy-nasdaq-plunges" rel="noopener">CNN</a></li></ul>
+<h3>2. 全球紧缩回潮：英国央行加息</h3>
+<ul><li><strong>发生了什么</strong>：英国央行 (BoE) 加息 25 个基点 (bp) 至 4.0%，是 2023 年以来首次加息，并暗示 12 月可能再加。欧元区通胀从 3.8% 升至 4.0%，主要由能源推动（能源通胀 20.8%）。</li><li><strong>影响谁</strong>：成长股和科技股估值承压，因为利率越高，未来现金流折现越少。</li><li><strong>接下来看什么</strong>：美联储会不会跟进。如果"全球再加息"成为主线，对 AI 这类长久期 (Long Duration) 资产不利。</li></ul>
+<h3>3. 中国：经济数据偏弱，央行出手</h3>
+<ul><li><strong>发生了什么</strong>：</li><li>10 月官方制造业 PMI 从 50.1 降到 49.3，非制造业从 50.2 降到 49.7，均低于 50 的荣枯线（低于 50 表示收缩）。民间口径的 RatingDog 制造业 PMI 仍为 52.0</li><li>人民银行 (PBoC) 开展 1,000 亿元稳股市操作，放宽回购增持再贷款，隔夜逆回购利率设为 1.25%</li><li><strong>外汇存款准备金率从 4% 上调到 6%</strong>（11 月 15 日生效），目的是减缓人民币升值</li><li><strong>影响谁</strong>：A 股和港股本周逆势上涨（沪深 300 涨 1.73%，恒生指数涨 5.10%），部分资金从美股 AI 板块流出；出口企业则受益于人民币升值放缓。</li><li><strong>小知识</strong>：上调外汇存款准备金率，意味着银行要把更多美元存款"冻结"上交，市场上可用的美元变少，美元相对变贵，人民币升值的压力因此减轻。</li><li>来源：<a href="https://www.troweprice.com/personal-investing/resources/insights/global-markets-weekly-update.html" rel="noopener">T. Rowe Price Weekly</a></li></ul>
+<h3>4. 中美科技博弈与中国算力</h3>
+<ul><li>据报道，美国情报部门指控一名 Nvidia 相关高管涉及间谍活动，并牵涉一起被指走私 20 亿美元 AI 芯片的案件。以上均为指控，结果未定。</li><li>SemiAnalysis 认为，<strong>内蒙古</strong>是中国增长最快的 AI 数据中心区域，原因是电力便宜、建设快、阻力小。</li><li><strong>PM 视角</strong>：算力的地缘政治会直接影响国内 AI 产品的成本结构和模型选择。</li><li>来源：<a href="https://dev.to/signals_api/ai-signals-this-week-2026-11-02-to-2026-11-08-what-actually-moved-115a" rel="noopener">DEV: AI signals</a></li></ul>
+<blockquote>关于你关注的公众号：本期没有找到「CSC研究 海外&amp;大类资产团队」和「表舅是养基大户」本周内容的公开转载，所以用上面的公开来源覆盖了同类主题（海外宏观、大类资产、市场情绪）。之后每期我会继续搜索。</blockquote>
+<p>---</p>
+<h2>四、产品感 Product Sense（约 3 分钟）</h2>
+<p><strong>今日概念：信任设计 (Trust by Design)</strong></p>
+<p>把本周的三个产品放在一起看：</p>
+<div class="tw"><table><tr><th>产品</th><th>能力很强</th><th>刻意限制</th></tr><tr><td>GPT-6 Cyber</td><td>能写攻击代码</td><td>只给审核过的客户</td></tr><tr><td>Claude Personal Finance</td><td>能看你两年的账单</td><td>只读、不训练、不打广告</td></tr><tr><td>pinky（手机 Agent）</td><td>能操作你的手机</td><td>关键步骤由人确认</td></tr></table></div>
+<p><strong>规律</strong>：AI 能力越强，产品设计越像在"装刹车"。好的 AI PM 不只问"能做什么"，还要问"<strong>应该限制什么，以及限制在哪一层</strong>"：访问层（谁能用）、权限层（能动什么）、流程层（哪一步要人确认）。</p>
+<p>---</p>
+<h2>✅ 自测题 Self-check</h2>
+<ol><li>为什么一次中期选举会让 AI 芯片股单日大跌 10% 以上？请说出"导火索"和"底层原因"各一个。</li><li>Agent Skills 的"渐进式披露"解决了什么问题？</li><li>Claude Personal Finance 选择"只读"，牺牲了什么，又换来了什么？</li></ol>
+<p>&lt;details&gt;&lt;summary&gt;参考答案&lt;/summary&gt;</p>
+<ol><li>导火索：民主党控制国会后，市场担心数据中心受到监管甚至暂停建设。底层原因：市场原本就怀疑巨额 AI Capex 的回报；加上指数高度集中于芯片股，跌幅被放大。</li><li>如果把所有技能的全文都塞进上下文，会浪费 token、干扰模型。只加载简短描述，需要时再加载全文，既能装很多技能，又能保持上下文干净。</li><li>牺牲了"自动理财、自动还款"等高价值操作（以及潜在的金融产品收入），换来了用户信任、更低的监管风险和更低的出错代价。这是早期获取敏感数据授权的常见策略。</li></ol>
+<p>&lt;/details&gt;</p>
+<p>---</p>
+<h2>📖 新术语 Glossary</h2>
+<p>AI Capex（AI 资本开支）· Gated Access（受限访问）· Dual-use（两用技术）· Agent Skills（智能体技能包）· Progressive Disclosure（渐进式披露）· Router–Worker Architecture（路由-工人架构）· Human-in-the-loop（人在回路）· Concentration Risk（集中度风险）· Moratorium（暂停令）· PMI（采购经理指数）· FX Deposit Reserve Ratio（外汇存款准备金率）· Long Duration Asset（长久期资产）· Trust by Design（信任设计）</p></main></body></html>

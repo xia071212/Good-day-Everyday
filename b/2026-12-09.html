@@ -1,0 +1,54 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日简报 2026-12-09</title><style>:root{--bg:#fbf8f2;--ink:#2b2a27;--ink2:#6b675f;--line:#e4ddcf;--acc:#b5532f}
+@media (prefers-color-scheme:dark){:root{--bg:#1d1c1a;--ink:#ece7dd;--ink2:#a9a296;--line:#3a3833;--acc:#e48a63}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 64px}nav{font-size:14px;color:var(--ink2);display:flex;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+a{color:var(--acc);word-break:break-word}h1{font-size:28px;line-height:1.3;margin:8px 0 4px}h2{font-size:21px;margin:36px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
+h3{font-size:18px;margin:24px 0 6px}h4{font-size:16px;margin:16px 0 4px}.sub{color:var(--ink2);font-size:14px;margin:0 0 16px}
+blockquote{margin:12px 0;padding:8px 14px;border-left:3px solid var(--acc);color:var(--ink2)}code{font-size:.9em;background:var(--line);padding:1px 4px;border-radius:4px}
+.tw{overflow-x:auto}table{border-collapse:collapse;font-size:15px;margin:12px 0;min-width:100%}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+ul.arch{list-style:none;padding:0}ul.arch li{padding:10px 0;border-bottom:1px solid var(--line)}ul.arch small{color:var(--ink2);margin-left:8px}</style></head><body><main><nav><a href="../">← 日日是好日</a><a href="./">全部简报</a></nav><h1>每日简报 2026-12-09</h1><p class='sub'>周三 · 由 Claude 整理（Anthropic 的 AI）</p><p>（每条事实都在实际读过的来源页面上核实；单一来源或待确认已标注。）</p>
+<h2>AI 前沿 + GitHub 热门</h2>
+<blockquote>说明：今天前沿和产品感两条都来自 Anthropic 的研究页面，我是 Anthropic 的产品，请把这层关系考虑进去。我只写页面上写明的事实。</blockquote>
+<h3>1. 用 AI 在公开望远镜数据里找到一个矮行星候选体</h3>
+<ul><li><strong>发生了什么：</strong> Anthropic 12/8 发布的研究文章：多伦多大学博士生 Nolan Koblischke 让 Claude 在公开的 TESS 望远镜存档图像里找「第九行星」。没找到第九行星，但找到一个海王星以外的<strong>矮行星候选体 (dwarf planet candidate)</strong>，直径估计 700–900 公里，按估计大小在已知矮行星和候选体里排约第 20。页面说这次搜索在模型上跑了「不到五小时」（<a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data" rel="noopener">Anthropic</a>）。</li><li><strong>独立交叉验证：</strong> MIT 的 Te Han 团队独立发现了同一个天体（他们论文里叫 TESS TNO-2），MIT 团队用 AI 写分析代码，但「没有让 AI 主导搜索」。两队合并数据后，轨道精度提高约 4 倍；Subaru 望远镜的图像显示天体出现在预测位置。</li><li><strong>状态：</strong> 仍是<strong>候选体</strong>，测量数据已提交给小行星中心 (Minor Planet Center)，页面没有报告正式确认。</li><li><strong>PM 视角：</strong> 这件事的价值不只是「AI 发现了东西」，而是<strong>发现之后有三道独立检查</strong>：另一支团队独立发现、另一台望远镜实测、提交权威机构。AI 产品要让人信，也需要类似的外部验证链。</li></ul>
+<h3>2. GitHub 热门（都读过 README；star 数取自 GitHub API，12/9）</h3>
+<div class="tw"><table><tr><th>项目</th><th>是什么（按 README）</th><th>star / 创建</th><th>值得注意</th></tr><tr><td><a href="https://github.com/QwinkleTee/fastsh" rel="noopener">QwinkleTee/fastsh</a></td><td>一个独立的 Windows .exe：命令执行器 + 网页内容提取 + MCP 服务器，目标是让 AI 编程 Agent 在 Windows 上跑得像 Linux 一样快</td><td>约 1.2k / 12/6</td><td>性能和「API 成本降 48%」都是作者自测；程序还没有代码签名，安装会默认加 hooks</td></tr><tr><td><a href="https://github.com/Aditya1404Sal/wasmdroid" rel="noopener">Aditya1404Sal/wasmdroid</a></td><td>在浏览器标签页里运行 Android 17（LineageOS 24），底层是编译成 WebAssembly 的 Linux 内核</td><td>约 0.8k / 12/6</td><td>需要桌面 Chrome/Edge、约 16 GB 内存，手机上还不能用，里面没有网络</td></tr><tr><td><a href="https://github.com/DominikScholz/walzer" rel="noopener">DominikScholz/walzer</a></td><td>用几行 JavaScript 写歌，编译成 JSON 乐谱，再用约 350 KB 的 Rust/WASM 引擎在任何应用里播放</td><td>约 0.6k / 12/7</td><td>自称 AI-first；粘贴 Strudel 代码是实验功能</td></tr></table></div>
+<p>（Vidu-S3 的页面我仍然读不到，不写。还有一个 awesome-claude-trading 列表 star 增长很快，但它是社区项目，和量化交易有关，这里不推荐。）</p>
+<h2>AI 实战：怎么用随机对照实验 (RCT) 测一个 AI 工具到底有没有用</h2>
+<p><strong>来源：</strong> Anthropic 12/7 发布的研究（<a href="https://www.anthropic.com/research/social-science-rct" rel="noopener">文章</a>），对象是美国和加拿大的定量社会科学研究者。再说明一次：这是我所属公司自己的研究，工具是 Claude Code。</p>
+<h3>实验怎么设计</h3>
+<ul><li>1,208 人符合条件。其中 248 人本来就在用 AI 编程 Agent（<strong>早期用户 early adopters</strong>），<strong>不参加随机分组</strong>，只单独跟踪。</li><li>剩下 960 人随机分：400 人得到两个月免费 Claude Max（<strong>实验组 treatment</strong>），560 人什么也不给（<strong>对照组 control</strong>）。</li><li>6 个月后问卷，回收率实验组 82%、对照组 79%。论文质量用 Claude Opus 5.5 自动打分（<strong>LLM 评分器 LLM-as-grader</strong>）。</li></ul>
+<h3>结果</h3>
+<div class="tw"><table><tr><th>指标</th><th>实验组 vs 对照组</th></tr><tr><td>10 月经常使用编程 Agent</td><td>46% vs 约 27%</td></tr><tr><td>免费期结束后自己付费</td><td>31% vs 14%</td></tr><tr><td>开始的实证项目数</td><td>+14%</td></tr><tr><td>提交或公开的论文数</td><td>+4%，<strong>统计上不显著</strong></td></tr><tr><td>论文质量（LLM 打分）</td><td>+0.02 个标准差，不显著</td></tr></table></div>
+<p>没有随机分组的早期用户：论文数 +27%，质量 +0.28 个标准差。</p>
+<h3>为什么这个设计值得学</h3>
+<ul><li><strong>早期用户的数字好看得多，但不能当成「工具的效果」。</strong> 他们本来就是更积极、更会用工具的人（选择偏差 selection bias）。只有随机分组才能分开「工具的效果」和「人的差异」。</li><li>研究自己列出的局限：只有 6 个月，论文可能还没写完；自动打分「显然捕捉不到质量的某些维度」；态度类结果不是预先登记的，只算探索性。</li></ul>
+<h3>PM 视角：用在你自己的产品上</h3>
+<p>如果你要证明订机票 Agent「真有用」：不要只拿主动申请试用的用户做对比；把一批用户随机分成「有 Agent」和「没有」两组，先定好结果指标（例如订票时间、订错率），再看。这也是昨天「怎么让「快 3 倍」可信」那道小练习的一个答案。</p>
+<h2>宏观与政策：今晚 FOMC，Nvidia 季报截止</h2>
+<h3>1. 中国 11 月 CPI +0.6%，PPI +5.3%</h3>
+<ul><li><strong>发生了什么：</strong> 国家统计局数据：11 月 CPI 同比 +0.6%（10 月 0.7%），环比 -0.2%；核心 CPI 同比 +0.8%，与 10 月持平。PPI 同比 +5.3%（10 月 5.7%），环比 -0.3%（<a href="https://global.chinadaily.com.cn/a/202612/09/WS6b18e198e4b03ebf851a12d5.html" rel="noopener">China Daily</a>、<a href="https://english.news.cn/20261209/fb9d2437a9ed420fa534e01d47855c64/c.html" rel="noopener">新华社</a>，12/9）。CPI 和上周 Trading Economics 的预期 0.6% 一致。</li><li><strong>结构很有意思：</strong> 食品同比 -3.7%（鲜菜 -23.6%，猪肉 -9%），但汽油 +23.7%，单项贡献约 0.65 个百分点。统计局还点名电子产品：数据存储设备同比 +40.3%，平板 +27.6%，电脑 +22.9%，手机 +18.3%，合计拉动 CPI 约 0.28 个百分点（<a href="https://longbridge.com/en/news/308140507" rel="noopener">Longbridge 转述统计局解读</a>）。</li><li><strong>为什么电子产品涨价：</strong> 统计局没解释原因。一个常见说法是 AI 数据中心抢占存储芯片产能、推高存储价格，这条我没在今天读到的来源里核实，先当作待验证的假设。</li><li><strong>影响谁：</strong> 买电脑手机的消费者；手机和 PC 厂商的利润率；PPI 环比回落主要是有色金属和原油降价（统计局说法）。</li><li><strong>接下来看：</strong> 存储涨价会不会继续传导到更多电子产品价格。</li></ul>
+<h3>2. 美股 12/8 反弹</h3>
+<ul><li>标普 +0.5% 收 7,257.08；道指 +0.6% 收 50,738.80；Nasdaq +0.8% 收 24,026.10；罗素 2000 -0.3%。AP：科技股从两天下跌中反弹，微软和苹果贡献最大，抵消了部分 AI 公司的下跌；美债收益率上升（<a href="https://krmg.com/2026/12/08/how-major-us-stock-indexes-fared-tuesday-12-8-2026/" rel="noopener">AP via KRMG</a>）。</li></ul>
+<h3>3. Nvidia 10-Q：今天（12/9）是截止日</h3>
+<ul><li><strong>现状：</strong> 截至 12/8 晚，我读到的来源都没有报道 10-Q 已提交。NeoTeo 转述 Semafor（12/7）：部分董事倾向多花时间，但这只是「偏好，不是董事会决定」，Nvidia 未宣布再次推迟（<a href="https://www.neoteo.com/en/nvidia-10-q-filing-delay-another-postponement-reported-as-possible-not-decided" rel="noopener">NeoTeo</a>）。</li><li><strong>如果错过：</strong> Motley Fool 称 Nasdaq 会发出不合规通知 (deficiency notice)，公司需在 60 天内提交合规计划，获批后最多有 180 天补交，并可能暂时限制融资和回购（<a href="https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/" rel="noopener">Motley Fool</a>）。这些规则细节我只在这一篇里读到，没有对照 Nasdaq 原文。</li><li><strong>PM 视角：</strong> 「按时提交」本身就是一种信任资产。一次错过，后面融资、回购的工具都会受限，和产品失去用户信任后要很久才能恢复是一个道理。</li></ul>
+<h3>4. 今晚 FOMC（北京时间 12/10 凌晨 3 点）</h3>
+<p>几乎确定加息 25bp。明天的简报会写结果。</p>
+<h2>产品感：「用的人多了」不等于「效果好了」</h2>
+<p>上面的实验有一个很典型的产品现象：</p>
+<ul><li><strong>采用指标 (adoption)</strong> 很强：经常使用的比例接近翻倍，自己付费的比例 31% vs 14%。</li><li><strong>结果指标 (outcome)</strong> 还没动：论文数和质量都不显著。</li></ul>
+<p>这两个层次经常被混在一起。很多 AI 产品的发布会只讲第一层。</p>
+<h3>三个可能的解释（做 PM 要分别去验证）</h3>
+<ol><li><strong>时间不够：</strong> 研究项目周期长，项目数已经 +14%，论文可能还在路上。→ 延长观察期。</li><li><strong>用在了次要环节：</strong> 研究者多用它做数据清理和稳健性检验，不是「决定写什么」。→ 看用户把工具用在哪一步。研究自己也提到了这个可能。</li><li><strong>指标测不准：</strong> 自动打分可能捕捉不到质量变化。→ 抽样做人工评审。</li></ol>
+<p><strong>PM 视角：</strong> 写 PRD 时把指标分三层：<strong>采用</strong>（有没有人用）→ <strong>行为</strong>（用在哪一步）→ <strong>结果</strong>（最终产出是否变好）。你 mini PRD 的 Part 1 里用的「使用量、增长」都属于第一层，这就是为什么我说它们是虚荣指标。北极星应该落在第三层。</p>
+<p><strong>小练习（3 分钟）：</strong> 给订机票 Agent 各写一个采用、行为、结果指标。</p>
+<h2>自测题 + 新术语</h2>
+<p><strong>Q1</strong> 中国 11 月食品价格同比 -3.7%，CPI 为什么还是正的 0.6%？</p>
+<blockquote><strong>答案：</strong> 非食品在涨：汽油 +23.7%（约贡献 0.65 个百分点），电子产品合计约 0.28 个百分点，服务 +1.0%。总数会掩盖结构，要拆开看。</blockquote>
+<p><strong>Q2</strong> 为什么不能用「早期用户论文数 +27%」来证明 Claude Code 的效果？</p>
+<blockquote><strong>答案：</strong> 选择偏差。早期用户是自己选择用工具的，可能本来就更积极。只有随机分组的对比才能归因给工具。</blockquote>
+<p><strong>Q3</strong> 矮行星候选体为什么还不能叫「发现矮行星」？</p>
+<blockquote><strong>答案：</strong> 还需要权威机构（小行星中心）确认和分类，尺寸也取决于表面反射率（700–900 公里）。写新闻和做产品宣传都要分清「候选」和「确认」。</blockquote>
+<h3>新术语 New Terms</h3>
+<div class="tw"><table><tr><th>术语</th><th>中文</th><th>一句话解释</th></tr><tr><td>RCT (Randomized Controlled Trial)</td><td>随机对照实验</td><td>随机分成实验组和对照组，比较结果，用来确定因果</td></tr><tr><td>Selection Bias</td><td>选择偏差</td><td>研究对象自己选择是否参与，导致对比不公平</td></tr><tr><td>Adoption vs Outcome Metric</td><td>采用指标 vs 结果指标</td><td>「有没有人用」和「用了是否变好」是两回事</td></tr><tr><td>LLM-as-grader</td><td>LLM 评分器</td><td>用大模型自动给产出打分</td></tr><tr><td>Core CPI</td><td>核心 CPI</td><td>去掉食品和能源后的物价指数</td></tr><tr><td>Deficiency Notice</td><td>不合规通知</td><td>交易所告知上市公司未满足上市规则</td></tr></table></div></main></body></html>

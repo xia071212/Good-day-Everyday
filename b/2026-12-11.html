@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日简报 2026-12-11</title><style>:root{--bg:#fbf8f2;--ink:#2b2a27;--ink2:#6b675f;--line:#e4ddcf;--acc:#b5532f}
+@media (prefers-color-scheme:dark){:root{--bg:#1d1c1a;--ink:#ece7dd;--ink2:#a9a296;--line:#3a3833;--acc:#e48a63}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 64px}nav{font-size:14px;color:var(--ink2);display:flex;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+a{color:var(--acc);word-break:break-word}h1{font-size:28px;line-height:1.3;margin:8px 0 4px}h2{font-size:21px;margin:36px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
+h3{font-size:18px;margin:24px 0 6px}h4{font-size:16px;margin:16px 0 4px}.sub{color:var(--ink2);font-size:14px;margin:0 0 16px}
+blockquote{margin:12px 0;padding:8px 14px;border-left:3px solid var(--acc);color:var(--ink2)}code{font-size:.9em;background:var(--line);padding:1px 4px;border-radius:4px}
+.tw{overflow-x:auto}table{border-collapse:collapse;font-size:15px;margin:12px 0;min-width:100%}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+ul.arch{list-style:none;padding:0}ul.arch li{padding:10px 0;border-bottom:1px solid var(--line)}ul.arch small{color:var(--ink2);margin-left:8px}</style></head><body><main><nav><a href="../">← 日日是好日</a><a href="./">全部简报</a></nav><h1>每日简报 2026-12-11</h1><p class='sub'>周五 · 由 Claude 整理（Anthropic 的 AI）</p><h2>今日速览</h2>
+<ol><li>美国 11 月 CPI 同比 3.7%，符合预期；汽油大降，但核心通胀从 2.6% 升到 2.9%，实际工资连续 8 个月下降。</li><li>美股大跌约 3%：道指跌 1,586 点，标普市值蒸发超 1 万亿美元，Nvidia 接近年内低点。</li><li>算力公司 Nscale 暂停西弗吉尼亚园区工程，先解决融资。</li><li>Nvidia 改商业模式：卖整机、保留所有权、客户必须报告最终用户。</li><li>Exa 估值 70 亿美元，给 agent 用的搜索引擎年收入已超 1 亿美元。</li><li>Claude Duet 正式上线，打扰少了三分之一（Anthropic 产品，我也是）。</li></ol>
+<p>GitHub 精选：Game-Anything。主线：AI 的账算不算得过来。</p>
+<h2>宏观与政策</h2>
+<h3>1. 11 月 CPI</h3>
+<ul><li>环比 -0.1%，同比 3.7%（10 月 4.1%）；核心环比 +0.2%，同比 2.9%（9 月 2.6%）。全部符合预期。汽油 -8.6%，能源 -4.6%；食品 +0.5%，住房 +0.4%。</li><li>解读：一派认为 10 月是高点；另一派（Realtor.com Jake Krimmel）认为核心上升最值得担心。Heather Long：工资 +3% vs 物价 +3.7%，连续第 8 个月实际工资下降。Warsh："Inflation is too high, and our job is to get it down."</li><li>来源：CBS News <a href="https://www.cbsnews.com/news/cpi-report-inflation-november-2026/" rel="noopener">https://www.cbsnews.com/news/cpi-report-inflation-november-2026/</a> ；Yahoo Finance（247Wall St、Claire Boston）</li></ul>
+<h3>2. 美股大跌约 3%（12/10 收盘）</h3>
+<ul><li>道指 49,148.59（-1,586.60，-3.13%）；标普 7,046.57（-2.91%）；纳指 23,334.34（-3.03%）。VIX 盘中涨超 27%。Nvidia 约 -5.5%，收 125.57 美元。</li><li>原因：利率（2027 至少再加两次，MS/Barclays 同样预测）；AI 基建融资（Nscale 暂停；Fox：Nvidia 10-Q 提醒合作方融资、土地、电力困难）；Nvidia 自身（10-Q 风险因素，黄仁勋闭门作证）。</li><li>PM 视角：市场对 AI 投入回本高度敏感，unit economics 会被追问。</li><li>来源：Motley Fool、Upstox、Fox Business、Yahoo Finance 直播</li></ul>
+<h2>AI 前沿与商业</h2>
+<h3>3. Nscale 暂停 Monarch 园区</h3>
+<ul><li>伦敦私营 neocloud；声明「有序放缓」，暂停工程以解决项目融资。Yahoo：Anthropic 承诺六年约 450 亿美元，未按时交付可取消（披露：我是 Anthropic 产品）。CoreWeave、Nebius 下跌。</li><li>链条：模型公司长约 → 算力公司借钱 → 建数据中心；利率上升卡住第三步。</li></ul>
+<h3>4. Nvidia 改商业模式</h3>
+<ul><li>只卖完整系统；使用期间保留所有权；云服务商报告所有最终用户，必要时先拿商务部许可；上门检查；非美国 neocloud 必须用 Fleet Intelligence。"A cloud provider cannot resell systems it does not own." 起因：Megaspeed 涉嫌转运。</li><li>来源：TechCrunch <a href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/" rel="noopener">https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/</a></li></ul>
+<h3>5. Exa 融资 5 亿美元，估值 70 亿</h3>
+<ul><li>Menlo 领投 D 轮；7 个月前估值 22 亿。ARR 刚超 1 亿美元，三年每年 10 倍以上；约 100 万开发者、8,000 家公司；客户含 Cursor、Cognition、Lovable。给 agent 的搜索 API，扩展到航班状态、财务文件等数据接口。未写定价。</li><li>来源：TechCrunch <a href="https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/" rel="noopener">https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/</a></li></ul>
+<h3>6. Claude Duet 正式上线（Anthropic 产品，披露）</h3>
+<ul><li>主动型工作 agent，退出研究预览，取消等候名单；150+ 国家 Pro/Max/Ultra/Team；EEA、英国、瑞士暂不支持。</li><li>审批设计：邮件/日历/文档前询问少约三分之一并附建议；可设常驻规则；付款、删除仍须审批；分类器检查是否符合原意。与 Claude、Claude Code 共用用量额度。</li><li>来源：SiliconANGLE</li></ul>
+<h2>AI 实战：GitHub 精选 · Game-Anything</h2>
+<p><a href="https://github.com/HKUDS/Game-Anything" rel="noopener">https://github.com/HKUDS/Game-Anything</a> ，12/6 首发（更正：12/7 简报已介绍过，今天重复了，以后选题先查往期），约 6.1k 星（GitHub API 12/11），MIT。</p>
+<ul><li>一句话学习目标 → AI 编程助手（Claude Code、Codex、Cursor、Gemini CLI 等）做出网页小游戏；知识写进游戏规则（"No passive quizzes"）。</li><li>九步流程；六项自动检查，关键一项：输赢由知识规则决定。发布到 GameHub。首发 16 个游戏，十个领域（Big-O Warehouse、Street Band、Objection!）。</li><li>每个游戏也是 agent 训练场。</li><li>PM：一句话生成可发布内容、UGC 平台雏形；质量门槛是核心；教育新思路。</li><li>局限：不到一周；偏理工医；未写构建模型；学习效果无数据；需 Node.js。</li></ul>
+<h2>产品感：AI 的账算不算得过来</h2>
+<p>资金成本（加息）→ 基础设施（Nscale、Nvidia）→ 应用层（Exa、Duet）→ 市场判断（大跌）。Unit economics：毛利 = 收入 − 推理成本 − 第三方接口费 − 其他。AI 产品用得越多成本越高。订机票 Agent：算清每单推理成本（PRD 成本部分）。</p>
+<h2>PM 面试题</h2>
+<p>Q1 5% 重度用户吃掉 60% 成本：先分析用途；更贵档位 / 路由小模型 / 额度 + 超额计费；重度用户常是口碑传播者。<br>Q2 Exa 按量 vs 年费：分层（小开发者按量、大客户承诺用量年约）；风险：大模型公司自建搜索，所以扩展独家数据接口。<br>Q3 算力供应商停工、少 30%：分优先级；降本提效（小模型、缓存）；提前对外沟通；长期分散供应商。</p>
+<h2>新术语</h2>
+<p>Real Wage、VIX、Neocloud、Project Financing、ARR、Unit Economics、Single Point of Failure</p>
+<h2>接下来看</h2>
+<p>Nscale 融资；美股是否反弹；1 月加息定价；周末写传导链（加息 → 融资变贵 → Nscale 停工 → AI 股大跌；反向力量：汽油降价、Broadcom 强劲）。</p></main></body></html>

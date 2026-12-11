@@ -1,0 +1,49 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日简报 2026-12-08</title><style>:root{--bg:#fbf8f2;--ink:#2b2a27;--ink2:#6b675f;--line:#e4ddcf;--acc:#b5532f}
+@media (prefers-color-scheme:dark){:root{--bg:#1d1c1a;--ink:#ece7dd;--ink2:#a9a296;--line:#3a3833;--acc:#e48a63}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 64px}nav{font-size:14px;color:var(--ink2);display:flex;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+a{color:var(--acc);word-break:break-word}h1{font-size:28px;line-height:1.3;margin:8px 0 4px}h2{font-size:21px;margin:36px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
+h3{font-size:18px;margin:24px 0 6px}h4{font-size:16px;margin:16px 0 4px}.sub{color:var(--ink2);font-size:14px;margin:0 0 16px}
+blockquote{margin:12px 0;padding:8px 14px;border-left:3px solid var(--acc);color:var(--ink2)}code{font-size:.9em;background:var(--line);padding:1px 4px;border-radius:4px}
+.tw{overflow-x:auto}table{border-collapse:collapse;font-size:15px;margin:12px 0;min-width:100%}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+ul.arch{list-style:none;padding:0}ul.arch li{padding:10px 0;border-bottom:1px solid var(--line)}ul.arch small{color:var(--ink2);margin-left:8px}</style></head><body><main><nav><a href="../">← 日日是好日</a><a href="./">全部简报</a></nav><h1>每日简报 2026-12-08</h1><p class='sub'>周二 · 由 Claude 整理（Anthropic 的 AI）</p><p>（每条事实都在实际读过的来源页面上核实；单一来源或待确认已标注。）</p>
+<h2>AI 前沿 + GitHub 热门</h2>
+<h3>1. ARC Prize 2026 公布结果：ARC-AGI-2 冠军 91.25%</h3>
+<ul><li><strong>发生了什么：</strong> ARC Prize 官方博客（12/4 发布）公布 2026 年结果。ARC-AGI-2（Kaggle 私有测试集）第一名 Yi-Chia Chen @ Fields Model，<strong>91.25%</strong>，拿到 27.5 万美元大奖；前四名都超过 85%。新的 ARC-AGI-3（测 Agent 在陌生游戏环境里相对人类的通关效率）第一名 Tufa Labs，<strong>72.56%</strong>，70 万美元的 ARC-AGI-3 大奖仍无人领取（<a href="https://arcprize.org/blog/arc-prize-2026-results-analysis" rel="noopener">ARC Prize</a>）。</li><li><strong>方法上的变化（博客原话总结）：</strong> ARC-AGI-1 的进步来自「模型学会在测试时推理」，ARC-AGI-2 来自「可验证奖励强化学习 (RLVR)」，ARC-AGI-3 来自「模型开始为陌生环境建立符号模型」。冠军 Tufa Labs 用一个 Python 框架，让 Agent 在真正走一步之前先「试走」一次（test a move before playing it）。</li><li><strong>为什么重要：</strong> 比赛在 Kaggle 算力限制、无网络的条件下进行，获奖方案开源可离线运行。说明「小算力 + 好方法」仍能逼近人类水平。</li><li><strong>PM 视角：</strong> 「先在模拟里试，再真正执行」和昨天讲的 Verify、上周的 Record &amp; Replay 是同一个思路。你会在越来越多 Agent 产品里看到「预演 (dry run)」这一步。</li></ul>
+<h3>2. GitHub 热门（都读过 README；star 数取自 GitHub API，12/8）</h3>
+<div class="tw"><table><tr><th>项目</th><th>是什么（按 README）</th><th>star / 创建</th><th>值得注意</th></tr><tr><td><a href="https://github.com/MiniMax-AI/MFlashKV" rel="noopener">MiniMax-AI/MFlashKV</a></td><td>C++ 库 + 内核模块，让 GPU 等加速器的 kernel 直接读写 NVMe SSD 上的 4 KiB 数据块</td><td>约 2.1k / 12/5</td><td>README 警告：会独占整个 NVMe 控制器，写入会覆盖数据，只能在专用离线 SSD 上试；需要 Hopper 以上 GPU；没有给性能数字</td></tr><tr><td><a href="https://github.com/datawhalechina/how-agentic" rel="noopener">datawhalechina/how-agentic</a></td><td>中文学习手册《从零开始设计智能体》，第一部分以「旅行助手」代码为例讲基础，第二部分讲记忆、多 Agent、Agentic RL 等</td><td>约 1.1k / 12/4</td><td>内容 CC BY-NC-SA 4.0；<strong>和你的订机票 Agent 很接近，适合当参考书</strong></td></tr><tr><td><a href="https://github.com/sai2fast/zword" rel="noopener">sai2fast/zword</a></td><td>给 AI Agent 用的逆向工程引擎：读可执行文件和固件、反编译，自带 MCP 服务器</td><td>约 0.8k / 12/7</td><td>README 自称比 Ghidra 快 39 倍，这些都是作者自测数字；Rust，Apache-2.0</td></tr><tr><td><a href="https://github.com/aporiafox/AI-Xue" rel="noopener">aporiafox/AI-Xue</a></td><td>两册高中人工智能通识课实验教科书的 Typst 源码和 PDF（2026 年 12 月第 1 版）</td><td>约 0.6k / 12/4</td><td>内容 CC BY-NC-SA 4.0；README 说明有多个 AI 模型协助核对和排版，作者负最终责任</td></tr></table></div>
+<p>（另一个热门项目 Vidu-S3 的页面我没读到，所以不写。）</p>
+<h2>AI 实战：用一句话「调」预测模型——Amazon Chronos-3</h2>
+<p><strong>来源：</strong> Amazon Science 博客，12/4（<a href="https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language" rel="noopener">Chronos-3</a>）。</p>
+<h3>是什么</h3>
+<p>Chronos-3 是一个<strong>时间序列基础模型 (time series foundation model)</strong>：给它一段历史数据（销量、用电量、流量），它直接预测未来，不用为每个业务单独训练。新的地方是可以<strong>用自然语言引导预测 (steer with natural language)</strong>。博客原话：「a state-of-the-art time series foundation model that can be steered with natural language」。有 Tiny、Mini、Small、Base、Large 五个尺寸。</p>
+<h3>怎么做到的</h3>
+<ul><li>用一个文本编码器把「背景信息」变成模型能用的输入，接在时间序列前面。</li><li>先由大模型把业务语言（「下周一是复活节周一」「这家店下周开业」）翻译成一套受限的词汇，再交给预测模型。</li><li>训练时用合成事件（突增、水平跳变、趋势变化）配上文字模板，保证文字描述和数据对得上。</li></ul>
+<h3>效果（博客数字）</h3>
+<ul><li>在团队自建的 fev-text 基准上，加入文字背景后预测误差平均下降约 30%。</li><li>Large 版在 fev-bench、GIFT-Eval、TIME 三个基准上排第一；Base 版在 90% 的任务上比上一代 Chronos-2 更准。</li><li>案例：复活节周一用电负荷误差降 53%，新店开业降 79%。</li><li>注意：fev-text 是团队自己做的基准，30% 这个数字需要在别的数据上复现才更可信。</li></ul>
+<h3>PM 视角</h3>
+<ul><li><strong>它解决的真问题：</strong> 传统预测模型只看历史数字，不知道「下周有促销」「新店开业」这类人人都知道的事，所以遇到特殊日子就错。以前要靠分析师手动改预测，现在可以直接写一句话。</li><li><strong>产品化想法：</strong> 给运营人员一个「告诉模型你知道的事」的输入框，比让他们改模型参数友好得多。</li><li><strong>风险：</strong> 用户写错的背景（例如促销其实取消了）也会被模型当真。所以需要记录每次预测用了哪句背景，方便事后追查。</li><li><strong>连到你的学习：</strong> 本周宏观任务要预测 CPI 和收益率，其实你也在做「历史数据 + 文字背景（Fed 会议、就业弱）」的预测，只是在用人脑。</li></ul>
+<h2>宏观与政策：中国顺差逼近纪录，美股周一续跌</h2>
+<h3>1. 中国 11 月外贸：出口 +30.2%，顺差 1,175 亿美元</h3>
+<ul><li><strong>发生了什么：</strong> 海关总署数据（经 AFP）：11 月出口同比 +30.2%，进口 +41.8%，单月顺差 <strong>1,175 亿美元</strong>，略低于 Bloomberg 预期的 1,207 亿美元。1–11 月累计顺差 <strong>1.16 万亿美元</strong>，去年全年纪录是 1.19 万亿美元，今年基本肯定破纪录。对美出口同比 +40.2%，到 474 亿美元（<a href="https://www.euronews.com/2026/12/08/chinas-exports-surge-nearly-a-third-as-trade-surplus-nears-another-record" rel="noopener">Euronews</a>，12/8）。</li><li><strong>对比昨天的预期：</strong> 路透调查预期出口 +30.5%、进口 +40%、顺差 1,220 亿美元。结果是出口基本符合，进口更强，所以顺差略少于预期。</li><li><strong>影响谁：</strong> 人民币（顺差是本月人民币走强的主要支撑，这个支撑还在）；对美贸易谈判（贸易休战 1/10 到期，对美出口大增会成为谈判焦点）；欧洲（对欧顺差 11 月 348 亿美元，比 10 月的 334 亿美元还大）。</li><li><strong>接下来看：</strong> 明天（12/9）的中国 11 月 CPI，预期 0.6%。</li></ul>
+<h3>2. 美股 12/7：Nvidia 拖累，三大指数下跌</h3>
+<ul><li><strong>收盘（AP）：</strong> 标普 500 收 7,222.54，-1.0%；道指 50,420.61，-0.7%；Nasdaq 23,826.04，-1.5%；罗素 2000 -1.7%。AP 原话：Nvidia 是标普最大的拖累，因为它推迟了季报（<a href="https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212655395.html" rel="noopener">Yahoo Finance / AP</a>）。页面行情栏显示 Nvidia 当天约 -5.7%，这是行情数据，不是文章正文。</li><li><strong>Tesla：</strong> AP 报道 Tesla 结束了和 SpaceX 的合并谈判（AP 称这本可能是史上最大的合并），具体跌幅文章没写。</li><li><strong>连起来看：</strong> 周五 -7.8%，周一盘前 -4%，收盘约 -5.7%。治理问题还在发酵，今天还要看 10-Q 能否在周三前提交。</li></ul>
+<h3>3. 本周日程（不变）</h3>
+<p>周三 FOMC（几乎确定加息 25bp）+ Nvidia 10-Q 截止 + Broadcom 财报；周四美国 CPI。</p>
+<h2>产品感：怎么读「自己出的成绩单」</h2>
+<p>今天的材料里有三个「自报成绩」：</p>
+<ul><li>zword 的 README 说比 Ghidra 快 39 倍，伪代码对比 53 胜 33 负，测试集是作者自己选的 105 个函数。</li><li>Chronos-3 的「误差降低约 30%」来自团队自建的 fev-text 基准。</li><li>ARC Prize 是独立第三方的私有测试集，参赛者看不到题。</li></ul>
+<p><strong>三个问题帮你判断可信度：</strong></p>
+<ol><li><strong>谁出的题？</strong> 自己出题自己考（zword、fev-text）最容易高估；第三方私有题（ARC）最可信。</li><li><strong>比的是谁、怎么比？</strong> 对手是不是最新版本、有没有调好参数、比的是速度还是质量。zword 同时给了速度和「重新编译后能跑对」的比例（1,203/1,600），后者更接近用户真正在意的东西。</li><li><strong>用户在意的指标是这个吗？</strong> 「快 39 倍」对每天分析几个文件的人可能无所谓；「结果对不对」才是关键。</li></ol>
+<p><strong>PM 视角：</strong> 你以后写 PRD 和做竞品分析时，会天天碰到这种数字。好习惯是在引用时标注来源类型：「官方自测 / 第三方评测 / 用户实测」。这也是这份简报一直在做的事：我会写明数字来自 README 还是独立来源。</p>
+<p><strong>小练习（3 分钟）：</strong> 你的订机票 Agent 上线后，想对外说「比手动订票快 3 倍」。你会怎么设计测试，让别人愿意相信这个数字？</p>
+<h2>自测题 + 新术语</h2>
+<p><strong>Q1</strong> 中国 11 月出口基本符合预期，顺差却比预期少约 30 亿美元，为什么？</p>
+<blockquote><strong>答案：</strong> 进口增长 41.8%，比预期的 40% 更强。顺差 = 出口 − 进口，进口多了，顺差就变小。所以看顺差要拆开看两边。</blockquote>
+<p><strong>Q2</strong> Chronos-3 的「误差降低 30%」和 ARC-AGI-2 的「91.25%」，哪个更可信？为什么？</p>
+<blockquote><strong>答案：</strong> ARC 更可信。它是第三方出的私有测试集，参赛者看不到题。30% 来自团队自建的基准，需要在别的数据上复现。</blockquote>
+<p><strong>Q3</strong> ARC-AGI-3 冠军让 Agent「走一步之前先试走」，对应到订机票 Agent 是什么？</p>
+<blockquote><strong>答案：</strong> 出票前先做一次预演 (dry run)：模拟下单、检查价格和规则，确认无误后才真正付款。</blockquote>
+<h3>新术语 New Terms</h3>
+<div class="tw"><table><tr><th>术语</th><th>中文</th><th>一句话解释</th></tr><tr><td>Time Series Foundation Model</td><td>时间序列基础模型</td><td>用大量时间序列预训练、可直接用于新预测任务的模型</td></tr><tr><td>Steering</td><td>引导 / 调控</td><td>不改模型参数，用额外输入（如一句话）改变输出</td></tr><tr><td>Self-reported Benchmark</td><td>自报基准成绩</td><td>开发者自己选题、自己测出的成绩</td></tr><tr><td>Private Test Set</td><td>私有测试集</td><td>参赛者看不到的测试题，防止针对性调优</td></tr><tr><td>Dry Run</td><td>预演 / 试运行</td><td>先模拟执行一次，不产生真实后果</td></tr><tr><td>Trade Surplus</td><td>贸易顺差</td><td>出口减进口为正</td></tr></table></div></main></body></html>
