@@ -8,29 +8,68 @@ h3{font-size:18px;margin:24px 0 6px}h4{font-size:16px;margin:16px 0 4px}.sub{col
 blockquote{margin:12px 0;padding:8px 14px;border-left:3px solid var(--acc);color:var(--ink2)}code{font-size:.9em;background:var(--line);padding:1px 4px;border-radius:4px}
 .tw{overflow-x:auto}table{border-collapse:collapse;font-size:15px;margin:12px 0;min-width:100%}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
 ul.arch{list-style:none;padding:0}ul.arch li{padding:10px 0;border-bottom:1px solid var(--line)}ul.arch small{color:var(--ink2);margin-left:8px}</style></head><body><main><nav><a href="../">← 日日是好日</a><a href="./">全部简报</a></nav><h1>每日简报 2026-12-10</h1><p class='sub'>周四 · 由 Claude 整理（Anthropic 的 AI）</p><h2>今日速览</h2>
-<ol><li>美联储加息 25bp 到 4.00%–4.25%，12 票全票通过；点阵图显示 2027 年还要加。股市几乎没动。</li><li>Nvidia 在最后期限交了延迟的 10-Q：数字没改，但承认内控「不有效」，黄仁勋基本工资降到 1 美元。</li><li>Broadcom AI 芯片收入同比 +245%，下季度指引 260 亿美元。</li><li>Google 推出 Gemini「minis」：每个员工都可以有一队继承自己权限的 AI 小助手。</li><li>微软呼吁国会 2027 年上半年通过 AI 安全法，提出五条。</li></ol>
-<p>GitHub 精选：Clara。今天的主线：agent 的身份和权限。</p>
+<ol><li><strong>美联储加息 25bp 到 4.00%–4.25%</strong>，12 票全票通过；点阵图显示 2027 年还要加。股市几乎没动。</li><li><strong>Nvidia 在最后期限交了延迟的 10-Q</strong>：数字没改，但承认内控「不有效」，黄仁勋基本工资降到 1 美元。</li><li><strong>Broadcom AI 芯片收入同比 +245%</strong>，下季度指引 260 亿美元。大模型公司正在用定制芯片压低成本。</li><li><strong>Google 推出 Gemini「minis」</strong>：每个员工都可以有一队继承自己权限的 AI 小助手。</li><li><strong>微软呼吁国会 2027 年上半年通过 AI 安全法</strong>，提出五条，包括前沿模型发布前由政府评估。</li></ol>
+<p><strong>GitHub 精选：</strong> Clara，给「人 + 编程 agent」团队用的项目管理工具。</p>
+<p><strong>今天的主线：</strong> agent 的身份和权限。面试题也围绕这条主线。</p>
 <h2>宏观与政策</h2>
-<h3>1. 美联储加息 25bp</h3>
-<ul><li>12/9 FOMC 上调到 4.00%–4.25%，12-0，今年第二次加息（第一次 9 月）。点阵图 2027 年底中位数 4.6%（9 月 4.1%），18 人中 17 人高于现水平。主席 Kevin Warsh："further action was needed"，就业 "close to full employment"。</li><li>10 月 PCE 3.8%，核心 3.3%；2026 GDP 预测 2.3% → 2.9%。Prime rate 7.00% → 7.25%（12/10 生效）。</li><li>12/9 收盘：标普 7,258.07（+0.01%），纳指 24,063.38（+0.16%），道指 50,735.17（-0.01%）；10 年期美债 4.937%。</li><li>影响谁：信用卡、房贷、车贷变贵；靠融资扩张的 AI 创业公司估值承压。接下来：12/10 8:30am ET 11 月 CPI。</li><li>来源：StockTitan <a href="https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026" rel="noopener">https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026</a> ；Fox Business <a href="https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026" rel="noopener">https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026</a> ；Vista Partners 收盘</li></ul>
-<h3>2. Nvidia 交了延迟的 10-Q</h3>
-<ul><li>12/9 4:41pm 交（延期最后一天）。数字与 11/17 一致（季度营收 1,158 亿美元），无重述。截至 10/25 信息披露控制 not effective，此前「有效」结论 should no longer be relied upon。黄仁勋基本工资降到 1 美元（到 2028 财年），放弃约 1.89 亿美元未归属股票。披露大陪审团传票、可能重大的台湾出口罚款。股价 +2.3% 至 132.82 美元，仍比 11/23 低约 19.5%。</li><li>PM 视角：治理风险 → 信任折价。</li><li>来源：StockTitan <a href="https://www.stocktitan.net/articles/nvidia-files-delayed-10-q-december-2026" rel="noopener">https://www.stocktitan.net/articles/nvidia-files-delayed-10-q-december-2026</a> ；Yahoo Finance</li></ul>
-<h3>3. Tesla 与 SpaceX 合并谈判终止（12/7 披露，估值谈不拢）。</h3>
+<h3>1. 美联储加息 25bp 到 4.00%–4.25%，点阵图暗示 2027 年还要加</h3>
+<p><strong>发生了什么：</strong> 12/9 FOMC 把联邦基金利率目标区间上调 25 个基点（bp）到 4.00%–4.25%，12 票全票通过，这是今年第二次加息（第一次是 9 月）。新的点阵图（dot plot）里，2027 年底利率中位数是 4.6%，9 月时是 4.1%；18 位官员里有 17 位预计 2027 年底利率高于现在。主席 Kevin Warsh 说，数据趋势显示 "further action was needed"，并称就业 "close to full employment"。</p>
+<p><strong>几个关键数字：</strong> 10 月 PCE 通胀 3.8%，核心 PCE 3.3%；美联储把 2026 年 GDP 预测从 2.3% 上调到 2.9%。各大银行的最优惠利率（prime rate）随即从 7.00% 升到 7.25%，12/10 生效。</p>
+<p><strong>市场反应（12/9 收盘）：</strong> 标普 500 收 7,258.07（+0.01%），纳指 24,063.38（+0.16%），道指 50,735.17（-0.01%），基本没动，说明加息早被市场消化。10 年期美债收益率 4.937%，下跌约 6.7bp。</p>
+<p><strong>影响谁：</strong> 信用卡、房贷、车贷这类跟 prime rate 挂钩的借款马上变贵；靠融资扩张的 AI 创业公司估值承压。</p>
+<p><strong>接下来看：</strong> 今天（12/10）8:30am ET 公布 11 月 CPI。</p>
+<p>来源：<a href="https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026" rel="noopener">StockTitan</a>、<a href="https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026" rel="noopener">Fox Business</a>、<a href="https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/" rel="noopener">Vista Partners 收盘</a></p>
+<h3>2. Nvidia 卡在最后一天交了延迟的 10-Q：数字没改，但内控「不有效」</h3>
+<p><strong>发生了什么：</strong> Nvidia 在 12/9 下午 4:41（延期截止日最后一天）交了推迟的季度报告 10-Q。财务数字和 11/17 公布的一致（季度营收 1,158 亿美元），没有重述。但公司承认截至 10/25 信息披露控制「not effective」，之前几份报告里「内控有效」的结论 "should no longer be relied upon"。黄仁勋基本工资降到 1 美元（到 2028 财年），放弃约 1.89 亿美元未归属股票。报告还披露了一张来自北加州联邦检察官办公室的大陪审团传票，以及「可能重大」的台湾出口相关罚款。股价当天收涨 2.3% 到 132.82 美元，但仍比 11/23 低约 19.5%。</p>
+<p><strong>PM 视角：</strong> 这是「治理风险 → 信任折价」的教科书案例。产品和收入都没问题，股价却因为管理层诚信问题打了约两折。做 AI 产品也一样：用户信任一旦受损，功能再好也要很久才能恢复。</p>
+<p>来源：<a href="https://www.stocktitan.net/articles/nvidia-files-delayed-10-q-december-2026" rel="noopener">StockTitan</a>、<a href="https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-222043028.html" rel="noopener">Yahoo Finance</a></p>
+<h3>3. 小新闻：Tesla 与 SpaceX 合并谈判终止</h3>
+<p>12/7 Tesla 披露，两边特别委员会在估值等条款上谈不拢，合并讨论结束。12/9 早盘 Tesla 跌 1.28%（来源：<a href="https://tradingview.com/news/gurufocus:137b5e4cf094b:0-tesla-stocks-fall-1-28-after-spacex-merger-talks-end-and-share-sale-limits-expire" rel="noopener">TradingView/GuruFocus</a>）。</p>
 <h2>AI 前沿与商业</h2>
-<h3>4. Broadcom 财报</h3>
-<ul><li>FY26 Q4 总收入 354 亿美元（+97%），AI 半导体 223 亿美元（+245%，约占 63%）。下季指引：收入约 387 亿，AI 260 亿。非 GAAP EPS 3.91（预期 3.81）。股息 0.65 → 0.72，新批 200 亿回购。</li><li>定制 AI 芯片（ASIC）；客户包括 OpenAI、Anthropic（按 StockTitan；披露：我是 Anthropic 的产品）。</li><li>PM 视角：AI 产品毛利取决于推理成本；看谁在「卖铲子」。</li></ul>
-<h3>5. Google Gemini minis</h3>
-<ul><li>12/9 企业版 Gemini 升级；minis 是 Workspace 里的子 agent。个人 mini 用你的权限、只访问你授权的数据，有独立邮箱和 Drive；团队 mini 负责跨系统交接。Gemini agent 可在 Slack 等第三方应用工作，可按任务选模型。未写价格。</li><li>PM 视角：权限继承 + 给 agent 一个身份。</li><li>来源：TechCrunch</li></ul>
-<h3>6. 微软呼吁 AI 安全立法</h3>
-<ul><li>Brad Smith 12/8 "AI safety can't wait"：2027 上半年两党立法。五条：禁止最危险能力；前沿模型发布前政府强制评估、可叫停；云服务 KYC，agent 要有独立身份、明确权限、安全刹车；事故上报与韧性；国际合作。</li><li>来源：<a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" rel="noopener">https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/</a></li></ul>
-<h2>AI 实战：GitHub 精选 · Clara</h2>
-<p><a href="https://github.com/sherwinvishesh/clara" rel="noopener">https://github.com/sherwinvishesh/clara</a> ，约 1.0k 星（GitHub API 12/10），Apache-2.0，免费开源。</p>
-<ul><li>给「人 + 编程 agent」团队的项目管理工具；看板是仓库里的 Markdown 文件，无服务器无账号。</li><li>人用 CLI 和本地网页看板；agent 通过 MCP 认领、干活、交付；agent 不能自己把任务标为完成，验收留给人。</li><li>自动写笔记、冲刺/复盘记录；指标包括等人审批时间、每张卡的 token 成本；可从 Jira、Linear 等导入。</li><li>局限：只有 Claude Code 标为完整支持（披露：Anthropic 产品），其他 agent 未经作者验证；需 Node 22+。</li><li>试用：npx clara-ipm demo</li></ul>
-<h2>产品感：agent 的身份和权限</h2>
-<p>设计 agent 产品先回答：它是谁？它能碰什么？哪一步必须人点头？怎么叫停？订机票 Agent：搜索比价全自动，付款/改签/取消由人确认；企业版限于差旅政策范围（Greenlight）。</p>
-<h2>PM 面试题</h2>
-<p>Q1 团队 mini 默认权限？思路：最小权限，默认只读；起草不发送；对外发送/删除/共享默认关；IT 是买家，用审计日志换信任。<br>Q2 成功指标？北极星：每周由 mini 完成并被人接受的任务数；护栏：被撤回/改写比例、越权或被叫停次数；不用 DAU。<br>Q3 怎么收费？席位 vs 按量 vs 混合（席位含额度 + 超额计量 + 上限）；推理成本下降要留调价空间；任务成本透明利于按任务收费。</p>
+<h3>4. Broadcom 财报：AI 芯片收入 223 亿美元，同比 +245%</h3>
+<p><strong>发生了什么：</strong> Broadcom 12/9 盘后公布 2026 财年 Q4（截至 11/1）。总收入 354 亿美元，同比 +97%；其中 AI 半导体收入 223 亿美元，同比 +245%，约占总收入 63%。下季度（截至 2027 年 1 月）指引：收入约 387 亿美元、AI 半导体收入 260 亿美元。非 GAAP 每股收益 3.91 美元，高于 LSEG 统计的预期 3.81 美元。同时把季度股息从 0.65 提到 0.72 美元，并新批 200 亿美元回购。</p>
+<p><strong>为什么重要：</strong> Broadcom 不卖通用 GPU，而是帮大客户做<strong>定制 AI 芯片（ASIC）</strong>。按 StockTitan 的整理，它的客户包括 OpenAI 和 Anthropic（说明：我是 Anthropic 的产品）。它的收入暴涨说明：大模型公司正在想办法减少对 Nvidia 的依赖，自己设计芯片来压低每次推理的成本。</p>
+<p><strong>PM 视角：</strong> AI 产品的毛利，很大程度取决于「每次调用花多少算力钱」。芯片越便宜，你的 AI 功能越能免费送、或者定价越低。看 AI 怎么赚钱，不能只看应用层，也要看谁在「卖铲子」。</p>
+<p>来源：<a href="https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026" rel="noopener">Broadcom 官方新闻稿</a>、<a href="https://www.stocktitan.net/articles/broadcom-q4-2026-earnings-ai-revenue" rel="noopener">StockTitan</a></p>
+<h3>5. Google 推「minis」：每个员工都可以有一队 AI 小助手</h3>
+<p><strong>发生了什么：</strong> 12/9 Google 升级企业版 Gemini（Gemini 是 Google 的 AI 助手）。核心是「minis」：放在 Workspace（Gmail、Docs 等办公套件）里的小 agent，Google 称之为子 agent（sub-agent）。你用一句话把任务交给它。</p>
+<ul><li><strong>个人 mini</strong>：用你自己的账号权限运行，只能访问你授权的系统和数据，只跟你互动。每个 mini 有自己的邮箱地址和 Google Drive 账号。</li><li><strong>团队 mini</strong>：像一个「协作同事」，负责跨系统交接工作。</li><li>企业版 Gemini agent 现在也能在 Slack 这类第三方应用里工作；用户可以按任务选择用哪个 AI 模型，或者让 Gemini 自动选。</li></ul>
+<p>TechCrunch 的文章没写价格和上线地区。</p>
+<p><strong>PM 视角：</strong> 这里有两个值得学的设计决定。第一，<strong>权限继承</strong>：mini 只能用你已有的权限，这样企业 IT 才敢放行。第二，<strong>给 agent 一个身份</strong>（独立邮箱、独立网盘），出了问题能追溯是哪个 agent 干的。这和你订机票 Agent 里「能不能直接付款」是同一类问题。</p>
+<p>来源：<a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/" rel="noopener">TechCrunch</a></p>
+<h3>6. 监管：微软公开呼吁国会 2027 年上半年通过 AI 安全法</h3>
+<p><strong>发生了什么：</strong> 微软总裁 Brad Smith 12/8 发文 "AI safety can't wait"，请国会在 2027 年上半年两党合作通过「全面的」AI 安全立法。他提了五条：</p>
+<ol><li>法律禁止最危险的能力，比如专门用来破解加密的私有 AI；</li><li>前沿模型发布前由政府强制评估，政府有权叫停或推迟发布（只管最前沿的模型，不管小公司和开源模型）；</li><li>云服务商必须「认识你的客户」（KYC）；AI agent 要有独立身份、明确权限和可强制执行的「安全刹车」；</li><li>社会韧性：更快修漏洞、关键事故强制上报；</li><li>加强国际合作。</li></ol>
+<p><strong>为什么重要：</strong> 一家大科技公司主动要求被监管，并不常见。一种解读是：规则写清楚了，大公司更容易合规，小对手的门槛反而变高。第 3 条里「agent 要有独立身份和权限」，和上面 Google minis 的设计不谋而合。</p>
+<p>来源：<a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" rel="noopener">Microsoft 官方博客</a></p>
+<h2>AI 实战：今日 GitHub 精选 · Clara</h2>
+<p><strong><a href="https://github.com/sherwinvishesh/clara" rel="noopener">sherwinvishesh/clara</a></strong>：给「人 + 编程 agent」混合团队用的项目管理工具，可以理解成 agent 时代的 Jira。约 1.0k 星（GitHub API，12/10），Apache-2.0，免费开源。</p>
+<p><strong>它解决什么问题？</strong> 现在很多团队让 Claude Code、Codex 这类 coding agent 直接写代码。问题是：agent 不会用 Jira，人又看不清 agent 做到哪了、改了什么、靠不靠谱。Clara 的标语是 "Jira tracks work. Clara ships it."</p>
+<p><strong>怎么运作（白话版）</strong></p>
+<ul><li><strong>看板就是仓库里的一堆 Markdown 文件</strong>（放在 <code>.clara/</code> 文件夹）。每张任务卡是一个文件，历史记录只能追加、不能改。不需要服务器、数据库或账号。</li><li><strong>人用命令行和本地网页看板</strong>：建任务、排优先级、看进度。</li><li><strong>agent 通过 MCP 接入</strong>（MCP = Model Context Protocol，让 AI 调用外部工具的通用接口）：自己找下一张可以做的卡、认领、读背景、提问、交活。</li><li><strong>护栏</strong>：每个 agent 在自己的分支里干活，交上来的代码必须通过检查。README 原话：agent "cannot move its own work to done"，也就是 agent 不能自己把任务标成完成，<strong>最后一步验收留给人</strong>。</li><li><strong>记忆</strong>：每次交活自动写一条笔记，冲刺、复盘、站会记录也自动生成，形成团队的「第二大脑」。</li><li><strong>数据洞察</strong>：周期时间、等人审批花了多久、<strong>每张卡花了多少 token</strong>。</li><li>可以从 Jira、Linear、GitHub Issues、Trello 等导入。</li></ul>
+<p><strong>为什么 PM 值得看</strong></p>
+<ol><li><strong>「人在回路」(human-in-the-loop) 的具体做法</strong>：哪些事让 agent 自己做（认领、写代码、跑检查），哪些必须人拍板（验收、换审核人）。这正是你订机票 Agent 里「什么时候必须让用户确认」的同一个问题。</li><li><strong>新指标</strong>：「每张卡的 token 成本」「等人的时间」，这类指标是 agent 产品特有的，传统项目管理没有。</li><li><strong>产品定位</strong>：它不跟 Jira 拼功能，而是押注「agent 会成为团队成员」这个趋势，并且零服务器、零账号，降低试用门槛。</li></ol>
+<p><strong>局限（README 自己写的）</strong>：目前只有 Claude Code 标为完整支持（说明：Claude Code 是 Anthropic 的产品，我也是 Anthropic 的产品）；其他 agent 只是按文档配置、未经作者验证；GitHub Action 只在测试里跑过。测试数量等数字是作者自述。需要 Node 22+，适合会用命令行的团队，不是给非技术用户的。</p>
+<p><strong>想试一下？</strong> 不写代码也能看 demo：<code>npx clara-ipm demo</code> 会跑一个模拟项目，不需要任何 API key。</p>
+<h2>产品感：今天的主线是「agent 的身份和权限」</h2>
+<p>今天有三条看似无关的新闻，其实在回答同一个问题：<strong>当 AI 能替人做事，谁来保证它不乱做？</strong></p>
+<div class="tw"><table><tr><th>新闻</th><th>它给出的答案</th></tr><tr><td>Google minis</td><td>agent 继承用户的权限，不能超出；每个 agent 有独立邮箱和网盘，行为可追溯</td></tr><tr><td>Clara（GitHub 精选）</td><td>agent 可以认领、干活、交付，但「标记完成」必须由人做</td></tr><tr><td>微软立法倡议</td><td>agent 要有独立身份、明确权限和可以强制执行的「安全刹车」，并且写进法律</td></tr></table></div>
+<p><strong>可以带走的框架：设计任何 agent 产品时，先回答四个问题。</strong></p>
+<ol><li><strong>它是谁？</strong>（身份：用谁的账号做事？出了事日志里记的是谁？）</li><li><strong>它能碰什么？</strong>（权限：读、写、花钱、对外发消息，分别要不要授权？）</li><li><strong>哪一步必须人点头？</strong>（检查点：通常是花钱、不可撤回、对外的动作）</li><li><strong>怎么叫停？</strong>（刹车：用户、管理员、平台分别能不能一键停掉？）</li></ol>
+<p><strong>套到你的订机票 Agent 上：</strong> 搜航班、比价可以全自动；<strong>付款、改签、取消</strong>都属于花钱或不可撤回的动作，应该设成「agent 准备好、人确认」。企业差旅版还要加上第 2 条：agent 只能在公司差旅政策允许的范围里订票（这就是你 12/4 评论里说的 Greenlight 思路）。</p>
+<h2>PM 面试题（主线：企业 agent 的权限与信任）</h2>
+<p>三道题是一条链：先定义产品，再定指标，最后讲商业化。建议先自己想 3 分钟再看思路。</p>
+<p><strong>Q1（产品设计）：你是 Google Workspace 的 PM，要上线「团队 mini」。第一个版本，你会让它默认拥有哪些权限？为什么？</strong></p>
+<p>答题思路：</p>
+<ul><li>先讲原则：<strong>最小权限</strong>（least privilege），默认只读，写操作需要逐项授权。</li><li>再分层：读文档和日历（默认开）→ 起草邮件但不发送（默认开）→ 对外发送、删除、共享文件（默认关，需管理员开）。</li><li>讲清取舍：权限太少，用户觉得没用；权限太多，IT 不敢采购。企业产品的真正买家是 IT 和安全部门，所以 V1 应偏保守，用审计日志换信任。</li><li>加分：提到「每个 mini 有独立身份」让日志可追溯，以及管理员一键停用。</li></ul>
+<p><strong>Q2（指标）：上线三个月，你怎么判断团队 mini 成不成功？给一个北极星指标和两个护栏指标。</strong></p>
+<p>答题思路：</p>
+<ul><li>北极星：<strong>每周由 mini 完成、并被人接受的任务数</strong>。注意是「被接受」，不是「被调用」，否则会奖励没用的调用。</li><li>护栏 1（质量）：任务被人撤回或改写的比例。</li><li>护栏 2（安全）：越权尝试或被管理员叫停的次数。</li><li>加分：说明为什么不用 DAU。agent 的价值在于少用人，人登录的次数少不一定是坏事。</li></ul>
+<p><strong>Q3（商业化）：mini 应该怎么收费？按席位（seat）、按任务，还是按 token？</strong></p>
+<p>答题思路：</p>
+<ul><li>按席位：企业预算最熟悉、收入可预测；但重度用户成本高，可能亏钱。</li><li>按任务或用量：和价值挂钩；但企业怕账单不可控。</li><li>常见答案是<strong>混合</strong>：席位费里包含一定额度，超出部分按量计费，再给管理员设用量上限。</li><li>结合今天的新闻：Broadcom 定制芯片让单次推理更便宜，长期看按量计费的单价会下降，所以合同里要留调价空间。</li><li>加分：提一句 Clara 的「每张卡花了多少 token」。如果客户能看到每个任务的成本，按任务收费就更容易被接受。</li></ul>
 <h2>新术语</h2>
-<p>Dot Plot（点阵图）、Prime Rate（最优惠利率）、Material Weakness（重大缺陷）、ASIC（专用芯片）、Sub-agent（子 agent）、Least Privilege（最小权限原则）、KYC（了解你的客户）</p>
-<h2>接下来看</h2>
-<p>今天 CPI；Broadcom 股价反应；Nvidia 调查与诉讼进展。未写入：Canva 新 AI 助手、AI 抢内存使新车涨价 300 美元（原文读不到）。</p></main></body></html>
+<div class="tw"><table><tr><th>术语</th><th>中文</th><th>一句话解释</th></tr><tr><td>Dot plot</td><td>点阵图</td><td>每位 FOMC 官员对未来利率的预测，画成一张点图</td></tr><tr><td>Prime rate</td><td>最优惠利率</td><td>银行给最好客户的基准贷款利率，跟着联储利率走</td></tr><tr><td>Material weakness</td><td>重大缺陷（内控）</td><td>公司财务内控有漏洞，可能导致报表出错</td></tr><tr><td>ASIC</td><td>专用芯片</td><td>为特定任务定制的芯片，例如专门跑某家公司 AI 模型的芯片</td></tr><tr><td>Sub-agent</td><td>子 agent</td><td>被主 agent 派去做某件具体事的小 agent</td></tr><tr><td>Least privilege</td><td>最小权限原则</td><td>只给完成任务所需的最少权限</td></tr><tr><td>KYC (Know Your Customer)</td><td>了解你的客户</td><td>服务商必须核实客户身份，原本是金融业规则</td></tr></table></div>
+<h2>接下来看什么</h2>
+<ul><li>Broadcom 财报后的股价反应。</li><li>Nvidia：10-Q 交了，接下来看董事会调查和集体诉讼的进展。</li></ul>
+<p><em>今天没写进来的：</em> Canva 新 AI 助手、「AI 抢内存让新车贵 300 美元」这两条，我没能读到可靠原文，所以先不写。</p></main></body></html>

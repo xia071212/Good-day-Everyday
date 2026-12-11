@@ -27,17 +27,16 @@ ul.arch{list-style:none;padding:0}ul.arch li{padding:10px 0;border-bottom:1px so
 <p><strong>2. Amodei《We Must Pace the Frontier, Part 2》</strong></p>
 <ul><li>新模型设 14 天等待期再用于能力研究；下一代预训练推迟到 1 月。ANT 11/30 上涨约 8% 到 16%。</li><li>PM 视角：产品规划要把“上游模型多久升级一次”当作变量。</li></ul>
 <p><strong>3. 开源与新模型</strong></p>
-<div class="tw"><table><tr><th>模型</th><th>要点</th><th>为什么值得看</th></tr><tr><td>Mistral Multimodal Embed（Clipstral）</td><td>1.24B 双编码器，1024 维；图文检索 R@1 64.0 vs Qwen3-VL-Embedding-2B 61.9</td><td>更小模型做到更好的图文检索</td></tr><tr><td>StepFun Step 5</td><td>600B MoE，激活 27B；输入 1.00 / 输出 2.70 美元每百万 token；输出 token 减少 53%</td><td>总参数大、激活小；更省 token 降低成本</td></tr></table></div>
+<div class="tw"><table><tr><th>模型</th><th>要点</th><th>为什么值得看</th></tr><tr><td>StepFun Step 5</td><td>600B MoE，激活 27B；输入 1.00 / 输出 2.70 美元每百万 token；输出 token 减少 53%</td><td>总参数大、激活小；更省 token 降低成本</td></tr></table></div>
 <p><strong>4. GitHub 热门</strong></p>
 <ul><li>sous-labs/songe（新项目，几颗 star）：Agent 空闲时回看对话里的纠正，训练小的 LoRA 适配器，通过检查才替换旧版，数据不出本机。</li><li>xikhar/papercraft（约 680 stars）：立体纸艺 (Pop-up Papercraft) 风格的 Agent Skill，生成网页、小游戏、动画和短视频。（已更正：最初误写为论文工具。）</li><li>Haruhi764/OmniCAD-Skill：让 Agent 直接输出 DXF 工程图纸。</li></ul>
 <p><strong>要盯：</strong> GTC 华盛顿（到 12/3）；Anthropic 1 月新模型预训练节奏。</p>
 <h2>AI 实战：AI 驱动的“闭环实验室” (Closed-loop Lab)</h2>
 <ul><li>是什么：Google 与 Molecule.one 用 Gemini 4 搭建 Argon 工作流：AI 读文献、提出假设，自动化实验室做实验，结果反馈给 AI 循环迭代。提出一种新的“一锅法”去氮碳碳偶联反应，31 天完成验证。</li><li>为什么火：“提出假设 → 机器做实验 → 结果反馈”自动跑起来，周期从月压缩到周。</li><li>边界：ChemRxiv 预印本，未经同行评审；人类专家发现了一个试剂不兼容问题，Human-in-the-loop 仍必需。</li></ul>
 <div class="tw"><table><tr><th>维度</th><th>要问的问题</th></tr><tr><td>可验证性</td><td>能否独立验证？实验、形式化证明还是人工复核？</td></tr><tr><td>周期</td><td>从想法到验证快了多少？</td></tr><tr><td>人工介入点</td><td>人在哪一步把关？出错谁负责？</td></tr><tr><td>成本</td><td>实验室与模型成本能否被缩短的研发周期覆盖？</td></tr></table></div>
-<ul><li>小知识：嵌入模型 (Embedding Model) 把文字或图片变成向量，“拍照搜同款”背后就是它；R@1 = 排第一的结果就是正确答案的比例。</li></ul>
 <h2>产品感：Gemini 4 涨价，“首发低价”结束之后</h2>
 <ul><li>发生了什么：Gemini 4 首发价结束，输入 2→4 美元、输出 10→20 美元每百万 token，直接翻倍。</li><li>拆解：先低价抢开发者接入，形成迁移成本 (Switching Cost)，再涨价；风险是价格敏感客户转向 StepFun 等便宜模型。</li><li>影响：AI 应用毛利率 (Gross Margin) 受上游价格直接影响；成熟产品用模型路由 (Model Routing) 控制成本。</li><li>其他动态：AWS re:Invent 发布 Quick Docs / Sheets / Slides；Sierra 融资 17.5 亿美元（估值 300 亿）；OpenAI 在 1.25 万亿估值一轮中拿到 110 亿；DeepSeek 据报道融资约 150 亿；OpenAI 对 Apple 提起反诉。</li><li>小练习：订机票 Agent 每单调用模型 20 次，上游价格翻倍，你选涨价、换便宜模型还是模型路由？说一句理由。</li></ul>
 <h2>自测题</h2>
 <ol><li>油价 11 月大跌，为什么美联储仍预期 12/9 加息？</li><li>黄金和比特币同时下跌，说明这次下跌主因更可能是什么？</li><li>Gemini 4 首发价结束后翻倍，哪类 AI 应用公司受影响最大？如何降低影响？</li><li>AI 闭环实验室里，人类专家在哪一步仍然必不可少？</li></ol>
 <h2>新术语</h2>
-<div class="tw"><table><tr><th>术语</th><th>解释</th></tr><tr><td>Lattice Cryptography 格密码</td><td>基于高维格子数学难题的密码，ML-KEM / ML-DSA 属于这一类</td></tr><tr><td>Embedding Model 嵌入模型</td><td>把文字或图片变成向量的模型，用于搜索、推荐、去重</td></tr><tr><td>Recall@1 (R@1)</td><td>排第一的结果正好是正确答案的比例</td></tr><tr><td>Closed-loop Lab 闭环实验室</td><td>AI 提出假设、机器人做实验、结果反馈给 AI 的自动循环</td></tr><tr><td>Preprint 预印本</td><td>未经同行评审就公开的论文</td></tr><tr><td>Introductory Pricing 首发价</td><td>上市初期的限时低价，用来快速获取用户</td></tr><tr><td>Model Routing 模型路由</td><td>按任务难度把请求分给不同价位的模型，以控制成本</td></tr><tr><td>PMI 采购经理人指数</td><td>50 以上扩张，50 以下收缩</td></tr></table></div></main></body></html>
+<div class="tw"><table><tr><th>术语</th><th>解释</th></tr><tr><td>Lattice Cryptography 格密码</td><td>基于高维格子数学难题的密码，ML-KEM / ML-DSA 属于这一类</td></tr><tr><td>Embedding Model 嵌入模型</td><td>把文字或图片变成向量的模型，用于搜索、推荐、去重</td></tr><tr><td>Closed-loop Lab 闭环实验室</td><td>AI 提出假设、机器人做实验、结果反馈给 AI 的自动循环</td></tr><tr><td>Preprint 预印本</td><td>未经同行评审就公开的论文</td></tr><tr><td>Introductory Pricing 首发价</td><td>上市初期的限时低价，用来快速获取用户</td></tr><tr><td>Model Routing 模型路由</td><td>按任务难度把请求分给不同价位的模型，以控制成本</td></tr><tr><td>PMI 采购经理人指数</td><td>50 以上扩张，50 以下收缩</td></tr></table></div></main></body></html>

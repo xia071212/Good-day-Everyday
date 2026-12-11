@@ -18,7 +18,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "b")
 PRIVATE_HEAD = re.compile(r"任务|评论问答|Try it|PRD|作业")
 KEEP_HEAD = re.compile(r"自测|术语|Glossary|面试题|测验|Quiz")
-PRIVATE_LINE = re.compile(r"claude\.ai|本周任务|今日任务|动手任务|深度任务|周任务|PRD 作业|作业：|Mac ?(仍|还|离线|未)")
+PRIVATE_LINE = re.compile(r"claude\.ai|选中文字|@\w|本周任务|今日任务|动手任务|深度任务|周任务|PRD 作业|作业：|Mac ?(仍|还|离线|未)")
 WD = "一二三四五六日"
 
 
