@@ -201,6 +201,12 @@ a.more:hover{color:var(--accent);border-color:var(--accent)}
 nav{background:var(--sheet);border:1px solid var(--hair);border-radius:99px;padding:4px;gap:2px}
 nav a{padding:5px 16px;border-radius:99px;border-bottom:0!important;letter-spacing:.16em}
 nav a[aria-current="page"]{background:var(--ink);color:var(--paper)}
+.right{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.lang{display:inline-flex;border:1px solid var(--hair);border-radius:99px;padding:2px;font-size:12px}
+.lang button{border:0;background:none;padding:3px 11px;border-radius:99px;color:var(--ink2);letter-spacing:.08em}
+.lang button[aria-pressed="true"]{background:var(--wash);color:var(--ink)}
+html[lang="en"] nav a{letter-spacing:.06em}
+html[lang="en"] .sec-h h2,html[lang="en"] .pagehead h1{letter-spacing:.04em}
 .cover{border-radius:26px}
 .news{border-radius:22px}
 .cal,.book,.pick,.wcard,.know{border-radius:18px;overflow:hidden}
@@ -275,23 +281,26 @@ nav a[aria-current="page"]{background:var(--ink);color:var(--paper)}
 <div class="wrap">
   <header class="bar">
     <div class="logo"><b>日日是好日</b><i>EVERY DAY A GOOD DAY</i></div>
-    <nav aria-label="页面">
-      <a href="#home" data-v="home">今日</a>
-      <a href="#study" data-v="study">学习</a>
-      <a href="#life" data-v="life">生活</a>
-      <a href="#words" data-v="words">术语</a>
+    <div class="right">
+    <nav aria-label="页面" data-i18n-aria="navAria">
+      <a href="#home" data-v="home" data-i18n="navHome">今日</a>
+      <a href="#study" data-v="study" data-i18n="navStudy">学习</a>
+      <a href="#life" data-v="life" data-i18n="navLife">生活</a>
+      <a href="#words" data-v="words" data-i18n="navWords">术语</a>
     </nav>
+    <div class="lang" role="group" aria-label="Language / 语言"><button type="button" data-lang="zh" aria-pressed="true">中</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+    </div>
   </header>
 
   <!-- 今日 -->
   <section class="view" id="v-home">
     <div class="cover" data-cover="season"><img class="art" src="img/today.jpg" alt=""><canvas></canvas><svg class="beast" viewBox="0 0 130 80" aria-hidden="true"><path d="M30 44q-12-6-8-18"/><path class="w" d="M28 46q0-14 22-14h26q16 0 18 14l-2 12q-2 6-10 6H44q-14 0-16-10z"/><path d="M38 62v12M48 64v10M76 62v12M86 60v12"/><path class="w" d="M90 44q8-6 18 0q8 6 10 16q1 6-5 6h-10q-12 0-14-10z"/><path class="k" d="M96 44q-6 4-4 14q4 0 6-6z"/><circle class="k" cx="108" cy="52" r="1.6"/><circle class="k" cx="119" cy="62" r="2.2"/><path class="r" d="M84 39q6 5 11 0l2 7q-7 4-15 0z"/><path class="r" d="M86 46l-3 10 6-3z"/><ellipse class="y" cx="112" cy="74" rx="5" ry="2.4" style="stroke:none"/><ellipse class="r" cx="100" cy="75" rx="4" ry="2" style="stroke:none;opacity:.7"/></svg><div class="title" id="coverTitle"></div><div class="sub" id="coverSub"></div></div>
-    <article class="news" aria-label="今日要闻">
+    <article class="news" aria-label="今日要闻" data-i18n-aria="newsAria">
       <div class="lead">
         <div class="kick"><span class="pill" id="leadKick">Today's News</span><span class="when" id="newsWhen"></span></div>
-        <h3 id="leadH">简报还在路上</h3>
-        <p class="dek" id="leadP">每天早上 7:42（美东）送达，到了会出现在这里。</p>
-        <a class="more go" id="leadGo" hidden target="_blank" rel="noopener">读完整简报 ↗</a>
+        <h3 id="leadH" data-i18n="leadH">简报还在路上</h3>
+        <p class="dek" id="leadP" data-i18n="leadP">每天早上 7:42（北京时间）送达，到了会出现在这里。</p>
+        <a class="more go" id="leadGo" hidden target="_blank" rel="noopener" data-i18n="leadGo">读完整简报 ↗</a>
       </div>
       <ul class="minor" id="minor"></ul>
     </article>
@@ -301,10 +310,10 @@ nav a[aria-current="page"]{background:var(--ink);color:var(--paper)}
         <div class="sec-h"><h2 id="dayTitle">今日简报</h2><span class="r" id="dayCount"></span></div>
         <ul class="daylist" id="daylist"></ul>
       </div>
-      <aside class="cal" aria-label="日历">
+      <aside class="cal" aria-label="日历" data-i18n-aria="calAria">
         <div class="stamp" aria-hidden="true"><canvas></canvas></div>
         <div class="big"><span class="num" id="calNum"></span><span class="mo"><b id="calMo"></b><span id="calEn"></span></span></div>
-        <div class="calnav"><button type="button" id="prevM" aria-label="上个月">‹</button><span id="calYM"></span><button type="button" id="nextM" aria-label="下个月">›</button></div>
+        <div class="calnav"><button type="button" id="prevM" aria-label="上个月" data-i18n-aria="prevM">‹</button><span id="calYM"></span><button type="button" id="nextM" aria-label="下个月" data-i18n-aria="nextM">›</button></div>
         <div class="grid7" id="grid"></div>
         <div class="calfoot" id="calFoot"></div>
       </aside>
@@ -314,7 +323,7 @@ nav a[aria-current="page"]{background:var(--ink);color:var(--paper)}
   <!-- 学习 -->
   <section class="view" id="v-study" hidden>
     <div class="cover short" data-cover="night"><img class="art" src="img/study.jpg" alt=""><canvas></canvas><svg class="beast" viewBox="0 0 130 80" aria-hidden="true"><rect class="b1" x="20" y="60" width="92" height="11" rx="2"/><rect class="b2" x="27" y="49" width="80" height="11" rx="2"/><path class="w" d="M34 49q0-19 30-19q30 0 34 19z"/><path class="w" d="M31 33l-2-11 10 6zM45 28l7-9 2 11z"/><circle class="w" cx="41" cy="38" r="11"/><path d="M35 39q2 2 4 0M43 39q2 2 4 0M40 43q1 1 2 0"/><path d="M98 47q13-2 11-15"/><text x="54" y="22">z</text><text x="62" y="14" style="font-size:18px">z</text></svg><div class="title" style="top:44px">Study</div></div>
-    <div class="pagehead"><span class="lab">Four Notebooks</span><h1>四条主线</h1><p>每天的简报按主线收进四本笔记本。点一本，看它这些天都写了什么。</p></div>
+    <div class="pagehead"><span class="lab">Four Notebooks</span><h1 data-i18n="studyH">四条主线</h1><p data-i18n="studyP">每天的简报按主线收进四本笔记本。点一本，看它这些天都写了什么。</p></div>
     <div class="books" id="books"></div>
     <div class="sec-h"><h2 id="bookTitle"></h2><span class="r" id="bookCount"></span></div>
     <ul class="entries" id="entries"></ul>
@@ -323,28 +332,47 @@ nav a[aria-current="page"]{background:var(--ink);color:var(--paper)}
   <!-- 生活 -->
   <section class="view" id="v-life" hidden>
     <div class="cover short" data-cover="leaf"><img class="art" src="img/life.jpg" alt=""><canvas></canvas><svg class="beast" viewBox="0 0 130 80" aria-hidden="true"><path d="M46 70q-13 0-13-12"/><path class="w" d="M45 75q-4-28 15-31q18-2 20 21l2 10z"/><path d="M60 61v14M70 61v14"/><circle class="w" cx="62" cy="33" r="13"/><path class="k" d="M52 27q-8 6-4 16q6-2 6-10z"/><circle class="k" cx="66" cy="31" r="1.6"/><circle class="k" cx="75" cy="36" r="2"/><circle class="y" cx="81" cy="44" r="6.5"/><path d="M76 42q5 3 10 0" style="stroke-width:1"/></svg><div class="title dark" style="top:44px">Life</div></div>
-    <div class="pagehead"><span class="lab" id="weekLab">This Week</span><h1>本周推荐</h1><p id="weekP">每周一早上更新。出门的活动，加上几件值得知道的小事。</p></div>
-    <div class="subh"><h2>出门</h2><span>活动、比赛、讲座、志愿者 · 费城</span></div>
+    <div class="pagehead"><span class="lab" id="weekLab">This Week</span><h1 data-i18n="lifeH">本周推荐</h1><p id="weekP" data-i18n="lifeP">每周一早上更新。出门的活动，加上几件值得知道的小事。</p></div>
+    <div class="subh"><h2 data-i18n="goH">出门</h2><span id="goSub">活动、比赛、讲座、志愿者 · 费城</span></div>
     <div class="picks" id="picks"></div>
-    <div class="subh"><h2>知道一点</h2><span>一本书、一个冷知识、本周热点、一个概念</span></div>
+    <div class="subh"><h2 data-i18n="knowH">知道一点</h2><span data-i18n="knowSub">一本书、一个冷知识、本周热点、一个概念</span></div>
     <div class="knows" id="knows"></div>
   </section>
 
   <!-- 术语 -->
   <section class="view" id="v-words" hidden>
     <div class="cover short" data-cover="blossom"><img class="art" src="img/words.jpg" alt=""><canvas></canvas><svg class="beast" viewBox="0 0 130 80" aria-hidden="true"><path d="M4 62q52-8 122 4"/><path class="g" d="M28 60q6-10 14-6q-6 8-14 6zM96 63q8-6 14 0q-8 6-14 0z"/><path class="w" d="M50 42l-13-5 4 9z"/><ellipse class="w" cx="64" cy="45" rx="15" ry="11"/><path class="p" d="M55 50q9 7 19 0q-2-6-9-6q-8 0-10 6z" style="stroke:none"/><circle class="w" cx="75" cy="34" r="7.5"/><path class="y" d="M82 33l7 2-7 2z"/><circle class="k" cx="77" cy="33" r="1.3"/><path d="M61 55v7M68 55v7"/></svg><div class="title dark" style="top:44px">Words</div></div>
-    <div class="pagehead"><span class="lab">Glossary</span><h1>术语卡片</h1><p id="wIntro">简报里出现过的术语，按周收好。</p></div>
+    <div class="pagehead"><span class="lab">Glossary</span><h1 data-i18n="wordsH">术语卡片</h1><p id="wIntro">简报里出现过的术语，按周收好。</p></div>
     <div class="wtabs" id="wtabs"></div>
-    <input class="search" id="gq" type="search" placeholder="搜一个词：MoE、PCE、KV Cache…" aria-label="搜索术语">
+    <input class="search" id="gq" type="search" placeholder="搜一个词：MoE、PCE、KV Cache…" aria-label="搜索术语" data-i18n-ph="gq" data-i18n-aria="gqAria">
     <div id="words"></div>
   </section>
-  <footer class="foot-site"><span>日日是好日 · EVERY DAY A GOOD DAY</span><a href="b/">全部简报全文</a><span id="upd">每天早上更新 · 由 Claude 整理</span></footer>
+  <footer class="foot-site"><span>日日是好日 · EVERY DAY A GOOD DAY</span><a href="b/" data-i18n="footAll">全部简报全文</a><span id="upd" data-i18n="upd0">每天早上更新 · 由 Claude 整理</span></footer>
 </div>
 
 <script>
 (function(){
 "use strict";
-const TR={ai:["AI 前沿","Frontier","--ai"],handson:["AI 实战","Hands-on","--handson"],macro:["宏观","Macro","--macro"],product:["产品感","Product","--product"]};
+const qs=new URLSearchParams(location.search);
+let LANG=(qs.get("lang")||(()=>{try{return localStorage.getItem("rr_lang")}catch(e){return null}})()||"zh")==="en"?"en":"zh";
+const EN=()=>LANG==="en";
+const I18N={
+ zh:{navAria:"页面",navHome:"今日",navStudy:"学习",navLife:"生活",navWords:"术语",leadH:"简报还在路上",leadP:"每天早上 7:42（北京时间）送达，到了会出现在这里。",leadGo:"读完整简报 ↗",calAria:"日历",prevM:"上个月",nextM:"下个月",newsAria:"今日要闻",
+  studyH:"四条主线",studyP:"每天的简报按主线收进四本笔记本。点一本，看它这些天都写了什么。",lifeH:"本周推荐",lifeP:"每周一早上更新。出门的活动，加上几件值得知道的小事。",goH:"出门",goSub:"活动、比赛、讲座、志愿者 · ",knowH:"知道一点",knowSub:"一本书、一个冷知识、本周热点、一个概念",
+  wordsH:"术语卡片",gq:"搜一个词：MoE、PCE、KV Cache…",gqAria:"搜索术语",footAll:"全部简报全文",upd0:"每天早上更新 · 由 Claude 整理",upd:d=>"更新于 "+d+" · 由 Claude 整理",
+  today:"今天",brief:" 简报",week:"本周",past:"往期简报",pastHint:"点日历看任一天",noPast:"还没有往期简报。",dayTitle:(m,d)=>`${m}月${d}日 简报`,noDay:"这一天没有简报。点日历上带小点的日子看看。",nItems:n=>n+" 条",
+  hasBrief:"有简报，左边看",noBrief:"没有简报",backToday:"回到今天",days:n=>n+" 天",dayLink:"当天简报 ↗",more:n=>`还有 ${n} 条`,detail:"详情 ↗",source:"来源 ↗",noPicks:"这周的推荐还没到，周一早上会出现在这里。",noKnow:"周一早上更新。",
+  all:"全部",wIntro:n=>`简报里出现过的 ${n} 个术语，按领域分好，每类里新的在前。`,cnt:n=>n+" 个",notFound:q=>`没找到「${q}」。`,city:"费城",title:"日日是好日"},
+ en:{navAria:"Pages",navHome:"Today",navStudy:"Study",navLife:"Life",navWords:"Glossary",leadH:"Today's briefing is on its way",leadP:"Arrives every morning at 7:42 Beijing time and shows up here.",leadGo:"Full briefing (Chinese) ↗",calAria:"Calendar",prevM:"Previous month",nextM:"Next month",newsAria:"Today's news",
+  studyH:"Four Storylines",studyP:"Each day's briefing is filed into four notebooks. Pick one to see what it has covered.",lifeH:"This Week's Picks",lifeP:"Updated every Monday morning: things to go out and do, plus a few things worth knowing.",goH:"Go Out",goSub:"Events, games, talks, volunteering · ",knowH:"Good to Know",knowSub:"A book, a fun fact, this week's buzz, a concept",
+  wordsH:"Glossary Cards",gq:"Search a term: MoE, PCE, KV Cache…",gqAria:"Search terms",footAll:"All full briefings (Chinese)",upd0:"Updated every morning · curated by Claude",upd:d=>"Updated "+d+" · curated by Claude",
+  today:"Today",brief:" briefing",week:"Week",past:"Past Briefings",pastHint:"Pick any day on the calendar",noPast:"No past briefings yet.",dayTitle:(m,d)=>`${MON[m-1]} ${d} Briefing`,noDay:"No briefing on this day. Try a day with a dot.",nItems:n=>n+" stories",
+  hasBrief:"Briefing on the left",noBrief:"No briefing",backToday:"Back to today",days:n=>n+" days",dayLink:"That day's briefing (Chinese) ↗",more:n=>`${n} more`,detail:"Details ↗",source:"Source ↗",noPicks:"This week's picks haven't arrived yet; they show up Monday morning.",noKnow:"Updated Monday morning.",
+  all:"All",wIntro:n=>`${n} terms from the briefings, grouped by field, newest first in each.`,cnt:n=>n+" terms",notFound:q=>`Nothing found for "${q}".`,city:"Philadelphia",title:"Every Day a Good Day · 日日是好日"}};
+const T=(k,...a)=>{const v=I18N[LANG][k];return typeof v==="function"?v(...a):v};
+const TRZ={ai:["AI 前沿","Frontier","--ai"],handson:["AI 实战","Hands-on","--handson"],macro:["宏观","Macro","--macro"],product:["产品感","Product","--product"]};
+const TRE={ai:["AI Frontier","Frontier"],handson:["Hands-on AI","Hands-on"],macro:["Macro","Macro"],product:["Product Sense","Product"]};
+const TR=new Proxy(TRZ,{get:(o,k)=>o[k]&&(EN()?[TRE[k][0],TRE[k][1],o[k][2]]:o[k])});
 const ORDER=["macro","ai","review","product","handson","mine"];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const pad=n=>String(n).padStart(2,"0");
@@ -353,7 +381,7 @@ const TODAY=ymd(new Date());
 const WDZ="日一二三四五六", MON=["January","February","March","April","May","June","July","August","September","October","November","December"];
 const MZ=["一","二","三","四","五","六","七","八","九","十","十一","十二"];
 const D=s=>new Date(s+"T12:00:00");
-const wd=s=>"周"+WDZ[D(s).getDay()];
+const wd=s=>EN()?["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][D(s).getDay()]:"周"+WDZ[D(s).getDay()];
 const weekStart=s=>{const d=D(s);d.setDate(d.getDate()-((d.getDay()+6)%7));return ymd(d)};
 const MONTH=TODAY.slice(0,7), WEEK=weekStart(TODAY);
 const $=id=>document.getElementById(id);
@@ -416,24 +444,29 @@ const briefs=()=>S.briefs.slice().sort((a,b)=>a.date<b.date?1:-1);
 const briefOn=d=>briefs().find(b=>b.date===d);
 function split(s){s=String(s||"");const m=s.match(/^(.{6,60}?)[：:；;。]\s*(.+)$/);return m?[m[1],m[2]]:[s,""]}
 function headlines(b){
+  if(EN()&&b.en&&Array.isArray(b.en.headlines)&&b.en.headlines.length) return b.en.headlines;
   if(Array.isArray(b.headlines)&&b.headlines.length) return b.headlines.map(h=>typeof h==="string"?{t:h,k:""}:h);
   const out=[];ORDER.filter(k=>b.tracks[k]).forEach((k,i)=>{const t=b.tracks[k];const its=(t.items||[]).filter(x=>x!==t.title);
     for(let j=0;j<(i===0?2:1)&&j<its.length;j++) out.push({t:its[j],k}); if(!its.length&&t.title) out.push({t:t.title,k});});
   return out.slice(0,5);
 }
+const trk=(b,k)=>{const t=b.tracks[k];if(!t) return t;const e=EN()&&b.en&&b.en.tracks&&b.en.tracks[k];return e?{title:e.title||t.title,items:e.items||t.items}:t};
+const fullLink=b=>b.doc&&/^(https:\/\/|b\/)/.test(b.doc)?b.doc:"";
+const CITY=()=>{const wk=Object.keys(S.picks).filter(k=>k<=TODAY).sort().pop();const p=S.picks[wk]||{};
+  const c=p.city||(S.meta&&S.meta.city)||"Philadelphia";return {en:c,zh:({Philadelphia:"费城",Shenzhen:"深圳"})[c]||c}};
 const kdot=k=>TR[k]?`<span class="dotk" style="background:var(${TR[k][2]})"></span>`:"";
 
 /* ---------- views ---------- */
 function renderHome(){
   const t=D(TODAY);
-  $("coverTitle").textContent=MON[t.getMonth()]; $("coverSub").textContent=t.getDate()+" · "+["SUNDAY","MONDAY","TUESDAY","WEDNESDAY","THURSDAY","FRIDAY","SATURDAY"][t.getDay()]+" · PHILADELPHIA";
+  $("coverTitle").textContent=MON[t.getMonth()]; $("coverSub").textContent=t.getDate()+" · "+["SUNDAY","MONDAY","TUESDAY","WEDNESDAY","THURSDAY","FRIDAY","SATURDAY"][t.getDay()]+" · "+CITY().en.toUpperCase();
   const dk=true; $("coverTitle").classList.toggle("dark",dk); $("coverSub").classList.toggle("dark",dk);
   const b=briefs().find(x=>x.date<=TODAY);
   if(b){const hs=headlines(b),[h,p]=split(hs[0]?.t);
-    $("newsWhen").textContent=(b.date===TODAY?"今天":b.date.slice(5).replace("-","/"))+" · "+wd(b.date)+" 简报";
+    $("newsWhen").textContent=(b.date===TODAY?T("today"):b.date.slice(5).replace("-","/"))+" · "+wd(b.date)+T("brief");
     const lk=hs[0]&&hs[0].k; $("leadKick").textContent=TR[lk]?TR[lk][0]:"Today's News"; $("leadKick").style.color=TR[lk]?`var(${TR[lk][2]})`:"";
     $("leadH").textContent=hs[0]&&hs[0].dek?hs[0].t:h; $("leadP").textContent=hs[0]&&hs[0].dek?hs[0].dek:p;
-    $("minor").innerHTML=hs.slice(1,4).map(x=>{const [a,c]=x.dek?[x.t,x.dek]:split(x.t);const lab=TR[x.k]?TR[x.k][0]:x.k==="review"?"本周":"";
+    $("minor").innerHTML=hs.slice(1,4).map(x=>{const [a,c]=x.dek?[x.t,x.dek]:split(x.t);const lab=TR[x.k]?TR[x.k][0]:x.k==="review"?T("week"):"";
       return `<li>${lab?`<span class="pill" style="color:var(${TR[x.k]?TR[x.k][2]:"--ink2"})">${esc(lab)}</span>`:""}<h4>${esc(a)}</h4>${c?`<p>${esc(c)}</p>`:""}</li>`}).join("");
     const go=$("leadGo");if(b.doc&&/^(https:\/\/|b\/)/.test(b.doc)){go.href=b.doc;go.hidden=false}else go.hidden=true;}
   renderDay();
@@ -444,68 +477,80 @@ function renderDay(){
   const row=(lab,k,t,d,day)=>`<li>${lab?`<span class="pill" style="color:var(${TR[k]?TR[k][2]:"--ink2"})">${esc(lab)}</span>`:""}<h4>${day?`<button type="button" data-day="${esc(day)}" style="all:unset;cursor:pointer">${esc(t)}</button>`:esc(t)}</h4>${d?`<p>${esc(d)}</p>`:""}</li>`;
   if(S.sel===TODAY||(latest&&S.sel===latest.date)){
     const past=all.filter(x=>!latest||x.date<latest.date).slice(0,6);
-    $("dayTitle").textContent="往期简报";$("dayCount").textContent="点日历看任一天";
+    $("dayTitle").textContent=T("past");$("dayCount").textContent=T("pastHint");
     $("daylist").innerHTML=past.map(b=>{const h0=headlines(b)[0]||{t:""};const [t,d]=h0.dek?[h0.t,h0.dek]:split(h0.t);
-      return row(b.date.slice(5).replace("-","/")+" "+wd(b.date),"",t,d,b.date)}).join("")||`<li class="quiet" style="border:0">还没有往期简报。</li>`;return}
+      return row(b.date.slice(5).replace("-","/")+" "+wd(b.date),"",t,d,b.date)}).join("")||`<li class="quiet" style="border:0">${T("noPast")}</li>`;return}
   const b=briefOn(S.sel);
-  $("dayTitle").textContent=`${+S.sel.slice(5,7)}月${+S.sel.slice(8)}日 简报`;
-  if(!b){$("dayCount").textContent="";$("daylist").innerHTML=`<li class="quiet" style="border:0">这一天没有简报。点日历上带小点的日子看看。</li>`;return}
-  const hs=headlines(b);$("dayCount").textContent=wd(b.date)+" · "+hs.length+" 条";
-  $("daylist").innerHTML=hs.map(x=>{const [t,d]=x.dek?[x.t,x.dek]:split(x.t);return row(TR[x.k]?TR[x.k][0]:x.k==="review"?"本周":"",x.k,t,d)}).join("");
+  $("dayTitle").textContent=T("dayTitle",+S.sel.slice(5,7),+S.sel.slice(8));
+  if(!b){$("dayCount").textContent="";$("daylist").innerHTML=`<li class="quiet" style="border:0">${T("noDay")}</li>`;return}
+  const hs=headlines(b);$("dayCount").textContent=wd(b.date)+" · "+T("nItems",hs.length);
+  $("daylist").innerHTML=hs.map(x=>{const [t,d]=x.dek?[x.t,x.dek]:split(x.t);return row(TR[x.k]?TR[x.k][0]:x.k==="review"?T("week"):"",x.k,t,d)}).join("");
 }
 function renderCal(){
   const t=D(TODAY);
-  $("calNum").textContent=t.getDate(); $("calMo").textContent=MZ[t.getMonth()]+"月 · "+wd(TODAY); $("calEn").textContent=MON[t.getMonth()].toUpperCase()+" "+t.getFullYear();
+  $("calNum").textContent=t.getDate(); $("calMo").textContent=(EN()?MON[t.getMonth()].slice(0,3):MZ[t.getMonth()]+"月")+" · "+wd(TODAY); $("calEn").textContent=MON[t.getMonth()].toUpperCase()+" "+t.getFullYear();
   const [y,m]=S.ym.split("-").map(Number); $("calYM").textContent=y+" · "+pad(m);
   const first=new Date(y,m-1,1),start=new Date(first);start.setDate(1-((first.getDay()+6)%7));
   const bset=new Set(briefs().map(b=>b.date));
-  let h="一二三四五六日".split("").map(w=>`<span class="w">${w}</span>`).join("");
+  let h=(EN()?["M","T","W","T","F","S","S"]:"一二三四五六日".split("")).map(w=>`<span class="w">${w}</span>`).join("");
   for(let i=0;i<42;i++){const d=new Date(start);d.setDate(start.getDate()+i);const s=ymd(d);if(i>=35&&d.getMonth()!==m-1) break;
     const cls=[d.getMonth()!==m-1?"out":"",s===TODAY?"today":"",s===S.sel&&s!==TODAY?"sel":""].join(" ");
     h+=`<button type="button" class="${cls}" data-day="${s}" aria-label="${s}">${d.getDate()}${bset.has(s)?'<span class="m"></span>':""}</button>`;}
   $("grid").innerHTML=h;
   const b=briefOn(S.sel);
-  $("calFoot").innerHTML=`<b>${esc(S.sel.slice(5).replace("-","/"))} ${esc(wd(S.sel))}</b>　`+(b?"有简报，左边看":"没有简报")+(S.sel!==TODAY?`　<button type="button" data-day="${TODAY}" class="more" style="border:0;background:none;padding:0">回到今天</button>`:"");
+  $("calFoot").innerHTML=`<b>${esc(S.sel.slice(5).replace("-","/"))} ${esc(wd(S.sel))}</b>　`+(b?T("hasBrief"):T("noBrief"))+(S.sel!==TODAY?`　<button type="button" data-day="${TODAY}" class="more" style="border:0;background:none;padding:0">${T("backToday")}</button>`:"");
 }
 function renderStudy(){
   const bs=briefs();
-  $("books").innerHTML=Object.keys(TR).map(k=>{const last=bs.find(b=>b.tracks[k]);const t=last&&last.tracks[k];const latest=t?(t.title||t.items[0]||""):"";
+  $("books").innerHTML=Object.keys(TR).map(k=>{const last=bs.find(b=>b.tracks[k]);const t=last&&trk(last,k);const latest=t?(t.title||t.items[0]||""):"";
     return `<button type="button" class="book" style="--c:var(${TR[k][2]})" data-book="${k}" aria-pressed="${S.book===k}"><span class="sw"></span><span class="in"><span class="en">${TR[k][1]}</span><span class="zh">${TR[k][0]}</span><span class="latest">${esc(latest)}</span></span></button>`}).join("");
   const k=S.book,rows=bs.filter(b=>b.tracks[k]);
-  $("bookTitle").textContent=TR[k][0];$("bookCount").textContent=rows.length+" 天";
-  $("entries").innerHTML=rows.map(b=>{const t=b.tracks[k];const its=(t.items||[]).filter(x=>x!==t.title);let h,dek,rest;
+  $("bookTitle").textContent=TR[k][0];$("bookCount").textContent=T("days",rows.length);
+  $("entries").innerHTML=rows.map(b=>{const t=trk(b,k);const its=(t.items||[]).filter(x=>x!==t.title);let h,dek,rest;
     if(t.title){h=t.title;dek=its[0]||"";rest=its.slice(1)}else{[h,dek]=split(its[0]);rest=its.slice(1)}
-    const link=b.doc&&/^(https:\/\/|b\/)/.test(b.doc)?`<a class="more" href="${esc(b.doc)}" target="_blank" rel="noopener">当天简报 ↗</a>`:"";
+    const link=b.doc&&/^(https:\/\/|b\/)/.test(b.doc)?`<a class="more" href="${esc(b.doc)}" target="_blank" rel="noopener">${T("dayLink")}</a>`:"";
     return `<li class="entry"><div class="d">${esc(b.date.slice(5).replace("-","."))}<small>${esc(wd(b.date))}</small></div><div><h3>${esc(h)}</h3>${dek?`<p class="dek">${esc(dek)}</p>`:""}
-      ${rest.length?`<details><summary>还有 ${rest.length} 条</summary><ul>${rest.map(i=>`<li>${esc(i)}</li>`).join("")}</ul></details>`:""}
+      ${rest.length?`<details><summary>${T("more",rest.length)}</summary><ul>${rest.map(i=>`<li>${esc(i)}</li>`).join("")}</ul></details>`:""}
       ${link?`<div class="foot">${link}</div>`:""}</div></li>`}).join("");
 }
 const CAT={walk:["City Walk","leaf"],food:["Food","autumn"],move:["Move","summer"],shop:["Market","blossom"],nature:["Nature","spring"],night:["Evening","night"],sport:["Game","night"],volunteer:["Volunteer","leaf"],talk:["Talk","blossom"]};
-const KNOW={book:"一本书",fact:"冷知识",hot:"本周热点",concept:"一个概念"};
+const KNOWZ={book:"一本书",fact:"冷知识",hot:"本周热点",concept:"一个概念"},KNOWE={book:"A Book",fact:"Fun Fact",hot:"This Week",concept:"A Concept"};
 const gObj=x=>typeof x==="string"?{title:x}:(x||{});
 function renderLife(){
   const t=D(TODAY);
   const ws=D(Object.keys(S.picks).filter(k=>k<=TODAY).sort().pop()||WEEK),we=new Date(ws);we.setDate(ws.getDate()+6);
   $("weekLab").textContent=`Week of ${MON[ws.getMonth()].slice(0,3)} ${ws.getDate()} – ${MON[we.getMonth()].slice(0,3)} ${we.getDate()}`;
-  const wk=Object.keys(S.picks).filter(k=>k<=TODAY).sort().pop(), p=S.picks[wk];
+  const wk=Object.keys(S.picks).filter(k=>k<=TODAY).sort().pop(), p0=S.picks[wk];
+  const loc=(arr,ea)=>(arr||[]).map((x,i)=>EN()&&ea&&ea[i]?{...x,...ea[i]}:x);
+  const p=p0&&{items:loc(p0.items,p0.en&&p0.en.items),know:loc(p0.know,p0.en&&p0.en.know)};
+  $("goSub").textContent=T("goSub")+(EN()?CITY().en:CITY().zh);
   $("picks").innerHTML=p&&p.items&&p.items.length?p.items.map(x=>{const c=CAT[x.cat]||CAT.walk;
     return `<article class="pick"><div class="sw"><canvas data-k="${c[1]}"></canvas><span>${esc(c[0])}</span></div><div class="in">
       <h3>${esc(x.title)}</h3><div class="meta">${esc(x.when||"")}${x.where?"<br>"+esc(x.where):""}${x.price?" · "+esc(x.price):""}</div><p>${esc(x.why||"")}</p>
-      <div class="row">${x.link&&/^https:\/\//.test(x.link)?`<a class="more" href="${esc(x.link)}" target="_blank" rel="noopener">详情 ↗</a>`:"<span></span>"}</div></div></article>`}).join("")
-    :`<p class="quiet">这周的推荐还没到，周一早上会出现在这里。</p>`;
+      <div class="row">${x.link&&/^https:\/\//.test(x.link)?`<a class="more" href="${esc(x.link)}" target="_blank" rel="noopener">${T("detail")}</a>`:"<span></span>"}</div></div></article>`}).join("")
+    :`<p class="quiet">${T("noPicks")}</p>`;
   const kn=(p&&p.know)||[];
-  $("knows").innerHTML=kn.length?kn.map(x=>`<article class="know k-${esc(x.type)}"><span class="pill">${esc(KNOW[x.type]||x.type)}</span><h3>${esc(x.title)}</h3><p>${esc(x.body||"")}</p>${x.link&&/^https:\/\//.test(x.link)?`<a class="more" href="${esc(x.link)}" target="_blank" rel="noopener">来源 ↗</a>`:""}</article>`).join("")
-    :`<p class="quiet">周一早上更新。</p>`;
+  $("knows").innerHTML=kn.length?kn.map(x=>`<article class="know k-${esc(x.type)}"><span class="pill">${esc((EN()?KNOWE:KNOWZ)[x.type]||x.type)}</span><h3>${esc(x.title)}</h3><p>${esc(x.body||"")}</p>${x.link&&/^https:\/\//.test(x.link)?`<a class="more" href="${esc(x.link)}" target="_blank" rel="noopener">${T("source")}</a>`:""}</article>`).join("")
+    :`<p class="quiet">${T("noKnow")}</p>`;
 }
-const WCAT={tech:"AI 技术",biz:"AI 产品与商业",macro:"宏观与利率",mkt:"市场与投资",policy:"政策与治理"};
+const WCATZ={tech:"AI 技术",biz:"AI 产品与商业",macro:"宏观与利率",mkt:"市场与投资",policy:"政策与治理"},WCATE={tech:"AI Tech",biz:"AI Product & Business",macro:"Macro & Rates",mkt:"Markets & Investing",policy:"Policy & Governance"};
+const WCAT=new Proxy(WCATZ,{get:(o,k)=>(EN()?WCATE:o)[k]});
 function renderWords(){
   const q=($("gq").value||"").trim().toLowerCase(), wc=S.wcat||"all";
-  $("wtabs").innerHTML=[["all","全部"],...Object.entries(WCAT)].map(([k,v])=>`<button type="button" data-wcat="${k}" aria-pressed="${wc===k}">${v}${k==="all"?"":` <span style="opacity:.6">${S.gloss.filter(x=>x.cat===k).length}</span>`}</button>`).join("");
-  const g=S.gloss.filter(x=>(wc==="all"||x.cat===wc)&&(!q||(x.term+x.zh+x.def).toLowerCase().includes(q)));
-  $("wIntro").textContent=`简报里出现过的 ${S.gloss.length} 个术语，按领域分好，每类里新的在前。`;
+  $("wtabs").innerHTML=[["all",T("all")],...Object.keys(WCATZ).map(k=>[k,WCAT[k]])].map(([k,v])=>`<button type="button" data-wcat="${k}" aria-pressed="${wc===k}">${v}${k==="all"?"":` <span style="opacity:.6">${S.gloss.filter(x=>x.cat===k).length}</span>`}</button>`).join("");
+  const g=S.gloss.filter(x=>(wc==="all"||x.cat===wc)&&(!q||(x.term+x.zh+x.def+(x.def_en||"")).toLowerCase().includes(q)));
+  $("wIntro").textContent=T("wIntro",S.gloss.length);
   const groups={};g.forEach(x=>{const c=x.cat||"tech";(groups[c]=groups[c]||[]).push(x)});
-  $("words").innerHTML=Object.keys(WCAT).filter(c=>groups[c]).map(w=>`<div class="wk"><div class="sec-h"><h2>${WCAT[w]}</h2><span class="r">${groups[w].length} 个</span></div>
-    <div class="cards">${groups[w].slice().reverse().map(x=>`<div class="wcard"><div class="term">${esc(x.term)}</div><div class="zh">${esc(x.zh)}</div><p>${esc(x.def)}</p></div>`).join("")}</div></div>`).join("")||`<p class="quiet">没找到「${esc(q)}」。</p>`;
+  $("words").innerHTML=Object.keys(WCATZ).filter(c=>groups[c]).map(w=>`<div class="wk"><div class="sec-h"><h2>${WCAT[w]}</h2><span class="r">${T("cnt",groups[w].length)}</span></div>
+    <div class="cards">${groups[w].slice().reverse().map(x=>`<div class="wcard"><div class="term">${esc(x.term)}</div><div class="zh">${esc(x.zh)}</div><p>${esc(EN()&&x.def_en?x.def_en:x.def)}</p></div>`).join("")}</div></div>`).join("")||`<p class="quiet">${T("notFound",esc(q))}</p>`;
+}
+function applyLang(){
+  document.documentElement.lang=EN()?"en":"zh-CN";document.title=T("title");
+  document.querySelectorAll("[data-i18n]").forEach(el=>{const v=T(el.dataset.i18n);if(typeof v==="string") el.textContent=v});
+  document.querySelectorAll("[data-i18n-ph]").forEach(el=>el.placeholder=T(el.dataset.i18nPh));
+  document.querySelectorAll("[data-i18n-aria]").forEach(el=>el.setAttribute("aria-label",T(el.dataset.i18nAria)));
+  document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===LANG));
+  if(S.meta&&S.meta.updated) $("upd").textContent=T("upd",S.meta.updated.slice(0,10));
 }
 const view=()=>{const h=location.hash.slice(1);return ["home","study","life","words"].includes(h)?h:"home"};
 let lastView=null;
@@ -519,7 +564,10 @@ function render(){
 
 document.addEventListener("click",ev=>{
   const t=ev.target.closest("button");if(!t) return;const d=t.dataset;
-  if(d.book){S.book=d.book;render()}
+  if(d.lang){LANG=d.lang;try{localStorage.setItem("rr_lang",LANG)}catch(e){}
+    const u=new URL(location.href);if(EN())u.searchParams.set("lang","en");else u.searchParams.delete("lang");history.replaceState(null,"",u);
+    applyLang();lastView=null;render()}
+  else if(d.book){S.book=d.book;render()}
   else if(d.day){S.sel=d.day;render()}
   else if(d.wcat){S.wcat=d.wcat;renderWords()}
 });
@@ -531,8 +579,8 @@ addEventListener("hashchange",render);
 async function boot(){
   const j=u=>fetch(u,{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch(()=>null);
   const [b,g,p,m]=await Promise.all([j("data/briefings.json"),j("data/glossary.json"),j("data/picks.json"),j("data/meta.json")]);
-  S.briefs=b||[];S.gloss=g||[];S.picks=p||{};
-  if(m&&m.updated) $("upd").textContent="更新于 "+m.updated.slice(0,10)+" · 由 Claude 整理";
+  S.briefs=b||[];S.gloss=g||[];S.picks=p||{};S.meta=m||{};
+  applyLang();
   render();
 }
 boot();
