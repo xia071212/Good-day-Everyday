@@ -1702,5 +1702,45 @@
   "date": "2026-12-22",
   "cat": "tech",
   "def_en": "Several AI agents splitting a task between them; more flexible, but costlier and with more failure points."
+ },
+ {
+  "term": "Preparedness Framework",
+  "zh": "准备框架（OpenAI）",
+  "def": "OpenAI 评估模型危险能力的分级制度，分 High、Critical 等门槛",
+  "date": "2026-12-23",
+  "cat": "policy",
+  "def_en": "OpenAI's tiered system for rating dangerous model capabilities, with High and Critical thresholds."
+ },
+ {
+  "term": "Arbitrary code execution (ACE)",
+  "zh": "任意代码执行",
+  "def": "攻击者能在别人的系统里运行任意程序，最严重的漏洞类型之一",
+  "date": "2026-12-23",
+  "cat": "tech",
+  "def_en": "When an attacker can run any program on someone else's system; one of the most severe vulnerability types."
+ },
+ {
+  "term": "Opt-out",
+  "zh": "选择不用 / 退出机制",
+  "def": "用户可以拒绝某个功能或数据使用；默认开启、可以关闭",
+  "date": "2026-12-23",
+  "cat": "biz",
+  "def_en": "Users can decline a feature or data use; on by default, can be turned off."
+ },
+ {
+  "term": "Supply-chain attack",
+  "zh": "供应链攻击",
+  "def": "污染目标依赖的第三方组件（包、插件、技能包）来发动攻击",
+  "date": "2026-12-23",
+  "cat": "tech",
+  "def_en": "An attack that poisons third-party components a target depends on (packages, plugins, skills)."
+ },
+ {
+  "term": "Computer-use agent (CUA)",
+  "zh": "电脑使用 agent",
+  "def": "看屏幕截图、点鼠标打字来操作电脑的 AI agent",
+  "date": "2026-12-23",
+  "cat": "tech",
+  "def_en": "An AI agent that operates a computer by reading screenshots and clicking and typing."
  }
 ]
