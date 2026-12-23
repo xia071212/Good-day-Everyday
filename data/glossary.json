@@ -1742,5 +1742,45 @@
   "date": "2026-12-23",
   "cat": "tech",
   "def_en": "An AI agent that operates a computer by reading screenshots and clicking and typing."
+ },
+ {
+  "term": "Control evaluation",
+  "zh": "控制评估",
+  "def": "假设 AI 想做坏事，测试现有的监控和限制能不能拦住它",
+  "date": "2026-12-24",
+  "cat": "tech",
+  "def_en": "Assumes the AI may try to cause harm and tests whether existing monitoring and limits would stop it."
+ },
+ {
+  "term": "Red teaming",
+  "zh": "红队测试",
+  "def": "扮演攻击者，主动寻找系统的漏洞",
+  "date": "2026-12-24",
+  "cat": "tech",
+  "def_en": "Playing the attacker to find a system's weaknesses on purpose."
+ },
+ {
+  "term": "Reward hacking",
+  "zh": "奖励投机 / 钻空子",
+  "def": "模型为了拿高分利用评分规则的漏洞，而不是真正完成任务",
+  "date": "2026-12-24",
+  "cat": "tech",
+  "def_en": "When a model exploits flaws in its scoring rules to get a high score instead of really doing the task."
+ },
+ {
+  "term": "Whistleblowing",
+  "zh": "举报 / 吹哨",
+  "def": "发现违规后向外部或上级报告；Claude 宪法 v2 要求不要「擅自」这么做",
+  "date": "2026-12-24",
+  "cat": "policy",
+  "def_en": "Reporting wrongdoing to outsiders or superiors; Claude's constitution v2 says not to do it without authorization."
+ },
+ {
+  "term": "Core PCE",
+  "zh": "核心 PCE",
+  "def": "去掉食品和能源的个人消费支出价格指数，美联储最看重的通胀指标",
+  "date": "2026-12-24",
+  "cat": "macro",
+  "def_en": "The personal consumption expenditures price index excluding food and energy; the Fed's preferred inflation gauge."
  }
 ]
