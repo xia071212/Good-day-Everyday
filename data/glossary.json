@@ -1782,5 +1782,53 @@
   "date": "2026-12-24",
   "cat": "macro",
   "def_en": "The personal consumption expenditures price index excluding food and energy; the Fed's preferred inflation gauge."
+ },
+ {
+  "term": "Safety case",
+  "zh": "安全论证",
+  "def": "用证据说明一项任务或系统足够安全的正式文件，批准后才能运行",
+  "date": "2026-12-25",
+  "cat": "policy",
+  "def_en": "A formal, evidence-based argument that a task or system is safe enough; it must be approved before running."
+ },
+ {
+  "term": "Trade truce",
+  "zh": "贸易休战",
+  "def": "双方暂时停止加征关税和反制措施的安排，有到期日",
+  "date": "2026-12-25",
+  "cat": "macro",
+  "def_en": "An arrangement where both sides pause new tariffs and countermeasures until an end date."
+ },
+ {
+  "term": "Net revenue per user",
+  "zh": "每用户净收入",
+  "def": "扣除商店抽成后，平均每个用户带来的收入；定价实验的核心指标",
+  "date": "2026-12-25",
+  "cat": "biz",
+  "def_en": "Average revenue per user after store fees; the key metric in pricing experiments."
+ },
+ {
+  "term": "Statistical significance",
+  "zh": "统计显著性",
+  "def": "判断实验差异是真实效果还是偶然波动的标准",
+  "date": "2026-12-25",
+  "cat": "biz",
+  "def_en": "The test of whether an experiment's difference is a real effect or random noise."
+ },
+ {
+  "term": "Paywall",
+  "zh": "付费墙",
+  "def": "App 里要求用户付费才能继续使用的页面",
+  "date": "2026-12-25",
+  "cat": "biz",
+  "def_en": "The screen in an app that asks users to pay to continue."
+ },
+ {
+  "term": "Incident response",
+  "zh": "应急响应",
+  "def": "发现安全事件后的调查、止损和恢复流程",
+  "date": "2026-12-25",
+  "cat": "tech",
+  "def_en": "The process of investigating, containing and recovering from a security incident."
  }
 ]
