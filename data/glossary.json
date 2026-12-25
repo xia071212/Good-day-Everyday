@@ -1830,5 +1830,45 @@
   "date": "2026-12-25",
   "cat": "tech",
   "def_en": "The process of investigating, containing and recovering from a security incident."
+ },
+ {
+  "term": "Insider threat",
+  "zh": "内部威胁",
+  "def": "来自有合法权限的内部人员的安全风险，比如员工绕过或关掉安全措施",
+  "date": "2026-12-26",
+  "cat": "tech",
+  "def_en": "Security risk from insiders with legitimate access, such as an employee bypassing or disabling safeguards."
+ },
+ {
+  "term": "Interim judgment",
+  "zh": "临时裁决",
+  "def": "法院在正式判决前先下的紧急命令，立即生效，之后还可以上诉或进入正式审理",
+  "date": "2026-12-26",
+  "cat": "policy",
+  "def_en": "An urgent court order issued before a full ruling; it takes effect at once and can be appealed."
+ },
+ {
+  "term": "Periodic penalty",
+  "zh": "按日罚款",
+  "def": "不执行法院命令时按天累计的罚款，通常设有上限",
+  "date": "2026-12-26",
+  "cat": "policy",
+  "def_en": "A fine that accrues daily while a court order is not obeyed, usually with a cap."
+ },
+ {
+  "term": "Rare earth export controls",
+  "zh": "稀土出口管制",
+  "def": "限制稀土及相关产品出口的措施，中国在这方面有很强的话语权",
+  "date": "2026-12-26",
+  "cat": "macro",
+  "def_en": "Limits on exporting rare earths and related products, an area where China has strong leverage."
+ },
+ {
+  "term": "Value-based pricing",
+  "zh": "价值定价",
+  "def": "按产品给客户带来的价值收费，而不是按成本或用量收费",
+  "date": "2026-12-26",
+  "cat": "biz",
+  "def_en": "Charging by the value a product creates for the customer rather than by cost or usage."
  }
 ]
