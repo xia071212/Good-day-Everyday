@@ -1870,5 +1870,53 @@
   "date": "2026-12-26",
   "cat": "biz",
   "def_en": "Charging by the value a product creates for the customer rather than by cost or usage."
+ },
+ {
+  "term": "Pushback",
+  "zh": "用户反驳",
+  "def": "用户不接受 AI 的建议并提出反对理由；用来测试模型会不会轻易改口",
+  "date": "2026-12-27",
+  "cat": "tech",
+  "def_en": "When a user rejects an AI's advice and argues back; used to test whether a model gives in too easily."
+ },
+ {
+  "term": "Multi-turn evaluation",
+  "zh": "多轮评测",
+  "def": "用多轮对话而不是单次问答来评估模型，更接近真实使用",
+  "date": "2026-12-27",
+  "cat": "tech",
+  "def_en": "Evaluating a model over multi-turn conversations rather than single answers, closer to real use."
+ },
+ {
+  "term": "Capability limit",
+  "zh": "能力上限",
+  "def": "由监管或行业约定的模型能力天花板，超过需要额外的安全证明",
+  "date": "2026-12-27",
+  "cat": "policy",
+  "def_en": "A ceiling on model capability set by regulators or industry; going beyond it requires extra safety evidence."
+ },
+ {
+  "term": "Hyperscale data center",
+  "zh": "超大规模数据中心",
+  "def": "用电量极大的数据中心；纽约新法把门槛定在 36MW",
+  "date": "2026-12-27",
+  "cat": "tech",
+  "def_en": "A data center with very large power demand; New York's new law sets the threshold at 36MW."
+ },
+ {
+  "term": "Audio watermark",
+  "zh": "音频水印",
+  "def": "嵌入音频里、人耳听不出的标记，用来识别 AI 生成的声音",
+  "date": "2026-12-27",
+  "cat": "tech",
+  "def_en": "An inaudible mark embedded in audio to identify AI-generated sound."
+ },
+ {
+  "term": "Gray market",
+  "zh": "灰色市场",
+  "def": "绕开官方渠道、不一定违法但通常违反服务条款的交易，比如共享、转卖账号",
+  "date": "2026-12-27",
+  "cat": "biz",
+  "def_en": "Trade outside official channels, not always illegal but usually against terms of service, such as shared or resold accounts."
  }
 ]
