@@ -1918,5 +1918,45 @@
   "date": "2026-12-27",
   "cat": "biz",
   "def_en": "Trade outside official channels, not always illegal but usually against terms of service, such as shared or resold accounts."
+ },
+ {
+  "term": "Source-available license",
+  "zh": "源码可见许可",
+  "def": "代码公开可看，但带有限制（比如排除某家公司），所以不算 OSI 定义的开源",
+  "date": "2026-12-28",
+  "cat": "tech",
+  "def_en": "Code is public to read but carries restrictions (e.g. excluding one company), so it is not OSI open source."
+ },
+ {
+  "term": "Post-quantum cryptography",
+  "zh": "后量子密码",
+  "def": "设计上能抵抗未来量子计算机攻击的加密算法",
+  "date": "2026-12-28",
+  "cat": "tech",
+  "def_en": "Encryption designed to resist attacks from future quantum computers."
+ },
+ {
+  "term": "False refusal",
+  "zh": "误拒",
+  "def": "安全护栏把正常请求当成有害请求拒绝，是衡量护栏好坏的关键指标",
+  "date": "2026-12-28",
+  "cat": "tech",
+  "def_en": "When a safety guardrail rejects a legitimate request; a key guardrail metric."
+ },
+ {
+  "term": "Presidential signing window",
+  "zh": "总统签署期限",
+  "def": "法案送到白宫后，总统有 10 天（不含周日）签署或否决",
+  "date": "2026-12-28",
+  "cat": "policy",
+  "def_en": "After Congress presents a bill, the US president has 10 days (Sundays excepted) to sign or veto."
+ },
+ {
+  "term": "Industrial enterprises above designated size",
+  "zh": "规模以上工业企业",
+  "def": "年主营业务收入 2000 万元及以上的工业企业，统计局工业利润数据的统计范围",
+  "date": "2026-12-28",
+  "cat": "macro",
+  "def_en": "Industrial firms with annual main-business revenue of at least 20 million yuan; the scope of China's industrial profit data."
  }
 ]
