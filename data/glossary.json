@@ -1958,5 +1958,45 @@
   "date": "2026-12-28",
   "cat": "macro",
   "def_en": "Industrial firms with annual main-business revenue of at least 20 million yuan; the scope of China's industrial profit data."
+ },
+ {
+  "term": "Law without signature",
+  "zh": "未经签署自动生效",
+  "def": "总统在 10 天（不含周日）内既不签也不否决、而国会仍在会期时，法案自动成为法律",
+  "date": "2026-12-29",
+  "cat": "policy",
+  "def_en": "If the US president neither signs nor vetoes a bill within 10 days (Sundays excepted) while Congress is in session, it becomes law."
+ },
+ {
+  "term": "Lethal autonomous weapons",
+  "zh": "致命性自主武器",
+  "def": "不需要人实时参与就能选择并攻击目标的武器系统",
+  "date": "2026-12-29",
+  "cat": "policy",
+  "def_en": "Weapon systems that select and engage targets without real-time human involvement."
+ },
+ {
+  "term": "Stakeholder mapping",
+  "zh": "利益相关方分析",
+  "def": "列出所有会影响或受影响于项目的人，包括不用产品的人",
+  "date": "2026-12-29",
+  "cat": "biz",
+  "def_en": "Listing everyone who affects or is affected by a project, including people who never use the product."
+ },
+ {
+  "term": "Third-party client",
+  "zh": "第三方客户端",
+  "def": "非官方开发、连接官方服务的软件，接口变化时可能失效",
+  "date": "2026-12-29",
+  "cat": "tech",
+  "def_en": "Unofficial software that connects to an official service and may break when the interface changes."
+ },
+ {
+  "term": "Accessibility service",
+  "zh": "无障碍服务",
+  "def": "安卓允许应用读取屏幕并代替用户操作的系统权限，手机 Agent 常用它",
+  "date": "2026-12-29",
+  "cat": "tech",
+  "def_en": "An Android permission that lets an app read the screen and act for the user; phone agents rely on it."
  }
 ]
