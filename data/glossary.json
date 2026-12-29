@@ -1998,5 +1998,61 @@
   "date": "2026-12-29",
   "cat": "tech",
   "def_en": "An Android permission that lets an app read the screen and act for the user; phone agents rely on it."
+ },
+ {
+  "term": "Device fingerprinting",
+  "zh": "设备指纹",
+  "def": "把硬件型号、系统版本、网络设置等组合起来，识别「这是哪一台设备」",
+  "date": "2026-12-30",
+  "cat": "tech",
+  "def_en": "Combining hardware, OS and network details to identify a specific device."
+ },
+ {
+  "term": "Account farm",
+  "zh": "账号农场",
+  "def": "批量注册假账号，再转卖或用来薅额度",
+  "date": "2026-12-30",
+  "cat": "biz",
+  "def_en": "Bulk-created fake accounts that are resold or used to abuse free quotas."
+ },
+ {
+  "term": "Data minimization",
+  "zh": "数据最小化",
+  "def": "只收集完成目的所必需的数据，隐私法的核心原则之一",
+  "date": "2026-12-30",
+  "cat": "policy",
+  "def_en": "Collect only the data needed for the purpose; a core privacy-law principle."
+ },
+ {
+  "term": "Exfiltration",
+  "zh": "数据外泄 / 窃取",
+  "def": "攻击者把数据或代码从系统里偷偷复制出去",
+  "date": "2026-12-30",
+  "cat": "tech",
+  "def_en": "An attacker secretly copying data or code out of a system."
+ },
+ {
+  "term": "First reading",
+  "zh": "初次审议（一审）",
+  "def": "法律草案第一次提交立法机关讨论，之后通常还要再审、修改",
+  "date": "2026-12-30",
+  "cat": "policy",
+  "def_en": "A draft law's first debate in the legislature; more readings and edits usually follow."
+ },
+ {
+  "term": "Tiered and categorized governance",
+  "zh": "分级分类治理",
+  "def": "按风险高低和应用类型，给不同的 AI 用不同强度的规则",
+  "date": "2026-12-30",
+  "cat": "policy",
+  "def_en": "Applying rules of different strength to AI by risk level and use type."
+ },
+ {
+  "term": "Safe harbor",
+  "zh": "安全港条款",
+  "def": "写明哪些情况不算违规，让守规矩的一方有确定性",
+  "date": "2026-12-30",
+  "cat": "policy",
+  "def_en": "A clause stating what does not count as a violation, giving compliant parties certainty."
  }
 ]
