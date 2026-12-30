@@ -1,0 +1,134 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>每日简报 2026-12-31</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%23c0503f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Serif+SC:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<style>:root{--paper:#fbf8f2;--sheet:#fffdf9;--ink:#33302b;--ink2:#857e73;--ink3:#bcb4a7;--hair:#e9e2d6;--accent:#c0503f;--wash:#f4ecdc;
+--ai:#7f9c6e;--handson:#6f97b3;--macro:#5f6c9c;--product:#c48a5c;--quiz:#c0503f;--words:#a8789a;
+--display:"Marcellus","Optima","Candara",serif;--serif:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+--sans:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#1e1d1b;--sheet:#262420;--ink:#ece6dc;--ink2:#a69f94;--ink3:#6c675f;--hair:#39352f;--accent:#e07e6c;--wash:#2e2a24;
+--ai:#a2bc92;--handson:#93b6cf;--macro:#9ea8d4;--product:#dcaa82;--quiz:#e07e6c;--words:#cfa3c2;color-scheme:dark}}
+*{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{font-family:var(--sans);font-size:15.5px;line-height:1.85;letter-spacing:.02em;-webkit-font-smoothing:antialiased}
+.wrap{max-width:820px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px))}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px 0 16px;flex-wrap:wrap}
+.logo{color:var(--ink);text-decoration:none;border:0;display:flex;align-items:baseline;gap:10px}
+.logo b{font-family:var(--serif);font-weight:500;font-size:17px;letter-spacing:.22em}.logo i{font-family:var(--display);font-style:normal;font-size:12.5px;color:var(--ink2);letter-spacing:.12em}
+.navp{display:flex;gap:2px;background:var(--sheet);border:1px solid var(--hair);border-radius:99px;padding:4px}
+.navp a{color:var(--ink2);text-decoration:none;border:0;font-size:13px;letter-spacing:.14em;padding:4px 14px;border-radius:99px}.navp a:hover{color:var(--ink);background:var(--wash)}
+.cover{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:1897/560;background:#dfe3ea}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;display:block}
+.cover .t{position:absolute;left:0;right:0;top:18%;text-align:center;font-family:var(--display);font-size:clamp(30px,7vw,64px);line-height:1;letter-spacing:.08em;color:#fffaf0;text-shadow:0 1px 18px rgba(30,30,60,.25)}
+.cover .s{position:absolute;left:50%;transform:translateX(-50%);top:calc(18% + clamp(40px,8.4vw,78px));white-space:nowrap;font-family:var(--display);font-size:12px;letter-spacing:.32em;color:#fffaf0;opacity:.95}
+.head{position:relative;margin:-44px 20px 34px;background:var(--sheet);border-radius:22px;padding:24px 28px 20px;box-shadow:0 18px 40px -28px rgba(60,45,20,.45)}
+.head h1{margin:6px 0 4px;font-family:var(--serif);font-weight:500;font-size:clamp(24px,5vw,30px);letter-spacing:.08em;line-height:1.4}
+.head .meta{color:var(--ink2);font-size:13px;letter-spacing:.08em}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pill{display:inline-block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;border:1px solid currentColor;border-radius:99px;padding:0 10px;line-height:1.9;white-space:nowrap;text-decoration:none}
+.toc a.pill{color:var(--c);font-size:12px;letter-spacing:.08em;text-transform:none;padding:1px 12px}.toc a.pill:hover{background:var(--wash)}
+.sec{--c:var(--ink2);background:var(--sheet);border:1px solid var(--hair);border-radius:22px;padding:24px 28px 18px;margin:0 0 22px;scroll-margin-top:16px}
+.sec>.kick{color:var(--c)}
+.sec h2{margin:8px 0 14px;padding-bottom:12px;border-bottom:1px solid var(--hair);font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.5;letter-spacing:.08em;color:var(--ink)}
+.sec h2::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:10px;vertical-align:3px}
+.sec h3{margin:26px 0 8px;font-family:var(--serif);font-weight:500;font-size:18px;line-height:1.55;letter-spacing:.04em;color:var(--c)}
+.sec h4{margin:18px 0 6px;font-size:15.5px;color:var(--ink)}
+.sec p{margin:0 0 12px}.sec strong{color:var(--ink);font-weight:600;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--c) 22%,transparent) 0)}
+.sec ul,.sec ol{margin:0 0 14px;padding-left:1.4em}.sec li{margin:4px 0}.sec li::marker{color:var(--c)}
+a{color:var(--c,var(--accent));text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--c,var(--accent)) 40%,transparent);word-break:break-word}a:hover{border-bottom-color:currentColor}
+blockquote{margin:14px 0;padding:10px 16px;background:var(--wash);border-radius:14px;color:var(--ink)}
+code{font-size:.88em;background:var(--wash);padding:1px 6px;border-radius:6px}
+.tw{overflow-x:auto;margin:12px 0 16px;border:1px solid var(--hair);border-radius:14px}
+table{border-collapse:collapse;font-size:14px;width:100%}th{background:var(--wash);font-weight:600;color:var(--ink)}
+th,td{padding:8px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--hair)}tr:last-child td{border-bottom:0}
+.src{font-size:13px;color:var(--ink2)}
+.foot{border-top:1px solid var(--hair);margin-top:36px;padding:20px 0 44px;font-size:12px;color:var(--ink2);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot a{color:var(--ink2);border-color:var(--ink3)}
+.arch{list-style:none;margin:0;padding:0}.arch li{display:flex;align-items:baseline;gap:14px;padding:14px 0;border-bottom:1px dashed var(--hair)}
+.arch .d{font-family:var(--display);font-size:20px;min-width:62px;color:var(--ink)}.arch .d small{display:block;font-family:var(--sans);font-size:11px;color:var(--ink2);letter-spacing:.14em}
+.arch a{color:var(--ink);border:0;font-family:var(--serif);font-size:16px}.arch a:hover{color:var(--accent)}.arch .h{color:var(--ink2);font-size:13px;display:block;line-height:1.6}
+@media (max-width:600px){body{font-size:15px}.cover{aspect-ratio:16/8}.head{margin:-30px 10px 24px;padding:18px 18px 16px}.sec{padding:18px 16px 12px;border-radius:18px}.sec h2{font-size:19px}}</style></head><body><div class="wrap">
+<header class="bar"><a class="logo" href="../"><b>日日是好日</b><i>EVERY DAY A GOOD DAY</i></a><nav class="navp"><a href="../">首页</a><a href="./">全部简报</a></nav></header>
+<div class="cover"><img src="../img/study.jpg" alt=""><div class="t">December</div><div class="s">31 · THURSDAY · BRIEFING</div></div>
+<div class="head"><span class="pill" style="color:var(--accent)">Daily Briefing</span><h1>每日简报 · 12 月 31 日</h1><div class="meta">2026-12-31 · 周四</div><nav class="toc"><a class="pill" href="#s1" style="--c:var(--accent)">速览 Quick look</a><a class="pill" href="#s2" style="--c:var(--ai)">AI 前沿 AI frontier</a><a class="pill" href="#s3" style="--c:var(--macro)">宏观与政策 Macro &amp;amp; policy</a><a class="pill" href="#s4" style="--c:var(--handson)">AI 实战 Hands-on</a><a class="pill" href="#s5" style="--c:var(--product)">产品感 Product sense</a><a class="pill" href="#s6" style="--c:var(--quiz)">面试题 PM interview questions</a><a class="pill" href="#s7" style="--c:var(--words)">术语 New terms</a></nav></div>
+<section class="sec" id="s1" style="--c:var(--accent)"><span class="pill kick">Today</span><h2>速览 Quick look</h2>
+<p>过去 24 小时。美股数据是 12/30（美国周三）收盘。</p>
+<ol><li><strong>公安部提醒：黑客用 AI 工具攻击企业的「银企直连」自动支付</strong>：据 China Daily，公安部刑侦局 12/29 提醒，黑客利用 AI 扫描企业办公和 ERP 系统漏洞，冒充发出付款指令，并给出七项防范措施，包括人工确认付款、非工作时间关闭自动支付、设置转账限额。</li><li><strong>OpenAI 的芯片融资越来越「绕」</strong>：据 The Information，甲骨文安排借款近 160 亿美元购买 OpenAI 定制芯片，贷款来自博通；此前 FT 报道，放贷方要求把 OpenAI 相关硬件贷款期限从通常的 5 年缩短到 3 年。</li><li><strong>Entrust 收购以色列公司 PlainID，做 AI Agent 的「权限管理」</strong>：据 Calcalist，估值约 2.5 亿美元，PlainID 团队将组建保护自主 AI Agent 的新业务部门。</li><li><strong>Telegram 开源端侧语音识别 TinyASR</strong>：每个语言包约 30–38 MiB，可在手机、电脑、浏览器离线运行，覆盖 75 种语言及书写变体。</li><li><strong>美股连续第三天下跌，芯片股领跌</strong>：标普 500 −0.84%，纳指 −0.83%，费城半导体指数 −1.49%，英伟达 −2.46%。</li></ol>
+<p><strong>GitHub 今日一个</strong>：BUA Dive，一个可以「边说边改」的电脑操作 Agent，用你已有的 AI 订阅驱动。</p>
+</section>
+<section class="sec" id="s2" style="--c:var(--ai)"><span class="pill kick">AI Frontier</span><h2>AI 前沿 AI frontier</h2>
+<h3>1. Entrust 收购 PlainID：给 AI Agent 发「通行证」成了生意</h3>
+<p><strong>发生了什么</strong>：据以色列科技媒体 <a href="https://www.calcalistech.com/ctechnews/article/rk00igvbmxl" rel="noopener">Calcalist（CTech）</a> 12/29 报道，身份安全公司 Entrust 收购以色列网络安全公司 PlainID，交易金额未披露，估计约 2.5 亿美元。</p>
+<ul><li>PlainID 2014 年成立，做企业的<strong>授权管理</strong>（authorization）：一个实时判断「谁现在能做什么」的引擎，基于策略的访问控制（PBAC）。服务对象包括员工、客户，现在也包括 AI Agent。</li><li>约 100 名员工将加入 Entrust，牵头一个专门<strong>保护自主 AI Agent</strong> 的新业务部门。</li><li>Entrust CEO Tony Ball 的说法：「授权决定了每个 Agent 在任何时刻被允许做什么。」</li></ul>
+<p><strong>为什么重要</strong>：过去几周我们反复看到同一个问题：Agent 能做的事越来越多（订票、写代码、操作电脑、付款），但「它到底被允许做什么」常常没人管。安全公司开始把这件事当成一个独立的产品来买，说明企业客户已经在为这个问题付钱。</p>
+<p><strong>PM 视角</strong>：区分两个词。<strong>认证</strong>（authentication）回答「你是谁」，<strong>授权</strong>（authorization）回答「你能做什么」。Agent 产品最容易出事的往往不是认证，而是授权太宽：一个只该查航班的 Agent，却拿到了能付款的权限。</p>
+<h3>2. Telegram 开源端侧语音识别 TinyASR</h3>
+<p><strong>发生了什么</strong>：据 <a href="https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition" rel="noopener">MarkTechPost</a> 12/29 报道，Telegram 把它的语音识别库和模型 TinyASR 以 Apache 2.0 许可开源（<a href="https://huggingface.co/TelegramMessenger/TinyASR" rel="noopener">Hugging Face</a>）。</p>
+<ul><li>覆盖 75 种语言和书写变体，每个语言包约 30–38 MiB、约 6000 万参数，可以在手机、电脑和浏览器上离线运行，只用 CPU。</li><li>先快速出实时字幕，再用完整上下文重新识别一遍，给出最终文本。另有一个 4 MiB 的小模型识别 78 种口语语言。</li><li>Telegram 自己公布的测试：在 197 个共同测试集中有 193 个超过 Whisper Small；印地语错误率 10.4%，苹果语音识别是 26.1%；但英语、德语、法语、西班牙语上苹果仍然更好。</li><li>文章也提醒：一项独立测试的结果有输有赢；模型说明和 GitHub README 对速度和内存的数字不一致。</li></ul>
+<p><strong>为什么重要</strong>：语音是 Agent 最自然的入口（今天的 GitHub 推荐就是一个语音操作电脑的 Agent）。识别能在本地完成，意味着不用把录音传到服务器，隐私更好，成本也更低。</p>
+<p><strong>PM 视角</strong>：看到「193/197 胜出」这种数字时，先问三件事：谁测的（这里是 Telegram 自己）、和谁比（Whisper Small，不是最强的模型）、在哪些场景输了（主流欧洲语言）。</p>
+</section>
+<section class="sec" id="s3" style="--c:var(--macro)"><span class="pill kick">Macro & Policy</span><h2>宏观与政策 Macro &amp; policy</h2>
+<h3>1. 公安部：警惕黑客用 AI 攻击企业「银企直连」自动支付</h3>
+<p><strong>发生了什么</strong>：据 <a href="https://global.chinadaily.com.cn/a/202612/29/WS6b339361e4b03ebf851a50a2.html" rel="noopener">China Daily</a> 12/29 报道，公安部刑侦局提醒：</p>
+<ul><li>黑客用 AI 工具扫描企业的办公自动化（OA）和 ERP 系统找漏洞，取得未授权访问后，发出伪造的付款指令。</li><li>目标是<strong>银企直连</strong>：企业把内部财务系统直接接到银行，实现自动付款。公安部称已有多家机构的直连通道被攻破，任何规模的企业都有风险。</li><li>攻击常发生在夜间、周末和节假日。发现晚了，转账就更难拦截，资金更难追回。</li></ul>
+<p><strong>公安部给出的防范措施</strong>（China Daily 列出的要点）：</p>
+<ol><li>修补漏洞，关闭不必要的远程访问，加强密码保护；非工作时间把 U 盾从财务电脑上拔下，支付密钥和数字证书物理隔离保存。</li><li>不再自动审批付款，改为系统校验加网银人工确认的「双重验证」。</li><li>只允许向白名单收款方转账，禁止自动转给陌生账户。</li><li>夜间、周末和节假日关闭自动支付。</li><li>设置单笔和每日转账限额。</li><li>通过多种渠道把交易提醒发给多名指定人员。</li><li>每天和银行记录对账。</li></ol>
+<p>出事后：断开网络连接、拔掉认证设备，联系银行冻结证书和通道、拦截待付款项，报警；<strong>不要</strong>关机、重启或重装电脑，保留完整日志。</p>
+<p><strong>谁受影响</strong>：有自动付款流程的企业财务部门，提供银企直连的银行，以及做财务自动化、ERP 和「AI 财务助手」的软件公司。</p>
+<p><strong>接下来看什么</strong>：银行是否收紧直连接口的默认设置（比如默认限额、默认人工确认）；以及监管是否把这类要求写进正式规则。</p>
+<p><strong>PM 视角</strong>：这七条几乎每一条都是在「自动化」和「安全」之间往回拉一步。人工确认、限额、白名单、时间窗口，正好也是任何一个能付款的 AI Agent 都该有的护栏。</p>
+<h3>2. OpenAI 的芯片钱从哪里来：贷款期限变短，供应商来兜底</h3>
+<p><strong>发生了什么</strong>：</p>
+<ul><li>据 <a href="https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips" rel="noopener">The Information</a>（付费文章，可读部分），甲骨文已安排借款近 160 亿美元，用于购买 OpenAI 定制设计的数据中心芯片，贷款来自博通。报道说这是 OpenAI 芯片的第一笔此类融资。</li><li>更早，据 <a href="https://247wallst.com/investing/2026/12/21/why-broadcom-is-stepping-in-as-lenders-tighten-the-leash-on-openai/" rel="noopener">247 Wall St.</a> 转述 FT 12/21 的报道：为 OpenAI 计算硬件放贷的机构要求把贷款期限缩短到 3 年，而通常是 5 年；博通同意为 OpenAI 与它合作开发的定制芯片 Jalapeño 的大部分融资提供担保。报道没有披露担保规模和条款。</li><li>247 Wall St. 写道，两家公司都没有确认这一报道。</li></ul>
+<p><strong>为什么重要</strong>：贷款期限变短，说明放贷方更担心「芯片还没用完，客户先撑不住」。定制芯片只适合一个客户，二手价值低，所以放贷方看的其实是 OpenAI 的信用。博通出面兜底，等于供应商自己承担了一部分客户风险。</p>
+<p><strong>谁受影响</strong>：OpenAI（融资成本）、甲骨文和博通（资产负债表上的风险）、以及整个 AI 基础设施的债务链条。</p>
+<p><strong>接下来看什么</strong>：甲骨文、博通的下一份财报里会不会披露相关担保或借款；OpenAI 是否找到更便宜的融资方式。</p>
+<h3>3. 美股：12/30 收盘，连续第三天下跌</h3>
+<p>（配图：美股 12/30 收盘：当日与相比 12/18 的变化。图片见在线文档。）</p>
+<div class="tw"><table><tr><th>指标</th><th>12/30 收盘</th><th>当日</th><th>相比 12/18</th></tr><tr><td>标普 500</td><td>7,331.44</td><td>−0.84%</td><td>+0.41%</td></tr><tr><td>纳斯达克</td><td>24,729.82</td><td>−0.83%</td><td>−0.64%</td></tr><tr><td>费城半导体 SOX</td><td>9,491.35</td><td>−1.49%</td><td>−6.90%</td></tr><tr><td>英伟达 NVDA</td><td>136.67</td><td>−2.46%</td><td>−3.22%</td></tr><tr><td>博通 AVGO</td><td>393.69</td><td>−1.08%</td><td>+0.68%</td></tr><tr><td>甲骨文 ORCL</td><td>113.42</td><td>−1.60%</td><td>−5.84%</td></tr><tr><td>10 年期美债收益率</td><td>5.06%</td><td>持平</td><td>—</td></tr></table></div>
+<p>（数据：Yahoo Finance 收盘价。）</p>
+<p><strong>怎么读</strong>：标普已经连跌三天（12/28 −0.16%，12/29 −0.34%，12/30 −0.84%），跌幅一天比一天大，芯片股跌得最多。我没有找到能确认当天下跌原因的可靠报道，所以不归因。可以留意的背景：美国芯片出口管制法案预计 1/1 生效；而上面这条 OpenAI 融资的新闻，涉及的正是甲骨文和博通。两者有没有关系，需要更多证据，不能只看同一天发生就下结论。</p>
+</section>
+<section class="sec" id="s4" style="--c:var(--handson)"><span class="pill kick">Hands-on</span><h2>AI 实战 Hands-on</h2>
+<h3>GitHub 今日一个：AliSharjeell/BUADive（BUA Dive）</h3>
+<ul><li>链接：<a href="https://github.com/AliSharjeell/BUADive" rel="noopener">github.com/AliSharjeell/BUADive</a></li><li>1,297 星（GitHub API，12/30），MIT 许可，12/25 创建。</li><li>平台：Windows、macOS、Linux。</li></ul>
+<p><strong>它是什么</strong>：一个「电脑操作 Agent」（computer use agent）。你用语音或文字告诉它要做什么，它直接在你的电脑上点按钮、打开网页、输入文字。README 的口号是：「边说边做。中途改主意。每一步都看得见。」</p>
+<p><strong>用你已有的订阅</strong>：它不收订阅费，而是接入你已经登录的 AI 工具，包括 ChatGPT（通过 Codex）、Claude Code、Antigravity、Cursor、OpenCode、Grok 等。也可以填 API key，那样由模型提供商单独计费。语音识别在你的电脑本地运行。</p>
+<p><strong>它怎么做到「快」</strong>：README 的核心思路是「哪些事电脑自己能做，哪些才需要问模型」。</p>
+<ul><li>「打开下载文件夹」这类明确指令，由本地规则直接执行（第一次本地动作前，模型要先做一次简短的确认）。</li><li>「点保存按钮」：用系统的无障碍接口（Windows UI Automation）把界面整理成一个很短的控件列表交给模型，而不是每次都发截图。</li><li>「等上传完成」：在本地盯着界面上某个文字出现或消失，不用每一步都问模型「屏幕变了吗」。</li><li>README 里的开发测试：「往下滚动」12 毫秒、「打开下载文件夹」60 毫秒，都不需要模型参与。</li></ul>
+<p><strong>最有意思的交互：说到一半就开始做</strong></p>
+<ul><li>语音大约每三个词就把「目前说到的句子」送进正在运行的任务。你说「打开 YouTube 然后……」，它可能已经在开 YouTube 了；接着说「其实找讲所有权的」，同一个任务就会改方向。</li><li>可以插队：它画画时你说「打开计算器」，它会暂停、处理完再回来继续画。「Scratch that」取消当前任务，Esc 停止全部。</li><li>指着屏幕上一个按钮问「这是什么意思？」，它会把鼠标位置、控件名称一起交给模型。这个功能可以关掉。</li></ul>
+<p><strong>护栏</strong>：README 写明，「发送」「删除」「付款」这类按钮会先问你确认，你回答「是」或「否」。</p>
+<p><strong>局限</strong></p>
+<ul><li>README 里的速度数据是开发过程中的几次单独运行，README 自己也建议在你的电脑上重跑对比。模型参与的任务要慢得多，比如打开记事本并打字记录是 21.8 秒。</li><li>你的订阅额度照样消耗。README 提到每次运行开头的确认请求会增加延迟、占用额度。</li><li>让 Agent 直接操作你的电脑，意味着它能看到屏幕上的内容。用之前想清楚哪些窗口不该让它看到。</li></ul>
+<p><strong>为什么选它（PM 视角）</strong></p>
+<ol><li>它把 Agent 的体验问题拆得很细：延迟不是一个数字，而是「本地能做的先做，必须问模型的再问」。</li><li>「中途纠正」是语音 Agent 很少做好的体验。传统做法是说完、等结果、不对再重来。</li><li>「付款前问一句」和今天公安部的提醒是同一个逻辑：自动化最危险的地方，要留一个人工开关。</li></ol>
+<p><strong>10 分钟小试</strong>（可选）：不用安装，读 README 的「How it works」表格，想一想：如果你的订机票 Agent 也用「本地规则 + 模型」分工，哪些步骤可以不用问模型？</p>
+</section>
+<section class="sec" id="s5" style="--c:var(--product)"><span class="pill kick">Product Sense</span><h2>产品感 Product sense</h2>
+<h3>1. 一个能付款的 Agent，该有哪些护栏？</h3>
+<p>今天三条新闻放在一起看，正好拼出一套「Agent 权限设计」的框架：</p>
+<div class="tw"><table><tr><th>层次</th><th>问题</th><th>今天的例子</th></tr><tr><td>认证</td><td>这个请求真的来自它吗？</td><td>公安部：非工作时间拔掉 U 盾，密钥物理隔离</td></tr><tr><td>授权</td><td>它现在被允许做什么？</td><td>PlainID：实时判断每个 Agent 在此刻能做什么</td></tr><tr><td>限额</td><td>就算出错，最多损失多少？</td><td>公安部：单笔和每日限额、收款白名单</td></tr><tr><td>人工确认</td><td>哪些动作必须问人？</td><td>BUA Dive：「发送」「删除」「付款」先确认</td></tr><tr><td>时间窗口</td><td>什么时候允许自动执行？</td><td>公安部：夜间、周末关闭自动支付</td></tr><tr><td>通知与对账</td><td>出了事多快能发现？</td><td>公安部：多人多渠道提醒、每日对账</td></tr></table></div>
+<p><strong>一个关键权衡</strong>：每加一层护栏，自动化的价值就少一点。如果每笔付款都要人工确认，用户会问「那我要 Agent 干什么」。常见的解法是<strong>按风险分级</strong>：小额、白名单内、工作时间内的自动放行；大额、新收款方、非工作时间的必须确认。这和前两天讲的「分级分类」是同一个思路，只是用在产品里。</p>
+<h3>2. 「供应商融资」：博通为什么愿意为客户担保？</h3>
+<p>这是一种很老的商业模式：客户买不起，卖方就帮客户借钱或担保，保住订单。对卖方的好处是销量和客户关系；代价是，如果客户出问题，卖方不仅少了订单，还要承担担保损失。</p>
+<p><strong>PM 能学到的</strong>：看一家 AI 公司的收入时，不只看「卖了多少」，还要看「买家的钱从哪里来」。如果买家的钱有一部分是卖家自己担保的，那这部分收入就带着风险。这是判断「AI 泡沫」讨论时常被问到的问题。</p>
+</section>
+<section class="sec" id="s6" style="--c:var(--quiz)"><span class="pill kick">Interview & Quiz</span><h2>面试题 PM interview questions</h2>
+<p>今天的主线：<strong>让 AI Agent 碰钱</strong>。公安部提醒自动付款被 AI 攻击，安全公司花钱买「Agent 授权」能力，电脑操作 Agent 在「付款」按钮前停下来问人。</p>
+<p><strong>Q1. 你负责一个企业财务 AI 助手，它能帮财务人员自动付供应商账单。你会怎么设计它的付款权限？</strong></p>
+<p>答题思路：</p>
+<ul><li>先分风险：按金额、收款方是否在白名单、是否工作时间，分成自动放行、一人确认、两人确认三档。</li><li>权限最小化：Agent 只能「发起」付款，「批准」由人或独立的规则引擎完成，不要让同一个 Agent 既发起又批准。</li><li>硬限额写在 Agent 之外：单笔和每日限额由银行或支付系统执行，就算 Agent 被骗了也突破不了。</li><li>可追溯：每笔付款记录「谁发起、依据哪张发票、谁批准」。</li><li>指标：自动处理率（效率）、拦截的异常付款数（安全）、误拦率和平均确认时间（体验）。</li></ul>
+<p><strong>Q2. 客户抱怨「确认太多，还不如自己做」。你怎么减少确认，又不增加风险？</strong></p>
+<p>答题思路：</p>
+<ul><li>先看数据：哪些确认被 99% 直接通过？这些就是可以自动放行的候选。</li><li>把「每次确认」改成「一次设置规则」：比如「这家供应商每月 5 万以内自动付」。</li><li>批量确认：一天一次看清单，而不是每笔都弹窗。</li><li>风险变高时自动收紧：新收款方、金额突然变大、夜间发起时，重新要求确认。</li><li>衡量：每笔付款平均确认次数下降，同时异常付款拦截率不下降。</li></ul>
+<p><strong>Q3. 如果你是银行的产品经理，看到公安部这次的提醒，你会改银企直连产品的哪些默认设置？怎么平衡企业客户的反对？</strong></p>
+<p>答题思路：</p>
+<ul><li>默认值最有力量：默认开启限额、默认夜间关闭自动支付、默认新收款方要确认。企业可以改，但要主动改并留记录。</li><li>分客户群：大企业有自己的风控团队，可以给更多自定义；小企业更需要银行的默认保护。</li><li>把安全讲成价值：用公安部的提醒和真实案例说明「不设限额的代价」。</li><li>指标：直连企业的异常交易数、损失金额、客户流失率（保证安全改动没有把客户赶走）。</li></ul>
+<p><strong>自检</strong>：用一句话说出「认证」和「授权」的区别，并说出今天公安部的七条措施里，哪一条属于「认证」。</p>
+</section>
+<section class="sec" id="s7" style="--c:var(--words)"><span class="pill kick">Glossary</span><h2>术语 New terms</h2>
+<div class="tw"><table><tr><th>Term</th><th>中文</th><th>解释</th></tr><tr><td>Authentication</td><td>认证</td><td>确认「你是谁」，比如密码、U 盾、人脸</td></tr><tr><td>Authorization</td><td>授权</td><td>决定「你能做什么」，比如能不能付款、能付多少</td></tr><tr><td>Policy-based access control (PBAC)</td><td>基于策略的访问控制</td><td>用一条条可配置的规则实时判断是否允许某个动作</td></tr><tr><td>Bank-enterprise direct connection</td><td>银企直连</td><td>企业财务系统直接对接银行，自动发起付款和对账</td></tr><tr><td>Allowlist</td><td>白名单</td><td>只允许名单上的对象（比如收款账户），其他一律拒绝</td></tr><tr><td>Vendor financing</td><td>供应商融资</td><td>卖方为买方借钱或担保，帮买方买自己的产品</td></tr><tr><td>Backstop</td><td>兜底（担保）</td><td>承诺在其他资金不到位或出问题时由自己补上</td></tr><tr><td>Word error rate (WER)</td><td>词错误率</td><td>语音识别的常用指标：识别错的词占全部词的比例，越低越好</td></tr></table></div>
+<p><strong>自检答案</strong>：认证回答「你是谁」，授权回答「你能做什么」。公安部措施里，第 1 条（加强密码保护、拔掉 U 盾、隔离密钥和数字证书）属于认证；白名单、限额、时间窗口属于授权。</p></section>
+<footer class="foot"><span>日日是好日 · EVERY DAY A GOOD DAY</span><span>由 Claude 整理（Anthropic 的 AI）</span></footer>
+</div></body></html>

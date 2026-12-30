@@ -2054,5 +2054,69 @@
   "date": "2026-12-30",
   "cat": "policy",
   "def_en": "A clause stating what does not count as a violation, giving compliant parties certainty."
+ },
+ {
+  "term": "Authentication",
+  "zh": "认证",
+  "def": "确认「你是谁」，比如密码、U 盾、人脸",
+  "date": "2026-12-31",
+  "cat": "tech",
+  "def_en": "Confirming who you are, e.g. password, hardware token, face."
+ },
+ {
+  "term": "Authorization",
+  "zh": "授权",
+  "def": "决定「你能做什么」，比如能不能付款、能付多少",
+  "date": "2026-12-31",
+  "cat": "tech",
+  "def_en": "Deciding what you may do, e.g. whether and how much you can pay."
+ },
+ {
+  "term": "Policy-based access control (PBAC)",
+  "zh": "基于策略的访问控制",
+  "def": "用一条条可配置的规则实时判断是否允许某个动作",
+  "date": "2026-12-31",
+  "cat": "tech",
+  "def_en": "Configurable rules that decide in real time whether an action is allowed."
+ },
+ {
+  "term": "Bank-enterprise direct connection",
+  "zh": "银企直连",
+  "def": "企业财务系统直接对接银行，自动发起付款和对账",
+  "date": "2026-12-31",
+  "cat": "biz",
+  "def_en": "A company's finance system linked directly to its bank for automated payments and reconciliation."
+ },
+ {
+  "term": "Allowlist",
+  "zh": "白名单",
+  "def": "只允许名单上的对象（比如收款账户），其他一律拒绝",
+  "date": "2026-12-31",
+  "cat": "tech",
+  "def_en": "Only listed items (e.g. payee accounts) are allowed; everything else is refused."
+ },
+ {
+  "term": "Vendor financing",
+  "zh": "供应商融资",
+  "def": "卖方为买方借钱或担保，帮买方买自己的产品",
+  "date": "2026-12-31",
+  "cat": "biz",
+  "def_en": "A seller lends to or guarantees a buyer so the buyer can purchase the seller's product."
+ },
+ {
+  "term": "Backstop",
+  "zh": "兜底（担保）",
+  "def": "承诺在其他资金不到位或出问题时由自己补上",
+  "date": "2026-12-31",
+  "cat": "mkt",
+  "def_en": "A commitment to cover a shortfall if other funding fails."
+ },
+ {
+  "term": "Word error rate (WER)",
+  "zh": "词错误率",
+  "def": "语音识别的常用指标：识别错的词占全部词的比例，越低越好",
+  "date": "2026-12-31",
+  "cat": "tech",
+  "def_en": "Share of words a speech recognizer gets wrong; lower is better."
  }
 ]
