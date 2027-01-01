@@ -2174,5 +2174,77 @@
   "date": "2027-01-01",
   "cat": "mkt",
   "def_en": "How far a price has fallen from its peak, e.g. Nvidia ended 2026 43.6% below its high."
+ },
+ {
+  "term": "Class action",
+  "zh": "集体诉讼",
+  "def": "少数原告代表一大群受到同样影响的人起诉，要法官批准「集体资格」后才成立",
+  "date": "2027-01-02",
+  "cat": "policy",
+  "def_en": "A lawsuit where a few plaintiffs sue on behalf of a large group with the same harm; a judge must certify the class."
+ },
+ {
+  "term": "Intrusion upon seclusion",
+  "zh": "侵扰私人生活安宁",
+  "def": "美国隐私法里的一种侵权：未经允许进入别人的私人空间或事务，并且普通人会觉得被严重冒犯",
+  "date": "2027-01-02",
+  "cat": "policy",
+  "def_en": "A US privacy tort: intruding on someone's private space or affairs in a way a reasonable person would find highly offensive."
+ },
+ {
+  "term": "Fraudulent concealment",
+  "zh": "欺诈性隐瞒",
+  "def": "故意隐瞒对方应该知道的重要事实，让对方在不知情下做决定",
+  "date": "2027-01-02",
+  "cat": "policy",
+  "def_en": "Deliberately hiding a material fact the other side should know, so they decide without it."
+ },
+ {
+  "term": "Pocket veto",
+  "zh": "口袋否决",
+  "def": "国会休会时，总统在期限内不签字，法案就自动失效",
+  "date": "2027-01-02",
+  "cat": "policy",
+  "def_en": "If Congress has adjourned and the president does not sign a bill in time, the bill dies."
+ },
+ {
+  "term": "Pro forma session",
+  "zh": "形式会议",
+  "def": "只开几分钟、不讨论实际事务的国会会议，用来保证国会「仍在开会」",
+  "date": "2027-01-02",
+  "cat": "policy",
+  "def_en": "A brief congressional session with no real business, held to keep Congress formally in session."
+ },
+ {
+  "term": "Preemption",
+  "zh": "联邦优先",
+  "def": "联邦法律可以覆盖、取代州法律的原则，是 AI 州法能否继续有效的关键",
+  "date": "2027-01-02",
+  "cat": "policy",
+  "def_en": "The principle that federal law can override state law; key to whether state AI laws survive."
+ },
+ {
+  "term": "Dollar index (DXY)",
+  "zh": "美元指数",
+  "def": "美元对欧元、日元等六种主要货币的综合强弱；上涨表示美元走强",
+  "date": "2027-01-02",
+  "cat": "macro",
+  "def_en": "The dollar's value against six major currencies such as the euro and yen; a rise means a stronger dollar."
+ },
+ {
+  "term": "Positive feedback loop",
+  "zh": "正反馈循环",
+  "def": "结果反过来强化原因，比如人民币越涨，出口商越急着换汇，又推高人民币",
+  "date": "2027-01-02",
+  "cat": "macro",
+  "def_en": "An effect that reinforces its cause, e.g. a rising yuan makes exporters convert dollars faster, pushing the yuan higher."
+ },
+ {
+  "term": "System 1 / System 2",
+  "zh": "快思考 / 慢思考",
+  "def": "心理学概念：直觉式的快速反应 vs. 认真的推理；AI agent 的快慢路径设计借用了这个思路",
+  "date": "2027-01-02",
+  "cat": "tech",
+  "def_en": "Fast intuitive reactions vs. slow deliberate reasoning; AI agents with fast and slow paths borrow this idea."
  }
 ]
